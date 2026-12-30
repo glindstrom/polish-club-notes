@@ -50,14 +50,17 @@
         | 2NT             | 8-9; invitational to 3NT         |
         | 3♣              | 9+; natural, forcing             |
         | 3♦              | 9+; natural, forcing             |
-        | 3♥              | 9+; Smolen, 5♥, 4♠, game forcing |
-        | 3♠              | 9+; Smolen, 5♠, 4♥, game forcing |
+        | 3♥              | 9+; Smolen, 4♥, 5♠, game forcing |
+        | 3♠              | 9+; Smolen, 4♠, 5♥, game forcing |
+
+        With 5–4 in the majors and game-forcing values, bid the four-card major.
+        Opener checks for three-card support in the other major.
 
         ??? note "After 1NT - 2♣ - 2♦ - 3♥ (Smolen)"
             #### Opener Rebids
             | Opener’s Bid | Description           |
             | ------------ | --------------------- |
-            | 3♠           | 3♠, game invitational |
+            | 3♠           | 3 spades, forcing     |
             | 3NT          | No 3♠                 |
             | 4♠           | 3♠, to play.          |
 
