@@ -12,7 +12,7 @@ Show the cheapest available ace, king, singleton or void. Do not cue a small sin
 
 ## Which suit counts for 4NT?
 
-A natural quantitative invitation in NT stays quantitative. Before a keycard ask, use agreed trumps. Otherwise look at each player’s latest suit bid. If exactly one showed six or more, use that suit. If both or neither did, use the last suit bid. When an artificial step could cause confusion, raise naturally before asking.
+With no agreed trumps, a direct 4NT over partner’s natural 1NT, 2NT or 3NT invites 6NT and may be passed. An artificial NT reply does not trigger this rule. **Trial.** Without a raise, 4NT immediately after a simple major transfer completion or a major reply to Stayman is also quantitative. After 1NT–2♦–2♥–4NT opener may pass. Agree hearts first to ask for keycards. Before a keycard ask, use agreed trumps. Otherwise look at each player’s latest suit bid. If exactly one showed six or more, use that suit. If both or neither did, use the last suit bid. When an artificial step could cause confusion, raise naturally before asking.
 
 | Reply to 4NT | Roman Keycard Blackwood 1430 |
 |---|---|
@@ -28,4 +28,4 @@ Never show a void in partner’s long suit. Use the ordinary reply. Show the que
 
 After 5♣ or 5♦, the next step excluding trumps asks for the queen. Count every step **from the question**, including NT and trumps. Step one denies the queen. Steps two through five show it with zero through three side kings. With hearts agreed, 4NT–5♣–5♦–5NT shows the queen and one side king.
 
-To ask directly for kings, take the next step beyond the queen ask, skipping trumps. Reply in steps from zero, excluding the trump king. Before either ask allow for a reply above six of trumps. Bid seven only with a credible thirteenth trick.
+After 5♣ or 5♦, ask directly for kings one step beyond the queen ask, skipping trumps. **Trial after 5♥ or 5♠** when the queen is already answered, ask with the cheapest step outside trumps. Over 5♥ this is 5♠ unless spades are trumps, then 5NT. Over 5♠ always use 5NT. Count every step from the king ask, including NT and trumps, for zero through three side kings. After a 5NT ask, three kings cost 6♠. Before either ask allow for a reply above six of trumps. Bid seven only with a credible thirteenth trick.

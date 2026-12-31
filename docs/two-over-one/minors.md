@@ -2,7 +2,7 @@
 
 [2/1 GF](index.md) · Trial edition 1 · [Table card](two-over-one-card.pdf)
 
-Show a four-card major before supporting a minor. One over one shows at least four cards and 6+ HCP, F1. With no suitable suit at one, 1NT shows 6–11, NF. With no four-card major and five or more cards in opener’s minor, use the following raises.
+Show a four-card major before supporting a minor. **Trial.** Over 1♣ with less than game strength, show the major before diamonds too. A balanced opener may conceal a major. One over one shows at least four cards and 6+ HCP, F1. With no suitable suit at one, 1NT shows 6–11, NF. With no four-card major and five or more cards in opener’s minor, use the following raises. **Trial over 1♣** with exactly 3=3=3=4 and no four-card diamond suit, use 3NT with 13–15 HCP to play. With 12 invite via 3♣. With 16+ start with the GF 2NT raise. These are the only four-card exceptions here. Opener should allow for this before committing to clubs.
 
 | Response | Meaning and plan |
 |---|---|
@@ -13,7 +13,25 @@ Show a four-card major before supporting a minor. One over one shows at least fo
 
 ## Opener after a one-level response
 
-Look for support, then a second suit, then extra length. With a balanced hand rebid 1NT on 12–14 or 2NT on 18–19. With six or more in the opening minor, 18–21 and no major fit, jump to 3NT. For example, 1♣–1♥–3NT is based on long clubs.
+**Support first.** With four trumps raise to 2M on 13–15 SP or 3M on 16–18 SP (INV, NF). With 19+ SP bid game or splinter with shortness. A three-card raise is available only in the diamond structure below.
+
+**Balanced without support.** Rebid 1NT on 12–14 or 2NT on 18–19, even with four spades over 1♥. Use [Checkback](checkback.md) to find spades. After 1♣–1♥, 1♠ shows four or more and an unbalanced hand. This takes priority over raising on three hearts.
+
+**Unbalanced without a raise.** Show a second suit before repeating the minor. After 1m–1M use these ranges as trial guidelines.
+
+| Rebid | Meaning |
+|---|---|
+| [Reverse](reverse.md), e.g. 1♦–1♠–2♥ | 17–21 HCP, at least 5–4, F1 |
+| 1♣–1♥–1♠ or 1♦–1M–2♣ | 12–17 HCP, four or more in the second suit, NF |
+| 1♣–1♥–2♠ or 1♦–1M–3♣ | 18–21 HCP, at least 5–4, GF |
+| 3m in the opening suit | Six or more, 15–17 HCP, INV, NF |
+| 3NT | Six or more in the opening minor, 18–21 HCP, no major fit, to play |
+
+A jump past a reverse, e.g. 1♦–1♠–3♥, is a splinter with four trumps and 19+ SP, GF. With insufficient strength to reverse, rebid the minor if necessary on five. These ranges do not replace [Hybrid Häxan](haxan.md) after 1♥–1♠.
+
+## After 1♣–1M–2M
+
+Four trumps. **Trial.** 2NT asks with invitational or better values, F1. With 13–14 SP bid 3M, NF. With 15 bid 4M. Responder with game values continues over 3M. The three-card options below apply only after a diamond opening.
 
 ## Simplified Izdebski after 1♦–1M–2M
 

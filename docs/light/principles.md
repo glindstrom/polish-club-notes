@@ -8,11 +8,12 @@
 
 1. Check for an artificial call, relay or forced response. A forced bid may show no extra strength.
 2. Check whether a game force is still running. Once established, continue to game or make a deliberate decision to defend if they intervene.
-3. Otherwise use the defaults below. A specific meaning on a Light page takes priority.
+3. After interference check [competitive responses](competition.md). Otherwise use the defaults below. A specific meaning on a Light page takes priority.
 
 | Situation | Light default |
 |---|---|
-| Unpassed responder introduces a new suit | Natural, F1. A direct two-over-one over 1M is GF |
+| Unpassed responder introduces a new suit | Natural, F1. Two-over-one over 1M is GF only without interference and by an unpassed hand |
+| After 1♣–1♦–1M | Responder’s cheap natural escapes are NF, including 1♠ over 1♥. See [the club page](club.md) |
 | Cheapest repeat, simple preference or natural NT rebid | NF outside a force |
 | Simple raise or natural invitation | NF unless it asks a question |
 | Opener jumps in a new suit | GF unless a limited strong rebid or splinter is defined |
@@ -33,7 +34,7 @@ A running suit, entries and useful shortness may justify bidding with less. At a
 
 ## When a strong rebid still allows a stop
 
-After **1♦–1♥–2♠**, **1♦–1♠–2♥**, **1♦–1M–2NT** or **1♥–1♠–2NT**, remember the exits. Responder may sign off in the original major at the two level if available, in 3♦ after a diamond opening, or in 3NT. Other bids below game force at least one round.
+After **1♦–1♥–2♠**, **1♦–1♠–2♥**, **1♦–1M–2NT** or **1♥–1♠–2NT**, distinguish a suit rebid (F1) from natural 2NT (passable by trial agreement). Responder may sign off in the original major at the two level if available, in 3♦ after a diamond opening, or in 3NT. Other bids below game force at least one round.
 
 For example, after 1♦–1♠–2♥, 2♠ can end the auction. Repeating spades at **three** forces. This rule does not apply to a strong 1♣ sequence.
 

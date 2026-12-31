@@ -24,6 +24,8 @@ Usually 6–10 with a six-card major. Four in the other major argues against ope
 
 **Light trial** after 2NT, GF. Show the major at three with a minimum and four with a maximum. When in doubt, upgrade a good suit and outside controls.
 
+**If they double**, pass to play diamonds. Ordinary responses stay on. **Trial.** XX requests 2♥, then responder places the contract. Over a natural 2♥ or 2♠, double is penalty and 2NT remains the GF enquiry. After 2♦–(2♥)–2♠ pass with spades or bid 2NT with hearts. After 2♦–(2♠)–3♥ pass with hearts or correct to 3♠ with spades.
+
 ## Weak 2♥ and 2♠
 
 Usually 6–10 with five in the major and a minor of at least four, five vulnerable. Three in the other major is a warning against opening. 3♣ is pass or correct to diamonds. 3♦ invites in opener’s major. A raise to three obstructs. 2♠ over 2♥ is natural, NF.

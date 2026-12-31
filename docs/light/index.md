@@ -32,6 +32,12 @@ Use the specific balanced opening before the strong club. With 4441 and four dia
 
 **Trial default.** In third seat a good lead-directing suit may justify a light opening. In fourth seat consider whether opening will let them find a better contract. Keep the same meanings unless explicitly changed.
 
+## Our three-level openings
+
+Over a preempt, a new suit at three is natural, F1. Four of a new major is to play. Over 3m, four of the other minor agrees opener’s suit strongly. Over 3M, 4♣ and 4♦ are controls with support.
+
+Over a first- or second-seat 3NT, pass with outside stops or bid 4♣ or 5♣ to play in opener’s minor. Pass with clubs, correct with diamonds. 4♦ asks for shortness. Show a short major directly, bid 4NT with shortness in the other minor or name the long minor at five without shortness. Direct 4♥ and 4♠ are natural.
+
 ## Reading the guide
 
 [Principles](principles.md) · [1♣](club.md) · [1♦ and majors](suits.md) · [Notrump](nt.md) · [Two-level openings](twos.md) · [Interference](competition.md) · [Defence](defence.md) · [Drury](drury.md) · [Preempts](preempts.md) · [Slam](slam.md) · [Differences](differences.md)

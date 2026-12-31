@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 
 if sys.argv[1:] == ["two-over-one"]:
     folder, label, guide_name, card_name = "two-over-one", "2/1 GF", "two-over-one", "two-over-one-card"
-    chapters = "index principles minors majors haxan continuations checkback nt twos competition defence slam".split()
+    chapters = "index principles minors reverse majors haxan continuations checkback nt twos competition defence slam".split()
 elif not sys.argv[1:]:
     folder, label, guide_name, card_name = "light", "Polish Club Light", "polish-club-light", "light-card"
     chapters = "index principles club suits nt twos competition defence drury preempts slam differences".split()
@@ -44,11 +44,24 @@ def prepare(text):
 with sync_playwright() as pw:
     browser = pw.chromium.launch(channel="chrome")
     page = browser.new_page()
-    guide = [(root / (k+".md")).read_text() for k in chapters]
-    if folder == "light":
-        pos = chapters.index("competition")
-        first, second = guide[pos].split("## Is double an invitation?")
-        guide[pos:pos+1] = [first, "# Competitive invitations and 1♦\n\n## Is double an invitation?" + second]
+    page_breaks = {
+        "club": [("After a positive major", "1♣ and a positive major")],
+        "suits": [("1♥ and 1♠ responses", "Major openings")],
+        "competition": [("After they intervene over 1M", "Doubles and overcalls"),
+                        ("Is double an invitation?", "Competitive invitations and 1♦")],
+    } if folder == "light" else {
+        "minors": [("After 1♣–1M–2M", "Opener raises our major")],
+        "defence": [("Strength double", "Takeout and strength doubles")],
+        "competition": [("Our major followed by a natural overcall", "Competitive responses")],
+    }
+    guide = []
+    for chapter in chapters:
+        section = (root / (chapter + ".md")).read_text()
+        for heading, title in page_breaks.get(chapter, []):
+            before, after = section.split("## " + heading + "\n")
+            guide.append(before)
+            section = f"# {title}\n\n## {heading}\n{after}"
+        guide.append(section)
     quick = ["# "+x for x in (root/"quick.md").read_text().split("\n## ")[1:]]
     for name, sections in [(guide_name,guide), (card_name,quick)]:
         body = ""

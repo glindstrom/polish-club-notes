@@ -25,7 +25,7 @@
 
 ## Clarifications since the first trial
 
-The original 287-deal trial used a shorter working card. This edition adds an explicit waiting response to strong 2♦ after 1♣–1♦, NT continuations, the distinction between major bids and stopper probes over Precision 3♣, and a defence against 1NT and weak twos. The earlier trial also predates uniform Drury. Its results do not measure those changes.
+The original 287-deal trial used a shorter working card. This edition adds an explicit waiting response to strong 2♦ after 1♣–1♦, NT continuations, the distinction between major bids and stopper probes over Precision 3♣, and a defence against 1NT and weak twos. The earlier trial also predates uniform Drury, the explicit escapes after 1♣–1♦–1M, the revised 1♣ continuations after NT responses and the competitive tables over 1M and 1NT. Its results do not measure those changes.
 
 **Before playing**, practise these decisions with partner. Do both of you transfer after a balancing 1NT? Can you pass a direct 3♦ after a double of a weak major two? Does an Odwrotka step establish trumps?
 

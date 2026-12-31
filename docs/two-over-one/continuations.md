@@ -22,6 +22,6 @@ Compare **1♠–1NT–2♣–2♥**. Here responder has shown a weak hand with 
 
 ## Fourth suit or stopper?
 
-After three suits have been shown naturally, bidding the fourth is artificial and GF. After 1♦–1♠–2♣–2♥, first show three spades with 3♠, then consider extra length in diamonds or clubs, then a doubleton spade with 2♠, then NT with a heart stopper. A relay does not count as a natural suit.
+For the four [reverse auctions](reverse.md), use the enquiry in the transfer table. Otherwise, after three suits have been shown naturally, bidding the fourth is artificial and GF. This includes 1♣–1♦–1♥–1♠. The artificial 1♠ promises no spades. Opener can show four with 2♠. **Trial.** From a passed hand fourth suit is F1 unless already GF. After 1♦–1♠–2♣–2♥, first show three spades with 3♠, then consider extra length in diamonds or clubs, then a doubleton spade with 2♠, then NT with a heart stopper. A relay does not count as a natural suit.
 
 In an uncontested game force at the three level, with strain undecided and no reserved meaning, count unresolved suits. **With two, show a stopper. With one, ask.** A, Kx, Qxx and Jxxx are normal stoppers. Check the entries to your source of tricks before committing to 3NT.

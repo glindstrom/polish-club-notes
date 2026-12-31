@@ -3,6 +3,30 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.0] - 2026-12-31
+
+These changes apply to the two trial guides only. The full Polish Club agreements are unchanged.
+
+### Polish Club Light
+
+- Clarified when responder may stop after [1♣–1♦](light/club.md), how opener continues after 1NT or 2NT, and when a strong rebid requires another call.
+- Defined the [jump raise after 1m–1M](light/suits.md) as an invitation with 16–19 SP in this trial. Distinguished passed-hand Drury after an opening from Drury after an overcall.
+- Added [competitive responses](light/competition.md) after 1M and 1NT, including the weak 2♠ after 1♦–(1♥), transfers after a double of 1M and game tries after 1♥–2♥–(2♠).
+- Defined the [king enquiry](light/slam.md) after 5♥ or 5♠ and the priority of a major over a minor response to 1♣.
+- Clarified [Smolen](light/nt.md), responses to our three-level openings, interference over Multi and two-suited overcalls.
+
+### 2/1 GF
+
+- Added [transfers after a reverse](two-over-one/reverse.md), including the fourth-suit enquiries and the bids that can end the auction.
+- Clarified [passed-hand two-over-one responses](two-over-one/principles.md), opener’s priorities after a minor opening and [Checkback](two-over-one/checkback.md) when a balanced rebid may hide four spades.
+- Distinguished [2NT after a double and after a suit overcall](two-over-one/competition.md). Added negative doubles, free bids and continuations after redouble.
+- Expanded [defence](two-over-one/defence.md) against 1NT and responses to partner’s overcalls and doubles.
+- Clarified major transfers, responses with both majors and the role of fourth suit after a prior pass.
+
+### Both trial guides
+
+- Distinguished quantitative 4NT from a keycard enquiry and updated the A4 guides and two-page cards.
+
 ## [1.6.4] - 2026-12-31
 ### Changed
 - [Light Drury](light/drury.md) now uses the same fit requirement and replies after all one-level major overcalls followed by a pass when advancer is unpassed.

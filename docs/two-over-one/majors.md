@@ -13,6 +13,8 @@
 | Double jump in a side suit | Four or more trumps, 13+ SP, void in the suit bid |
 | New suit then support | With game values and exactly three trumps, start with the longest side suit and show support later |
 
+After a prior pass retain the support raises, including Stenberg with 13+ SP. With exactly three and game values, a passed hand using 2/1 must still satisfy the [passed-hand requirements](principles.md) and continue to game. Otherwise bid game directly with game values.
+
 With no fit, bid 1♠ over 1♥ with four or more spades and 6+ HCP. Otherwise 1NT shows 6–11 HCP and may be passed. With game strength use a [two-over-one response](principles.md) when appropriate.
 
 ## Opener after support

@@ -10,7 +10,10 @@
 | Jump overcall | Weak, good long suit |
 | Double | Takeout with support for unbid suits, or too strong to overcall |
 | 1NT | 15–17 balanced, stopper, [NT methods](nt.md) |
-| (1♣)–2♦ | Both majors, normally 5–5. Also over Polish 1♣ that can be weak balanced |
+| (1♣)–2♦ or (1♦)–2♦ | Both majors, normally 5–5. Also over Polish 1♣ that can be weak balanced |
+| (1♣)–2♣ | Natural clubs |
+| (1M)–2M | Other major and an unknown minor, at least 5–5 |
+| (1M)–2NT | Both minors, at least 5–5 |
 
 After takeout, bid cheaply with a minimum, jump to invite, cue-bid to force. Pass only with a real penalty hand. A strong doubler who bids a new suit shows extra strength. **Trial default** after a positive jump response is that a new suit from doubler forces one round.
 

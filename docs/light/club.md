@@ -16,15 +16,27 @@ The weak hand is 12–14 balanced, including 4441 with four clubs when 1♦ does
 | 2♠ | 13+ balanced, no four-card major or five-card minor, GF |
 | 3♣ / 3♦ | Good six-card suit, 9–11, NF |
 
+**Trial priority.** Use the weak 2♥ response when it fits. Otherwise show a four-card or longer major before a minor, even with six in the minor. Direct 2m denies a four-card major. With game strength use a forcing continuation or bid game. With a good six-card minor and no major, 3m takes priority over 1♦ at 9–11. Without a major, prefer the defined natural minor responses to NT when both fit.
+
 ## After 1♦, allow for zero
 
 A one-level major can be just three cards in a weak balanced hand. It can also be a natural suit with clubs or a strong hand up to 21. Give preference cheaply with a weak hand. **1NT shows 18–20**, **2NT shows 23–24**. Use the [NT methods](nt.md). In Light, 2♣ shows 15+ and five or more clubs, NF. If pass is unsafe, force with 2♦. With 18–22 and a long minor, 3m shows six or more. A jump to 2M shows 21–22 with five.
 
 **Trial continuation.** Artificial 2♦ establishes GF. Responder waits with 2♥ unless able to show a good five-card spade suit or a six-card minor. Opener describes the hand naturally. A waiting 2♥ promises no hearts.
 
+### After 1♣–1♦–1M
+
+**Trial.** Opener’s 1M is passable. Usually pass with 0–3. With 4–6, raise to 2M with four, show four spades over 1♥ with 1♠, or bid 1NT without a fit or an unbid four-card major. A five-card or longer minor can be shown at two with 4–8. **All these calls are NF**, even 1♠ and 2♣. With 9–11 and both minors, bid 2♠ over 1♥ (artificial, F1) or invite with 2NT over 1♠ (NF). Over the artificial 2♠, opener’s 2NT, 3♣ and 3♦ are NF, other replies GF. A direct jump to 3m by responder invites with a poor six-card suit.
+
+## After a notrump response
+
+**Trial.** Over 1NT, pass with the weak hand. With 15–17 and clubs, bid 2♣ to play or 2NT to invite. Both are NF. With 23–24 balanced invite slam with a direct quantitative 4NT (accept with 10, evaluate 9 opposite a possible 24). With other 18+ hands, bid game or force with 2M on five, 3♣ on five clubs or 2♦ as a GF shape enquiry. Over 2♦ show a five-card minor at three, bid 2NT with 4333, or show the three-card major with 4–4 minors.
+
+**Trial.** Over 2NT, pass with 12 or a poor 13. Bid 3NT with a good 13, 14 or 18–20 balanced. With 23–24 balanced bid 6NT. A balanced 21–22 opens 2NT. A new suit at three is GF, five or more cards, 15+ for clubs and 18+ otherwise.
+
 ## After a positive major
 
-Show four spades over 1♥ with 1♠, F1. With the weak hand raise on four or rebid 1NT. With clubs rebid 2♣, 15+ with five or more, F1 in Light. **Once 18+ is shown opposite 7+, game is compulsory.** This includes 1♣–1♥–1♠–1NT–2♠ and 1♣–1♠–2♥. The latter shows at least five hearts. Strong jumps to 3m are natural in Light. Without support, a strong 2NT rebid is GF.
+With four trumps check the [jump raise](suits.md) first, including 4441. Otherwise show four spades over 1♥ with 1♠, F1. With the weak hand raise on four or rebid 1NT. With clubs rebid 2♣, 15+ with five or more, F1 in Light. **Once 18+ is shown opposite 7+, game is compulsory.** This includes 1♣–1♥–1♠–1NT–2♠ and 1♣–1♠–2♥. The latter shows at least five hearts. Strong jumps to 3m are natural in Light. Without support, a strong 2NT rebid is GF.
 
 ## Odwrotka · 1♣–1M–2♦
 
