@@ -29,7 +29,7 @@
     | 1NT      | 7-10; natural, implies ♥ stopper                |
     | 2♣       | 10+; natural, forcing, denies 4♠                |
     | 2♦       | 6-9; natural, non-forcing                       |
-    | 2♥       | 10+; diamond support                            |
+    | 2♥       | 10+ HCP, diamond support                        |
     | 2♠       | 5-9; 6+♠                                        |
     | 2NT      | 10-12; natural, invitational                    |
     | 3♣       | 5-9; 6+♣                                        |
@@ -78,7 +78,7 @@
     | 2♣       | 10+; natural, forcing, denies 4♥    |
     | 2♦       | 6-9; natural, non-forcing           |
     | 2♥       | 10+; 5+♥, forcing                   |
-    | 2♠       | 10+; ♠ stopper, asks about ♥ length |
+    | 2♠       | 10+ HCP, diamond support |
     | 2NT      | 10-12; natural, invitational        |
     | 3♣       | 5-9; 6+♣                            |
     | 3♦       | 5-9; 4+♦                            |
@@ -86,7 +86,7 @@
 
     #### Note
 
-    - No transfers after 1♠ overcall. 2♥ is forcing with 5+♥ but does not promise diamond support. 2♠ asks about ♥ length with a ♠ stopper.
+    - No transfers after 1♠ overcall. 2♥ is forcing with 5+♥ but does not promise diamond support. A direct 2♠ shows diamond support and 10+ HCP, just like 2♥ over a 1♥ overcall. It says nothing about a spade stopper.
 
 ??? note "Opener Rebids after 1♦ - (1♠) - 2♥ - (Pass)"
     ### Opener Rebids after 1♦ - (1♠) - 2♥ - (Pass)

@@ -36,7 +36,8 @@
 | They overcall | Check transfers first. Direct natural NT needs a stopper. Cue with known major fit invites or better |
 | 1♣–(1♦) | X shows 4+ hearts, 1♥ shows 4+ spades, 1♠ transfers to NT. All 7+ F1. Direct 1NT 7–10 with a stop |
 | 1♣–(1♥) | X shows 4+ spades, 1♠ transfers to NT. Both 7+ F1. Direct 1NT 7–10 with a stop |
-| 1♦–(1♥) | 1♠ transfers to NT. Then 2♥ asks. With stop 2NT min / 3NT max. Without 3♦ min / 3♥ max F1 |
+| 1♦–(1M) | Direct 2M shows diamond support and 10+ HCP |
+| 1♦–(1♥) | 1♠ transfers to NT. After 1NT, 2♥ asks for a heart stopper. With stop 2NT min / 3NT max. Without 3♦ min / 3♥ max F1 |
 | Simple 2M raise, they bid below 3M at three | 3M competes. X invites with their fit or no free suit. Else X penalty-oriented, cheapest free suit invites |
 | We overcall | Five cards, normally 10+ on 5332. Over ordinary or Polish 1♣, 2♦ both majors |
 | (1♦)–1M–(pass) | Unpassed 2♣ 10+ with support. Passed 2♣ natural, cue with a maximum and 3+ trumps |

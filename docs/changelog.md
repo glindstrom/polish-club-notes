@@ -3,6 +3,10 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.3] - 2026-12-31
+### Corrected
+- In [Polish Club](openings/one-diamond-interference.md) and [Light](light/competition.md), responder’s direct cue-bid after 1♦ and a natural 1♥ or 1♠ overcall shows diamond support and 10+ HCP.
+
 ## [1.6.2] - 2026-12-31
 ### Changed
 - [2/1 GF](two-over-one/competition.md) uses Rotating Sputnik after natural 1♣–(1♦), 1♣–(1♥) and 1♦–(1♥) auctions.
