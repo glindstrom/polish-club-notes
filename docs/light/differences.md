@@ -17,6 +17,7 @@
 |---|---|
 | Strong club | Use natural strong jumps to a minor over 1M. In particular 1♣–1♥–3♣ shows clubs. Full PC can show diamonds and clubs artificially |
 | Odwrotka | Keep the length and strength steps. Continue naturally with a side suit or explicit support instead of memorising separate follow-up trees |
+| [Drury](drury.md) | After a 1M overcall and a pass, an unpassed hand always promises support with 2♣, even over 1♣. The intermediate reply is always 2♦ |
 | Major raises | Use one invitation principle after their three-level competition. The full pair agreement after a direct double is the starting point |
 | Multi | After 2NT, show the major at three with minimum and at four with maximum |
 | Slam | Use 4NT with agreed trumps and step replies. No separate Kickback, Exclusion, grand slam force or alternative king-ask schedules in this edition |
@@ -24,7 +25,7 @@
 
 ## Clarifications since the first trial
 
-The original 287-deal trial used a shorter working card. This edition adds an explicit waiting response to strong 2♦ after 1♣–1♦, NT continuations, the distinction between major bids and stopper probes over Precision 3♣, and a defence against 1NT and weak twos. The trial results do not measure those additions.
+The original 287-deal trial used a shorter working card. This edition adds an explicit waiting response to strong 2♦ after 1♣–1♦, NT continuations, the distinction between major bids and stopper probes over Precision 3♣, and a defence against 1NT and weak twos. The earlier trial also predates uniform Drury. Its results do not measure those changes.
 
 **Before playing**, practise these decisions with partner. Do both of you transfer after a balancing 1NT? Can you pass a direct 3♦ after a double of a weak major two? Does an Odwrotka step establish trumps?
 

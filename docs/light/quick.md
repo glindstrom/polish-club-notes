@@ -37,10 +37,11 @@
 | 1♣–(1♦) | X shows 4+ hearts, 1♥ shows 4+ spades, 1♠ transfers to NT. All 7+ F1. Direct 1NT 7–10 with a stop |
 | 1♣–(1♥) | X shows 4+ spades, 1♠ transfers to NT. Both 7+ F1. Direct 1NT 7–10 with a stop |
 | 1♦–(1M) | Direct 2M shows diamond support and 10+ HCP |
-| 1♦–(1♥) | 1♠ transfers to NT. After 1NT, 2♥ asks for a heart stopper. With stop 2NT min / 3NT max. Without 3♦ min / 3♥ max F1 |
+| 1♦–(1♥) | X shows 4+ spades, 7+. 1♠ transfers to NT. After 1NT, 2♥ asks for a heart stopper. With stop 2NT min / 3NT max. Without 3♦ min / 3♥ max F1 |
 | Simple 2M raise, they bid below 3M at three | 3M competes. X invites with their fit or no free suit. Else X penalty-oriented, cheapest free suit invites |
 | We overcall | Five cards, normally 10+ on 5332. Over ordinary or Polish 1♣, 2♦ both majors |
-| (1♦)–1M–(pass) | Unpassed 2♣ 10+ with support. Passed 2♣ natural, cue with a maximum and 3+ trumps |
+| (1 suit)–1M–(pass) | Unpassed 2♣ Drury, 10+ SP, 3+ trumps, F1 even over 1♣. Simple raise 6–9 SP. Passed hand, cue with a maximum and 3+ trumps. Both opponents bid suits, see Drury exceptions |
+| After Drury | 2M minimum, 2♦ artificial intermediate F1, new suit natural game try, 4M accepts |
 | Natural NT | Direct 1NT 15–17. Balance 1NT 11–15, X then NT 16–18, jump 2NT 19–21 over one. Systems on |
 | Against 1NT | X strong NT shows 5m and 4M, X weak NT 13+ takeout. 2♣ both majors, 2♦ one long major, 2M major and minor, 2NT minors |
 | (Weak 2M)–X–(pass) | 2NT requests 3♣ for weak escapes. Direct three in a new suit 8–11. Cue asks for a stopper without four in other major |

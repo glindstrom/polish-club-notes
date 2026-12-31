@@ -10,7 +10,7 @@ if sys.argv[1:] == ["two-over-one"]:
     chapters = "index principles minors majors haxan continuations checkback nt twos competition defence slam".split()
 elif not sys.argv[1:]:
     folder, label, guide_name, card_name = "light", "Polish Club Light", "polish-club-light", "light-card"
-    chapters = "index principles club suits nt twos competition defence preempts slam differences".split()
+    chapters = "index principles club suits nt twos competition defence drury preempts slam differences".split()
 else:
     raise SystemExit("Usage: print_light.py [two-over-one]")
 root = Path(__file__).resolve().parents[1] / "docs" / folder

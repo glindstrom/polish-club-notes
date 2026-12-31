@@ -3,6 +3,10 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.4] - 2026-12-31
+### Changed
+- [Light Drury](light/drury.md) now uses the same fit requirement and replies after all one-level major overcalls followed by a pass when advancer is unpassed.
+
 ## [1.6.3] - 2026-12-31
 ### Corrected
 - In [Polish Club](openings/one-diamond-interference.md) and [Light](light/competition.md), responder’s direct cue-bid after 1♦ and a natural 1♥ or 1♠ overcall shows diamond support and 10+ HCP.

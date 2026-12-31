@@ -16,11 +16,7 @@ After takeout, bid cheaply with a minimum, jump to invite, cue-bid to force. Pas
 
 ## Advancing a major overcall
 
-Simple support competes. A cue-bid shows at least invitational support unless a specific agreement applies. A new suit from an unpassed hand is natural, F1.
-
-- **(1♦)–1M–(pass)**. An unpassed advancer uses 2♣ with at least three trumps and 10+ points. A passed hand uses 2♣ naturally without support and cue-bids with a maximum and three or more trumps.
-- **(1♣)–1M–(pass)**. Natural 2NT shows 13–15 HCP with a club stopper and fewer than three trumps. With six of the major, allow for two opposite in hand evaluation only.
-- **They have bid two suits.** The cheaper cue-bid shows three trumps and the dearer four, invitational or better. After (1♣)–1♥–(1♠), 2♣ is natural and 2♠ shows heart support.
+After partner’s 1♥ or 1♠ overcall and a pass, check whether you have already passed. **Unpassed, use [2♣ Drury](drury.md) with 10+ SP and three or more trumps**, even over a 1♣ opening. A simple raise shows 6–9 SP. If you have passed or both opponents have bid suits, see [when Drury is off](drury.md#when-drury-is-off).
 
 ## Reopening after a suit opening and two passes
 
