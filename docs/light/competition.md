@@ -2,6 +2,8 @@
 
 [Polish Club Light](index.md) · Trial edition 1 · [Table card](light-card.pdf)
 
+For an artificial overcall showing two suits, use [the two-suiter defence](two-suiters.md).
+
 ## Start with the role of the bidder
 
 | Auction | Our agreement |

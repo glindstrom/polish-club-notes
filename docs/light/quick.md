@@ -48,6 +48,8 @@
 | Against 1NT | X strong NT shows 5m and 4M, X weak NT 13+ takeout. 2♣ both majors, 2♦ one long major, 2M major and minor, 2NT minors |
 | (Weak 2M)–X–(pass) | 2NT requests 3♣ for weak escapes. Direct three in a new suit 8–11. Cue asks for a stopper without four in other major |
 
+**Their two-suiter** X 9+ penalty interest. Over unusual 2NT match lower to lower, higher to higher. Direct bids compete. Over Michaels showing the other major and a minor, cue their major with invitational or better support.
+
 ### When to stop
 
 **1♦–1♥–2♠** shows six or more diamonds and three hearts. **1♦–1♠–2♥** shows five or more diamonds and four hearts or six or more diamonds and three spades. Both 15–17 F1.

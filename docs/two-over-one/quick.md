@@ -55,6 +55,8 @@ Against 1NT, X 15+, 2♣ both majors 5–4 or better, other two-level suits natu
 
 After a 1M overcall and pass, 2M 6–10 SP, cue 11+ with three or more F1, 2NT 13+ with four GF. Overcall 10–16, direct 1NT 15–18 with a stopper. Cue a minor for both majors, a major for the other major and a minor. Jump 2NT lowest two. Double then new suit shows a strong five or more, NF after a forced minimum and F1 after a positive jump.
 
+**Their two-suiter** X 9+ penalty interest. Over unusual 2NT match lower to lower, higher to higher. Direct bids compete. Over Michaels showing the other major and a minor, cue their major with invitational or better support.
+
 ### RKCB 0314 · specific kings
 
 Direct 4NT over natural NT without agreed trumps invites slam. Check side controls before RKCB. Never show a void or cue a small singleton in partner’s long suit. 5♣ 0/3, 5♦ 1/4, 5♥/5♠ two without/with queen. Show queen with ten trumps known only to you. Useful void, 5NT even usually excluding zero, six in lower void or six of trumps with higher void for odd.

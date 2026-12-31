@@ -2,6 +2,8 @@
 
 [2/1 GF](index.md) · Trial edition 1 · [Table card](two-over-one-card.pdf)
 
+For an artificial overcall showing two suits, use [the two-suiter defence](two-suiters.md).
+
 ## Rotating Sputnik
 
 Use transfers after these three natural overcalls only. Showing a major requires 6+ HCP and at least four cards. With both majors show the longer first, hearts with equal length.

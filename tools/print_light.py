@@ -7,10 +7,10 @@ from playwright.sync_api import sync_playwright
 
 if sys.argv[1:] == ["two-over-one"]:
     folder, label, guide_name, card_name = "two-over-one", "2/1 GF", "two-over-one", "two-over-one-card"
-    chapters = "index principles minors reverse majors haxan continuations checkback nt twos competition defence slam".split()
+    chapters = "index principles minors reverse majors haxan continuations checkback nt twos competition two-suiters defence slam".split()
 elif not sys.argv[1:]:
     folder, label, guide_name, card_name = "light", "Polish Club Light", "polish-club-light", "light-card"
-    chapters = "index principles club suits nt twos competition defence drury preempts slam differences".split()
+    chapters = "index principles club suits nt twos competition two-suiters defence drury preempts slam differences".split()
 else:
     raise SystemExit("Usage: print_light.py [two-over-one]")
 root = Path(__file__).resolve().parents[1] / "docs" / folder
