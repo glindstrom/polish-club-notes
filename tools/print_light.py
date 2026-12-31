@@ -45,6 +45,10 @@ with sync_playwright() as pw:
     browser = pw.chromium.launch(channel="chrome")
     page = browser.new_page()
     guide = [(root / (k+".md")).read_text() for k in chapters]
+    if folder == "light":
+        pos = chapters.index("competition")
+        first, second = guide[pos].split("## Is double an invitation?")
+        guide[pos:pos+1] = [first, "# Competitive invitations and 1♦\n\n## Is double an invitation?" + second]
     quick = ["# "+x for x in (root/"quick.md").read_text().split("\n## ")[1:]]
     for name, sections in [(guide_name,guide), (card_name,quick)]:
         body = ""

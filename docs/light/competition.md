@@ -6,7 +6,7 @@
 
 | Auction | Our agreement |
 |---|---|
-| Partner opens, they overcall naturally | Negative double seeks unbid majors. Natural NT promises a stopper |
+| Partner opens, they overcall naturally | Check for transfers first. Otherwise double seeks unbid majors. Direct natural NT promises a stopper |
 | They double our opening | Redouble shows strength, normally 10+. A simple raise keeps its meaning |
 | 1♦–(X) | 1M shows a good suit, NF. 5–9 or 10+ with diamond support. Opener may pass. With 10+ use XX if unwilling to risk a pass |
 | They overcall our agreed major | Apply the invitation rule below only in its stated position |
@@ -18,7 +18,16 @@
 
 Over double, pass with 0–6 without long diamonds. 1♦ is natural with five or more, 0–6, NF. 1M shows four or more, 7+, F1. 1NT shows 8–10 without a four-card major. XX shows 10+ with penalty interest.
 
-**Light trial over a natural one-level suit overcall.** Bid naturally. 1M shows four or more, 7+, F1. 1NT shows 7–10 with a stopper. A new minor at two shows five or more, 10+, F1. Double seeks an unbid major. A cue-bid asks for a stopper. Once opener shows 18+ opposite a promised 7+, play at least game.
+**Transfers over natural 1♦ and 1♥.** X shows the next available major. All transfers below require one round and promise 7+ HCP.
+
+| After our 1♣ | X | 1♥ | 1♠ | Direct 1NT |
+|---|---|---|---|---|
+| (1♦) | 4+ hearts | 4+ spades | Transfer to NT | 7–10, diamond stopper |
+| (1♥) | 4+ spades | Unavailable | Transfer to NT | 7–10, heart stopper |
+
+After **1♣–(1♦)–X–(pass)**, opener’s 1♥ shows exactly three hearts and 2♥ exactly four, both 12–14. After **1♣–(1♦)–1♠–(pass)**, 1NT shows 12–14 and may lack a diamond stopper. With 18+, 2♦ denies a stopper and 2NT shows one.
+
+Over (1♠), X shows four hearts. Over any of these suit overcalls a new minor at two shows 10+, five or more, F1. Cue their suit to ask for a stopper without an unbid four-card major. Once opener shows 18+ opposite 7+, game is compulsory.
 
 ## Is double an invitation?
 

@@ -6,6 +6,7 @@
 
 ## Keep the anchors
 
+- [Transfers after 1♣](competition.md) over natural 1♦ and 1♥. Double shows the next available major and 1♠ transfers to NT.
 - Three meanings for 1♣, the negative 1♦ response, positive majors and Odwrotka.
 - Weak direct 2♥ with both majors over 1m. Keep the distinction between the 1NT and 2♣ rebids after a spade response.
 - Mixed 1♦–3♦, Smolen showing the four-card major, and the partnership rules for control bids, keycard voids and the trump queen.
@@ -15,7 +16,6 @@
 | Area | Light treatment |
 |---|---|
 | Strong club | Use natural strong jumps to a minor over 1M. In particular 1♣–1♥–3♣ shows clubs. Full PC can show diamonds and clubs artificially |
-| Interference over 1♣ | After a natural one-level suit overcall, use natural responses even over 1♦. Drop the full system’s transfers here |
 | Odwrotka | Keep the length and strength steps. Continue naturally with a side suit or explicit support instead of memorising separate follow-up trees |
 | Major raises | Use one invitation principle after their three-level competition. The full pair agreement after a direct double is the starting point |
 | Multi | After 2NT, show the major at three with minimum and at four with maximum |
