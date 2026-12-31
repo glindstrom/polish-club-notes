@@ -41,7 +41,9 @@ After 1♥–1♠ or 1M–1NT, opener’s 2♣ is F1 with 4+ clubs up to 16 or a
 
 ### Competition
 
-Over their 1♥ after 1m, X four spades, 1♠ five. Over 1♠, X four or more hearts, 2♥ five and 10+ F1. After 1M and a one-level overcall, 3M obstructs, cue 10+ SP with three or more, 2NT GF four or more.
+**Rotating Sputnik.** After 1♣–(1♦), X shows hearts and 1♥ shows spades. After 1m–(1♥), X shows spades. Majors 4+ cards, 6+ HCP. Accept at one with three, two with four or more. In all three auctions 1♠ transfers to NT. Opener may lack a stopper. Direct 1NT shows one, usually 8–10 HCP.
+
+Over 1m–(1♠), X four or more hearts, 2♥ five and 10+ F1. After 1M and a one-level overcall, 3M obstructs, cue 10+ SP with three or more, 2NT GF four or more.
 
 Overcall 10–16, direct 1NT 15–18 with a stopper. Cue a minor for both majors, a major for the other major and a minor. Jump 2NT lowest two. Double then new suit shows a strong five or more, NF after a forced minimum and F1 after a positive jump.
 

@@ -2,17 +2,27 @@
 
 [2/1 GF](index.md) · Trial edition 1 · [Table card](two-over-one-card.pdf)
 
-## A natural one-level overcall
+## Rotating Sputnik
 
-After a minor opening, show the unbid majors first. Use a negative double to distinguish four cards from five or to keep the bidding low.
+Use transfers after these three natural overcalls only. Showing a major requires 6+ HCP and at least four cards. With both majors show the longer first, hearts with equal length.
 
-| Auction | Double | Natural alternative |
-|---|---|---|
-| 1♣–(1♦) | Exactly 4–4 majors, 6+ HCP | 1M shows four or more, 6+ |
-| 1m–(1♥) | Exactly four spades, 6+ | 1♠ shows five or more, 6+ |
-| 1m–(1♠) | Four or more hearts, 6+ | 2♥ shows five or more, 10+, F1 |
+| Auction | Double | 1♥ | 1♠ |
+|---|---|---|---|
+| 1♣–(1♦) | Hearts | Spades | Transfer to NT |
+| 1♣–(1♥) | Spades | Unavailable | Transfer to NT |
+| 1♦–(1♥) | Spades | Unavailable | Transfer to NT |
 
-A direct 1NT shows a stopper and usually 8–10 HCP. After a minor opening, 2NT is natural with a stopper and 11–12 HCP. After a major opening it shows support.
+**After a major transfer and a pass**, bid the major at one with exactly three cards or at two with four or more. Neither action promises extras. With support and a game force, cue their suit instead. Without three, describe the hand naturally, preferring 1NT with a stopper.
+
+After **1♦–(1♥)–X–(pass)–1♠**, responder may pass with four spades. With five facing three, show the fit according to playing strength.
+
+**After 1♠ and a pass**, opener normally bids 1NT even without a stopper. Responder takes responsibility for the stopper and may pass, invite or bid game. With unsuitable shape opener can bid naturally instead. A direct 1NT by responder shows a stopper and usually 8–10 HCP.
+
+**Over 1m–(1♠)** there are no transfers. X shows 4+ hearts and 6+ HCP. 2♥ shows 5+ hearts and 10+ HCP, F1.
+
+## Raises after a one-level overcall
+
+After 1m, 2NT is natural with a stopper and 11–12 HCP. After 1M it shows support.
 
 | Support | Our minor | Our major |
 |---|---|---|
