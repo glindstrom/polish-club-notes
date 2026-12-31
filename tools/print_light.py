@@ -1,11 +1,19 @@
 """Build from Markdown using Python Markdown and Playwright with installed Chrome."""
 from pathlib import Path
 import re
+import sys
 import markdown
 from playwright.sync_api import sync_playwright
 
-root = Path(__file__).resolve().parents[1] / "docs" / "light"
-chapters = "index principles club suits nt twos competition defence preempts slam differences".split()
+if sys.argv[1:] == ["two-over-one"]:
+    folder, label, guide_name, card_name = "two-over-one", "2/1 GF", "two-over-one", "two-over-one-card"
+    chapters = "index principles minors majors haxan continuations checkback nt twos competition defence slam".split()
+elif not sys.argv[1:]:
+    folder, label, guide_name, card_name = "light", "Polish Club Light", "polish-club-light", "light-card"
+    chapters = "index principles club suits nt twos competition defence preempts slam differences".split()
+else:
+    raise SystemExit("Usage: print_light.py [two-over-one]")
+root = Path(__file__).resolve().parents[1] / "docs" / folder
 css = """
 @page {size:A4; margin:0}
 * {box-sizing:border-box}
@@ -27,8 +35,8 @@ td:first-child {font-weight:bold;min-width:30mm}
 .red {color:#b3303f} th .red {color:#ffcbcb}
 """
 def prepare(text):
-    text = text.replace("# Light · ", "# ", 1)
-    text = re.sub(r"^\[Polish Club Light\].*|^\[Download the A4.*", "", text, flags=re.M)
+    text = text.replace("# Light · ", "# ", 1).replace("# 2/1 GF · ", "# ", 1)
+    text = re.sub(r"^\[(?:Polish Club Light|2/1 GF)\].*|^\[Download the A4.*", "", text, flags=re.M)
     text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
     html = markdown.markdown(text, extensions=["tables"])
     return re.sub("([♥♦])", r"<span class=red>\1</span>", html)
@@ -38,11 +46,11 @@ with sync_playwright() as pw:
     page = browser.new_page()
     guide = [(root / (k+".md")).read_text() for k in chapters]
     quick = ["# "+x for x in (root/"quick.md").read_text().split("\n## ")[1:]]
-    for name, sections in [("polish-club-light",guide), ("light-card",quick)]:
+    for name, sections in [(guide_name,guide), (card_name,quick)]:
         body = ""
         for i, section in enumerate(sections,1):
-            body += f"<article><header><span>POLISH CLUB LIGHT</span><span>TRIAL EDITION 1</span></header><main>{prepare(section)}</main><footer><span>POLISH CLUB NOTES</span><span>{i:02} / {len(sections):02}</span></footer></article>"
-        page.set_content(f"<meta charset=utf-8><title>Polish Club Light</title><style>{css}</style>{body}")
+            body += f"<article><header><span>{label.upper()}</span><span>TRIAL EDITION 1</span></header><main>{prepare(section)}</main><footer><span>POLISH CLUB NOTES</span><span>{i:02} / {len(sections):02}</span></footer></article>"
+        page.set_content(f"<meta charset=utf-8><title>{label}</title><style>{css}</style>{body}")
         sizes = page.locator("article").evaluate_all("""els=>els.map(el=>{
             const main=el.querySelector("main"),foot=el.querySelector("footer");
             for(let s=12;s>=9;s-=.1){

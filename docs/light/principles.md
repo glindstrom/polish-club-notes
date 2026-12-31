@@ -21,7 +21,7 @@
 
 ## Value the fit once
 
-Use high-card points (HCP) for notrump. With an established major fit use support points (SP). Count a void, singleton or doubleton as 3, 2 or 1. Allow one extra point for a sixth trump. Avoid counting the same trick twice, especially a singleton honour and shortness in that suit.
+Use high-card points (HCP) for notrump. With an established major fit use support points (SP). Count a void, singleton or doubleton as 3, 2 or 1. Add one point for each trump beyond eight in the combined fit. Count this once per partnership. A 6–2 fit adds zero, 6–3 adds one and 5–5 adds two. Avoid counting the same trick twice, especially a singleton honour and shortness in that suit.
 
 | Target | Working partnership total |
 |---|---|

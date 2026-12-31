@@ -5,12 +5,9 @@
 Hand evaluation in the Polish Club system uses Honor, Length, Distribution, Fit, and Misfit points, with adjustments for opponents’ suit and balanced hands (based on Patrik Darricades’ Optimal Hand Evaluation).
 
 ### Support Points
-Used when raising partner’s major suit.
+With a known major fit, start with HCP and add 3 for a side void, 2 for a singleton or 1 for a doubleton.
 
-- **Responder**: HCP + void=3 / singleton=2 / doubleton=1 in side suits + 1 per trump beyond 3
-- **Opener**: HCP + void=3 / singleton=2 / doubleton=1 in side suits + 1 per trump beyond 5
-
-*Trump bonus: +1 for each trump in the combined fit beyond 8 (responder’s 4th+, opener’s 6th+).*
+**Trump bonus.** Add one point for each trump beyond eight in the combined fit. Count this once per partnership. A 6–2 fit adds zero, 6–3 adds one and 5–5 adds two. Use your own length and the length partner has shown.
 
 ### Honor Points
 - **A**: 4.5 pts  

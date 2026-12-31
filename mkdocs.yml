@@ -45,6 +45,20 @@ nav:
       - Slam Bidding: light/slam.md
       - Differences from Full PC: light/differences.md
       - Quick Reference: light/quick.md
+  - 2/1 GF:
+      - Overview: two-over-one/index.md
+      - Game Forces and Evaluation: two-over-one/principles.md
+      - Minor Openings: two-over-one/minors.md
+      - Major Openings: two-over-one/majors.md
+      - Hybrid Häxan: two-over-one/haxan.md
+      - Choosing the Contract: two-over-one/continuations.md
+      - Checkback: two-over-one/checkback.md
+      - Notrump Openings: two-over-one/nt.md
+      - Strong Club and Preempts: two-over-one/twos.md
+      - When They Intervene: two-over-one/competition.md
+      - Overcalls and Doubles: two-over-one/defence.md
+      - Slam Bidding: two-over-one/slam.md
+      - Quick Reference: two-over-one/quick.md
   - Openings:
       - Opening Bids: openings/overview.md
       - Opening Guidelines (Simulation): openings/simulation-opening-guidelines.md

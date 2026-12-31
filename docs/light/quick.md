@@ -19,6 +19,8 @@
 
 ### Strong club and fit
 
+**Support points** add one per combined trump beyond eight, once per pair. 6–2 adds zero, 6–3 one, 5–5 two.
+
 **1♣–1♦** can face zero. 1M may be three. 1NT 18–20, 2NT 23–24, systems on. 2♦ GF, 2♥ waits. After positive 1M, 18+ shown commits to game. 1♣–1♠–2♥ promises five hearts.
 
 **Odwrotka** 1♣–1M–2♦, 18+ with three or more, GF. From 2♥, weak then strong with four, five, six, seven. Confirm trumps later.
