@@ -59,6 +59,8 @@ After a 1M overcall and pass, 2M 6–10 SP, cue 11+ with three or more F1, 2NT 1
 
 ### RKCB 0314 · specific kings
 
-Direct 4NT over natural NT without agreed trumps invites slam. Check side controls before RKCB. Never show a void or cue a small singleton in partner’s long suit. 5♣ 0/3, 5♦ 1/4, 5♥/5♠ two without/with queen. Show queen with ten trumps known only to you. Useful void, 5NT even usually excluding zero, six in lower void or six of trumps with higher void for odd.
+**GF trumps.** Raise to 3M with eight shown or choose 4m in our shared minor. 3m leaves NT open. Over a natural six-card or longer 3M rebid, an unshown side suit at four shows control and 2+ trumps. Special meanings first.
+
+Direct 4NT over natural NT without agreed trumps invites slam. Check side controls before RKCB. Use agreed trumps, else the only 6+ among our latest natural suit bids, else the last natural suit. Never show a void or cue a small singleton in partner’s long suit. 5♣ 0/3, 5♦ 1/4, 5♥/5♠ two without/with queen. Show queen with ten trumps known only to you. Useful void, 5NT even usually excluding zero, six in lower void or six of trumps with higher void for odd.
 
 Queen ask skips trumps. Cheapest trump denies, side suit shows king with queen, 5NT queen without a showable king. Asker’s 5NT asks for lowest side king below six of trumps.

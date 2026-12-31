@@ -28,3 +28,5 @@ With a minimum, complete a transfer to your suit. Responder may pass. Any contin
 - **3NT** is to play.
 
 Three-card support establishes a fit only if responder has shown five. Opposite four it offers a choice. Returning to opener’s minor at four then selects that minor with slam interest.
+
+**Trial example.** 1♣–1♥–2♦–3♦–3♥–3♠–4♦. The diamond raise leaves 3NT open. Opener shows three hearts opposite a possible four. With only spades unresolved, 3♠ asks for a stopper. It shows no control. Now 4♦ selects diamonds and 4NT asks for diamond keycards. See [slam bidding](slam.md).

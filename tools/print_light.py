@@ -45,11 +45,13 @@ with sync_playwright() as pw:
     browser = pw.chromium.launch(channel="chrome")
     page = browser.new_page()
     page_breaks = {
+        "slam": [("Which suit counts for 4NT?", "Keycards and follow-ups")],
         "club": [("After a positive major", "1♣ and a positive major")],
         "suits": [("1♥ and 1♠ responses", "Major openings")],
         "competition": [("After they intervene over 1M", "Doubles and overcalls"),
                         ("Is double an invitation?", "Competitive invitations and 1♦")],
     } if folder == "light" else {
+        "slam": [("Is 4NT a keycard ask?", "Keycards and follow-ups")],
         "minors": [("After 1♣–1M–2M", "Opener raises our major")],
         "defence": [("Strength double", "Takeout and strength doubles")],
         "competition": [("Our major followed by a natural overcall", "Competitive responses")],

@@ -2,13 +2,30 @@
 
 [2/1 GF](index.md) · Trial edition 1 · [Table card](two-over-one-card.pdf)
 
-## Set trumps before asking
+## When do controls start?
 
-Distinguish a natural game try after 1M–2M and the shortness bids after 1M–3M from a control bid. In a game force, once a fit is fixed and no special meaning applies, show the cheapest side control. An ace, king, singleton or void can control a suit. Never cue a small singleton or show a void in partner’s long suit.
+**Trial in uncontested auctions.** Apply special meanings first, including shortness asks, transfers and game tries. A simple preference or a passable bid does not start control bidding.
 
-Try to exclude two fast losers in every side suit before asking. Check entries, the source of trick twelve and, for a grand slam, trick thirteen. A control bid alone does not locate a king.
+| In a game force | What partner knows |
+|---|---|
+| Raise to 3M | Trumps are fixed with eight or more cards shown between us. Three opposite a possible four offers a choice |
+| Raise to 3m | Real support. Keep 3NT in play. With two suits unresolved show a stopper, with one ask for help |
+| Choose 4m in a minor both have shown naturally | This minor is trumps, even if opener returns to it |
+| Repeat your own major at three showing six or more | Unless already agreed, partner can still suggest 3NT. A side suit at four that neither player has shown naturally accepts the major with at least two cards and shows a control |
 
-Direct 4NT over partner’s natural NT without agreed trumps is quantitative, even after a natural suit bid. In 1♠–2♦–2NT–4NT opener may pass. An artificial NT call does not trigger this rule. **Trial.** Without a raise, direct 4NT after a simple major transfer completion or a major reply to Stayman is also quantitative. After 1NT–2♦–2♥–4NT, opener may pass. Agree hearts first to ask for keycards. For a keycard ask, agreed trumps take priority. Otherwise inspect each player’s latest suit bid. If exactly one showed six or more, use that suit. If both or neither did, use the last suit bid. Clarify the fit before asking if an artificial call could mislead partner.
+Before trumps are fixed, raising a previously shown minor to four selects that minor in a game force. An artificial 1♣ or fourth-suit enquiry does not show a natural suit.
+
+Once trumps are fixed, a side suit below game shows a control, even in a previously bid suit. It never changes trumps. A direct game bid shows less slam interest.
+
+An ace, king, singleton or void can control a suit. Never cue a small singleton or show a void in partner’s long suit.
+
+A skipped suit denies a showable control only if both players knew control bidding had started and the bid was available. Try to exclude two fast losers in every side suit before asking. Check entries, the source of trick twelve and, for a grand slam, trick thirteen. A control bid alone does not locate a king.
+
+## Is 4NT a keycard ask?
+
+Direct 4NT over partner’s natural NT without agreed trumps is quantitative, even after a natural suit bid. In 1♠–2♦–2NT–4NT opener may pass. An artificial NT call does not trigger this rule. **Trial.** Without a raise, direct 4NT after a simple major transfer completion or a major reply to Stayman is also quantitative. After 1NT–2♦–2♥–4NT, opener may pass. Agree hearts first to ask for keycards.
+
+**Only for RKCB**, use agreed trumps first. Otherwise compare each player’s latest natural suit bid. If exactly one promised six or more, that suit counts. If both or neither did, use the last natural suit bid. Count a transfer by its target, never the relay suit. Ignore artificial enquiries, stopper bids and controls. This fallback does not start control bidding.
 
 ## 4NT · Roman Keycard Blackwood 0314
 

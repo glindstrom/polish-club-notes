@@ -49,8 +49,14 @@ With four trumps check the [jump raise](suits.md) first, including 4441. Otherwi
 
 Opener shows a side suit naturally or confirms the major. Agree trumps before asking for keycards. A step response alone does not set trumps.
 
+## Spade rebids after 1♣–1♥
+
+**Trial.** Jump directly to 2♠ with 18+ and a good six-card or longer suit. After 1♠–1NT, opener’s 2♠ shows five or more, GF. If responder bids 2NT, a further 3♠ shows six or more. Now 4♦ accepts spades and shows control. See [slam bidding](slam.md).
+
 ## After 1♣–1M–2♣
 
 With 7–8, repeating M, bidding 2NT or raising clubs is NF. Artificial 2♦ forces one round. Opener bids the other major artificially with 18+, GF. Other replies are natural, 15–17.
+
+**Trial after a heart response.** Over 2♦, opener’s 2♥ shows three hearts, 15–17, NF. Responder may pass with five hearts or invite with 3♥. With game values, 2♠ asks for more information, GF, with no promise of spade length. Show four diamonds with 3♦, otherwise bid 2NT with a spade stopper or 3♣ without one. Responder’s 3♥ now shows five or more and sets hearts. Over 3♦, 4♦ sets diamonds.
 
 **After a spade response**, 2♦ denies four hearts. Instead 2♥ shows 10+, five spades and four hearts, GF. Raise hearts with four, otherwise show three spades with 2♠. Without a fit, bid 2NT with a diamond stopper. Without one, rebid six clubs or ask with 3♦ on five clubs.

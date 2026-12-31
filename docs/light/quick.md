@@ -60,6 +60,8 @@
 
 ### Roman Keycard 1430
 
-Direct 4NT over natural NT without agreed trumps invites slam. For RKCB use agreed trumps first. Otherwise use the unique six-card suit shown by a player’s latest suit bid, else the last suit bid. 5♣ 1/4, 5♦ 0/3, 5♥ two without queen, 5♠ two with queen. Show queen with ten trumps known only to you.
+**GF trumps.** Raise to 3M with eight shown or choose 4m in our shared minor. 3m leaves NT open. Over a natural six-card or longer 3M rebid, an unshown side suit at four shows control and 2+ trumps. Special meanings first.
+
+Direct 4NT over natural NT without agreed trumps invites slam. For RKCB use agreed trumps first. Otherwise use the unique six-card suit shown by a player’s latest natural suit bid, else the last natural suit bid. 5♣ 1/4, 5♦ 0/3, 5♥ two without queen, 5♠ two with queen. Show queen with ten trumps known only to you.
 
 Useful void with even count usually 5NT except zero. Odd count, six of lower void or six of trumps with higher void. Queen ask skips trumps. Then count all steps, no queen first, then queen with 0–3 side kings. After 5♥ or 5♠ the cheapest non-trump step asks for side kings. Check the highest possible reply before asking.

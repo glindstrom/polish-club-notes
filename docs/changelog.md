@@ -3,6 +3,10 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.2] - 2026-12-31
+### Clarified
+- [Light](light/slam.md) and [2/1 GF](two-over-one/slam.md) distinguish descriptive support, stopper enquiries and control bids. Both trial guides explain how to choose the key suit when no trump suit has been agreed. The full Polish Club agreements are unchanged.
+
 ## [1.7.1] - 2026-12-31
 ### Added
 - [Light](light/two-suiters.md) and [2/1 GF](two-over-one/two-suiters.md) now have a trial defence against two-suited overcalls. The guides distinguish unusual 2NT from an overcall showing one major and an unknown minor, and explain when cue-bids ask for stoppers. The full Polish Club agreements are unchanged.
