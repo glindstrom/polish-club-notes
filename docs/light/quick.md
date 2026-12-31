@@ -1,0 +1,54 @@
+# Light · Quick reference
+
+[Polish Club Light](index.md) · Trial edition 1 · [Table card](light-card.pdf)
+
+[Print the two-page A4 card](light-card.pdf) · [Read the full Light guide](index.md)
+
+## 1 · Our side opens
+
+| Opening | Remember |
+|---|---|
+| 1♣ | 12–14 balanced, 15–17 clubs, 18+ any. 1♦ negative 0–6 or 7–11 minors. 1M 7+ four. 2m GF five |
+| 1♦ | 12–17 five, 4441 with four, or 12–15 with four and five clubs. 1M 5+. 2♣ GF. 2♦ 10+ support. 3♦ mixed |
+| Either minor | 1NT 7–10, 2NT 11–12, 2♠ balanced GF. 2♥ weak 5♠ and 4♥, 7–9 over clubs, 5–9 over diamonds |
+| 1M | 12–17 five. 1NT 7–11 without fit. Two-over-one GF. 2M 6–10 SP, 2NT invitational raise or 13–15 SP flat. 3M preempt |
+| 1NT / 2NT | 15–17 / 21–22. Stayman, transfers. Smolen jumps in the four-card major after negative Stayman |
+| 2♣ | 11–14, six clubs or five and four M. 2♦ asks. Show M first. 3♣ minimum, 2NT maximum balanced. Over 3♣, 3M natural and 3♦ probes |
+| 2♦ | Multi 6–10, six in a major. 2M pass or correct. 2NT GF, bid M at three minimum or four maximum |
+| 2M | 6–10, five and a minor, 4+ or 5+ vulnerable. 2NT asks. Bid minor with minimum or 5–4, 3♥ clubs or 3♠ diamonds with maximum 5–5 |
+
+### Strong club and fit
+
+**1♣–1♦** can face zero. 1M may be three. 1NT 18–20, 2NT 23–24, systems on. 2♦ GF, 2♥ waits. After positive 1M, 18+ shown commits to game. 1♣–1♠–2♥ promises five hearts.
+
+**Odwrotka** 1♣–1M–2♦, 18+ with three or more, GF. From 2♥, weak then strong with four, five, six, seven. Confirm trumps later.
+
+**1♦–1M–2M–2NT** asks. Three trumps and both minors 3♣/3♦ min/max. Three spades and four hearts 3♥/3NT. Four trumps 3M/4M.
+
+**Checkback** after 1m–1M–1NT, 1♥–1♠–1NT or 1m–1♥–1♠. 2♣ requests 2♦, pass or invite. Direct 2♦ GF. Direct 2♥ after 1m–1♠–1NT weak. After 1♣–1♠–2♣, 2♥ GF.
+
+## 2 · Competition and slam
+
+| Situation | First choice |
+|---|---|
+| They overcall | Negative X seeks majors. Natural NT needs a stopper. Cue with known major fit invites or better |
+| 1♣–(natural one-level suit) | Natural responses, no transfers. 1M 7+ F1, 1NT 7–10 with a stop |
+| 1♦–(1♥) | 1♠ transfers to NT. Then 2♥ asks. With stop 2NT min / 3NT max. Without 3♦ min / 3♥ max F1 |
+| Simple 2M raise, they bid below 3M at three | 3M competes. X invites with their fit or no free suit. Else X penalty-oriented, cheapest free suit invites |
+| We overcall | Five cards, normally 10+ on 5332. Over ordinary or Polish 1♣, 2♦ both majors |
+| (1♦)–1M–(pass) | Unpassed 2♣ 10+ with support. Passed 2♣ natural, cue with a maximum and 3+ trumps |
+| Natural NT | Direct 1NT 15–17. Balance 1NT 11–15, X then NT 16–18, jump 2NT 19–21 over one. Systems on |
+| Against 1NT | X strong NT shows 5m and 4M, X weak NT 13+ takeout. 2♣ both majors, 2♦ one long major, 2M major and minor, 2NT minors |
+| (Weak 2M)–X–(pass) | 2NT requests 3♣ for weak escapes. Direct three in a new suit 8–11. Cue asks for a stopper without four in other major |
+
+### When to stop
+
+**F1** requires one round. **GF** requires game. After 1♦–1♥–2♠, 1♦–1♠–2♥, 1♦–1M–2NT or 1♥–1♠–2NT, exits are own major at two, 3♦ after 1♦ and 3NT. Other bids below game force.
+
+**Holds or controls?** In GF looking for NT, two unresolved suits show, one asks. With agreed trumps, cue cheapest control. Never show a void or cue a small singleton in partner’s long suit.
+
+### Roman Keycard 1430
+
+Agreed trumps first. Otherwise use the unique six-card suit shown by a player’s latest suit bid, else the last suit bid. 5♣ 1/4, 5♦ 0/3, 5♥ two without queen, 5♠ two with queen. Show queen with ten trumps known only to you.
+
+Useful void with even count usually 5NT except zero. Odd count, six of lower void or six of trumps with higher void. Queen ask skips trumps. Then count all steps, no queen first, then queen with 0–3 side kings. Check the highest possible reply before asking.

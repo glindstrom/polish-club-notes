@@ -1,0 +1,31 @@
+# Light · Two-level openings
+
+[Polish Club Light](index.md) · Trial edition 1 · [Table card](light-card.pdf)
+
+## Precision 2♣
+
+With 11–14, show six clubs or five and a four-card major. A direct 2M is natural, five or more, NF. 3♣ invites with support. A jump to three in a new suit invites with six. 3NT is to play. **2♦ asks for shape with at least invitational values.** It promises no diamond length.
+
+| Opener rebids | Meaning |
+|---|---|
+| 2♥ / 2♠ | Four in the major, any strength |
+| 2NT | Maximum with six clubs and no singleton |
+| 3♣ | Minimum with six clubs |
+| 3♦ / 3♥ / 3♠ | Maximum with six clubs and shortness in the suit bid |
+| 3NT | Solid clubs, maximum, no singleton |
+
+After a major reply, 3M invites and 4M ends the auction. **Trial default** with slam interest and support is to force first with a new suit, then raise below game if possible. Over 2NT, 3♦ asks about major stoppers. Show one, or bid 3NT with both.
+
+**After the minimum 3♣**, 3♥ and 3♠ are natural, F1, seeking a fit. Use 3♦ to explore major stoppers. In Light, give stopper information first, showing hearts with both, then bid NT with the remaining stopper. Return to clubs without a suitable stop. A direct pass on 3♣ is allowed.
+
+## Multi 2♦
+
+Usually 6–10 with a six-card major. Four in the other major argues against opening. 2♥ and 2♠ are pass or correct. Over 2♠ with hearts, correct to 3♥. 3♦ invites with both fits, 3♥ obstructs with both. 4♦ asks opener to name the major at game.
+
+**Light trial** after 2NT, GF. Show the major at three with a minimum and four with a maximum. When in doubt, upgrade a good suit and outside controls.
+
+## Weak 2♥ and 2♠
+
+Usually 6–10 with five in the major and a minor of at least four, five vulnerable. Three in the other major is a warning against opening. 3♣ is pass or correct to diamonds. 3♦ invites in opener’s major. A raise to three obstructs. 2♠ over 2♥ is natural, NF.
+
+**2NT asks for strength and the minor.** With a minimum or 5–4, name the minor at three. Responder may pass. With a maximum and 5–5, 3♥ shows clubs and 3♠ diamonds. All other continuations are GF.

@@ -3,6 +3,10 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.0] - 2026-12-31
+### Added
+- [Polish Club Light](light/index.md), a separate trial system with a printable guide and a two-page quick reference. Full-system bidding agreements remain unchanged.
+
 ## [1.4.32] - 2026-12-30
 ### Fixed
 - Smolen after 1NT–2♣–2♦ shows four cards in the bid major and five in the other. Opener’s 3♠ after 3♥ shows support and is forcing.

@@ -32,6 +32,19 @@ plugins:
   - search
 nav:
   - Home: index.md
+  - Polish Club Light:
+      - Overview: light/index.md
+      - General Principles: light/principles.md
+      - The Three-Way Club: light/club.md
+      - Diamonds and Majors: light/suits.md
+      - Notrump and Checkback: light/nt.md
+      - Two-Level Openings: light/twos.md
+      - When They Intervene: light/competition.md
+      - Overcalls and Balancing: light/defence.md
+      - Defending 1NT and Preempts: light/preempts.md
+      - Slam Bidding: light/slam.md
+      - Differences from Full PC: light/differences.md
+      - Quick Reference: light/quick.md
   - Openings:
       - Opening Bids: openings/overview.md
       - Opening Guidelines (Simulation): openings/simulation-opening-guidelines.md

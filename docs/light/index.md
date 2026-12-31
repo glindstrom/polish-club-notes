@@ -1,0 +1,37 @@
+# Polish Club Light
+
+**A partnership guide for trial play** · Edition 1
+
+Play this as a separate system. Start with the opening table, learn the forcing rules, then agree on the competitive calls. An auction you cannot find follows the defaults on the [principles page](principles.md). A special agreement in the full notes does not carry over automatically.
+
+[Download the A4 guide](polish-club-light.pdf) · [Two-page table card](light-card.pdf) · [Quick reference](quick.md)
+
+**Status.** The [comparison](differences.md) lists the shared agreements and the Light changes. Treat the whole edition as a trial. A paragraph marked **Trial** gives a working answer where the earlier card left a gap.
+
+## Opening map
+
+| Call | First and second seat |
+|---|---|
+| 1♣ | 12–14 balanced, 15–17 with long clubs, or 18+ any shape |
+| 1♦ | 12–17, normally five diamonds. Also 4441 with four diamonds, or 12–15 with four diamonds and five clubs |
+| 1♥ / 1♠ | 12–17, five or more |
+| 1NT | 15–17 balanced. With a five-card major in 5332, prefer 1NT on 15 or a poor 16 |
+| 2♣ | 11–14, six clubs or five and a four-card major |
+| 2♦ | Multi, usually 6–10 with a six-card major |
+| 2♥ / 2♠ | Usually 6–10, five in the major and a minor of four or more, five when vulnerable |
+| 2NT | 21–22 balanced |
+| 3 in a suit | Preemptive, normally six or more |
+| 3NT | Solid long minor. Natural in third or fourth seat |
+| 4 in a suit | Natural preempt |
+
+## Choosing between openings
+
+Use the specific balanced opening before the strong club. With 4441 and four diamonds choose 1♦. With five clubs and four diamonds, use 1♦ through 15 unless the hand better fits 1NT. With six clubs and a normal 15 count use 1♣. A sound playing hand may open with 11. Discount a flat 4333 and unsupported singleton honours, especially queens and jacks.
+
+**Trial choices.** Open 1♦ with 12–14 and 5332 with five diamonds. With 4441 and a singleton diamond, open 1♣ on 12–17 and show a four-card major first.
+
+**Trial default.** In third seat a good lead-directing suit may justify a light opening. In fourth seat consider whether opening will let them find a better contract. Keep the same meanings unless explicitly changed.
+
+## Reading the guide
+
+[Principles](principles.md) · [1♣](club.md) · [1♦ and majors](suits.md) · [Notrump](nt.md) · [Two-level openings](twos.md) · [Interference](competition.md) · [Defence](defence.md) · [Preempts](preempts.md) · [Slam](slam.md) · [Differences](differences.md)
