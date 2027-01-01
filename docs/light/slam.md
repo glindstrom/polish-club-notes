@@ -17,6 +17,11 @@ Before trumps are fixed, raising a previously shown minor to four selects that m
 
 **After 1M–2♣–3♣**, opener shows 15–17 HCP and four or more clubs. If you responded on short clubs, avoid 4NT unless you want clubs to count for keycards.
 
+**After 1♠–2♣–3♣–3NT**, responder has both red suits stopped but may have only three clubs.
+
+- Opener normally needs five clubs to reopen with 4♣ for a slam try.
+- With only four clubs, pass unless you have exceptional playing strength and good controls.
+
 **Compare two game forces.** In 1♠–2♦–3♦–4♦, 3♦ shows 15–17 HCP and four or more diamonds. Responder selects diamonds with 4♦. With both side suits still unresolved, 3♥ instead shows a heart stopper. In 1♠–2♦–2♠–3♠–4♦, spades are already agreed and 4♦ shows only a control. Outside a force, a natural minor preference at four is passable unless a special agreement applies.
 
 Once trumps are fixed, a side suit below game shows a control, even in a previously bid suit. It never changes trumps. A direct game bid shows less slam interest.

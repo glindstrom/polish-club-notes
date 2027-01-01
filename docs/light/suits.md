@@ -73,7 +73,9 @@ Uncontested, opposite an unpassed hand. Both raises show **15–17 HCP** and for
 | 1M–2♦–3♦ | Opener has 4+ diamonds opposite 5+. We have at least nine trumps |
 | 1M–2♣–3♣ | Opener has 4+ clubs. With only two or three clubs, responder cannot count on a fit |
 
-With 12–14, opener can rebid 2M even with minor support. This does not promise six. Keep 3NT in play. See [when controls start](slam.md).
+With 12–14 and minor support, opener may rebid 2M on five. See [when controls start](slam.md).
+
+**1♠–2♣–3♣** With both red suits stopped, bid 3NT even on 2=4=4=3. With one stopper, bid that suit.
 
 ### Passed hand opposite a third- or fourth-seat opening
 

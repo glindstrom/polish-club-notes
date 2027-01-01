@@ -86,6 +86,8 @@ Minimum with three is 12 HCP, with four 13–14 SP.
 
 ### Roman Keycard 1430
 
+**1♠–2♣–3♣–3NT** shows both red stoppers, possibly only three clubs. Opener normally needs five clubs for 4♣. With four, require exceptional playing strength and good controls.
+
 **GF trumps.** Raise to 3M with eight shown or choose 4m in our shared minor. GF 3m keeps NT open but sets the minor for RKCB until replaced. Over a natural six-card or longer 3M rebid, an unshown side suit at four shows control and 2+ trumps. Special meanings first.
 
 Without agreed trumps, 4NT over natural NT, simple transfer completion or Stayman major reply is quantitative. For RKCB use agreed trumps first. Otherwise use the unique six-card suit shown by a player’s latest natural suit bid, else the last natural suit bid.

@@ -3,6 +3,11 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.15] - 2027-01-01
+
+### Clarified
+- In [Light](light/suits.md#opener-raises-the-minor), 1♠–2♣–3♣–3NT shows both red stoppers and may include just three clubs. Opener normally needs five clubs for a [slam try](light/slam.md).
+
 ## [1.7.14] - 2027-01-01
 
 ### Clarified
