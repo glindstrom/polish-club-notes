@@ -13,7 +13,9 @@
 | 1NT | 15–17. Stayman with both majors gets 2NT minimum or 3♣ maximum. After 2♦ denial, bid longer major at two to invite or shorter at three for GF. 2♦/2♥ transfer to majors, 2♠/3♣ to minors |
 | 2NT | 20–21. 3♣ asks, 3NT both majors. 3♦/3♥ transfer to majors, 3♠/4♣ to minors. 4♦ both majors 5–5 |
 | 2♣ | 22+ or equivalent. Always 2♦. Opener’s 2NT 22–24 NF, 3NT 25–27. Suit rebid GF |
-| 2♦/2♥/2♠ | Six cards, 6–10. New suit F1, 2NT GF with support, raise obstructive |
+| 2♦/2♥/2♠ | Six cards, 6–10. New suit F1, 2NT GF with support, raise to three obstructive. IMP over 2M with fit, 4M from 16 SP |
+
+**1M–2M uncontested** pass through 16 SP, 3M with 17–18, 4M with 19+ for game. Accept 3M with 8–10 SP.
 
 ### First response
 
@@ -25,13 +27,13 @@ One over one 6+ HCP, four cards. 1NT 6–11 NF. Unpassed and uncontested, a lowe
 
 **1m–1M** raise with four on 13–15 SP, jump raise 16–18 INV. Without support balanced 1NT or 2NT may hide four spades. Reverse 17–21 F1, jump shift 18–21 GF (jump past a reverse is a splinter), jump repeat 15–17 INV.
 
-**Fit** add 3/2/1 for side void/singleton/doubleton. Add one per combined trump beyond eight, once per pair. 25 SP for 4M, 33 for six, 37 for seven. Use HCP for NT.
+**Fit** add 3/2/1 for side void/singleton/doubleton. Add one per combined trump beyond eight, once per pair. 25 SP for 4M, 33 for six, 37 for seven. Use HCP for NT. After 1M–2M, trial: no shortness point for side Qx or Jx.
 
 ## 2 · Rebids, competition and slam
 
 ### Hybrid Häxan · uncontested, even after a prior pass
 
-After 1♥–1♠ or 1M–1NT, opener’s 2♣ is F1 with 4+ clubs up to 16 or any 17+. After 1♠–1NT also 14–16 with exactly three hearts.
+After 1♥–1♠ or 1M–1NT, opener’s 2♣ is F1 with 4+ clubs up to 16 or any 17+. After 1♠–1NT also 14–16 with exactly three hearts, mandatory even on 5332.
 
 | Situation | Action |
 |---|---|
@@ -53,14 +55,14 @@ After 1M–(X), 2NT shows 3+ support, 10+ SP, F1. Jump raise obstructive. After 
 
 Against 1NT, X 15+, 2♣ both majors 5–4 or better, other two-level suits natural. After takeout double, jumps with five or more to two 6–10 SP, to three 11–12 SP.
 
-After a 1M overcall and pass, 2M 6–10 SP, cue 11+ with three or more F1, 2NT 13+ with four GF. Overcall 10–16, direct 1NT 15–18 with a stopper. Cue a minor for both majors, a major for the other major and a minor. Jump 2NT lowest two. Double then new suit shows a strong five or more, NF after a forced minimum and F1 after a positive jump.
+After a 1M overcall and pass, 2M 6–10 SP, cue 11+ with three or more F1, 2NT 13+ with four GF. Overcall 10–16, direct 1NT 15–18 with a stopper. Cue a minor for both majors, a major for the other major and a minor. Jump 2NT lowest two. Double then new suit shows a strong five or more, NF after a forced minimum, F1 if either jumped. After doubler’s 2NT, 3♣ natural NF unless a cue.
 
 **Their two-suiter** X 9+ penalty interest. Over unusual 2NT match lower to lower, higher to higher. Direct bids compete. Over Michaels showing the other major and a minor, cue their major with invitational or better support.
 
 ### RKCB 0314 · specific kings
 
-**GF trumps.** Raise to 3M with eight shown or choose 4m in our shared minor. 3m leaves NT open. Over a natural six-card or longer 3M rebid, an unshown side suit at four shows control and 2+ trumps. Special meanings first.
+**GF trumps.** Raise to 3M with eight shown or choose 4m in our shared minor. GF 3m keeps NT open but sets the minor for RKCB until replaced. Over a natural six-card or longer 3M rebid, an unshown side suit at four shows control and 2+ trumps. Special meanings first.
 
-Direct 4NT over natural NT without agreed trumps invites slam. Check side controls before RKCB. Use agreed trumps, else the only 6+ among our latest natural suit bids, else the last natural suit. Never show a void or cue a small singleton in partner’s long suit. 5♣ 0/3, 5♦ 1/4, 5♥/5♠ two without/with queen. Show queen with ten trumps known only to you. Useful void, 5NT even usually excluding zero, six in lower void or six of trumps with higher void for odd.
+Without agreed trumps, 4NT over natural NT, simple transfer completion or Stayman major reply is quantitative. Check side controls before RKCB. Use agreed trumps, else the only 6+ among our latest natural suit bids, else the last natural suit. Never show a void or cue a small singleton in partner’s long suit. 5♣ 0/3, 5♦ 1/4, 5♥/5♠ two without/with queen. Show queen with ten trumps known only to you. Useful void, 5NT even usually excluding zero, six in lower void or six of trumps with higher void for odd.
 
-Queen ask skips trumps. Cheapest trump denies, side suit shows king with queen, 5NT queen without a showable king. Asker’s 5NT asks for lowest side king below six of trumps.
+Queen ask skips trumps. Above 5 of trumps require all five keys. Cheapest trump denies, side suit shows king with queen, 5NT queen without a showable king. Asker’s 5NT asks for lowest side king below six of trumps.

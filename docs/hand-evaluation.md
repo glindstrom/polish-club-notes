@@ -9,6 +9,10 @@ With a known major fit, start with HCP and add 3 for a side void, 2 for a single
 
 **Trump bonus.** Add one point for each trump beyond eight in the combined fit. Count this once per partnership. A 6–2 fit adds zero, 6–3 adds one and 5–5 adds two. Use your own length and the length partner has shown.
 
+**Close game invitations.** Downgrade flat 4333 and unsupported singleton honours, especially queens and jacks. Avoid an automatic deduction for every flat hand. **Trial after 1M–2M.** For a side Qx or Jx with a ten or lower, count the HCP but omit the doubleton point. With three trumps opposite five, 7 HCP and Jx as your only short suit, pass 3M on 7 SP. Replace Jx with xx and move the jack to a long suit for 8 SP and accept.
+
+Use this simple SP scale on its own. The detailed valuation below is a separate method.
+
 ### Honor Points
 - **A**: 4.5 pts  
 

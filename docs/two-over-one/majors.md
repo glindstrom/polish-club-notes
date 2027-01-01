@@ -19,7 +19,9 @@ With no fit, bid 1♠ over 1♥ with four or more spades and 6+ HCP. Otherwise 1
 
 ## Opener after support
 
-After **1M–2M**, pass with no interest. A cheap new suit is a natural game try. A jump in a side suit shows shortness and slam interest. Natural 2NT and 3M invite game.
+**Trial after an uncontested 1M–2M (6–10 SP).** For a game decision, pass with up to 16 SP, invite with 3M on 17–18 and bid 4M on 19+. Over 3M, pass with 6–7 and accept with 8–10. Count one point per extra trump beyond five for opener and beyond three for responder. Do not count the partnership bonus again. Use the same guidelines at either vulnerability.
+
+Prefer 3M for a general invitation. A cheap new suit remains a natural game try and 2NT a natural invitation. A jump in a side suit shows shortness and slam interest.
 
 After **1M–3M**, a new side suit shows shortness and slam interest. With slam interest and no shortness, bid 3NT. Otherwise pass or bid game. This edition uses no Non-serious 3NT.
 

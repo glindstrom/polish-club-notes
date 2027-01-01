@@ -41,7 +41,7 @@ Direct 3M invites with five trumps. Direct 3NT offers a choice with four. After 
 
 ## Opener jumps to 3M after 1m–1M
 
-Four trumps, five or more in the opened minor or 4441, **16–19 SP in this trial**, INV, NF. With 20+ SP and four trumps bid game or splinter, subject to the 18+ club rule below. Respect the opening range, including 15–17 HCP for the club hand. With 18+ HCP after 1♣ use Odwrotka. With 15–17 and clubs but too little for the jump, rebid 2♣ first. With slam interest use the [shortness ask](slam.md).
+Four trumps, five or more in the opened minor or 4441, **16–18 SP in this trial**, INV, NF. With 19+ SP and four trumps bid game or splinter, subject to the 18+ club rule below. Respect the opening range, including 15–17 HCP for the club hand. With 18+ HCP after 1♣ use Odwrotka. With 15–17 and clubs but too little for the jump, rebid 2♣ first. With slam interest use the [shortness ask](slam.md).
 
 ## 1♥ and 1♠ responses
 
@@ -50,7 +50,7 @@ The table assumes an **unpassed hand and no interference**. After a double or ov
 | Call | Meaning |
 |---|---|
 | 1♠ over 1♥ | Four or more, F1 |
-| 1NT | 7–11, fewer than three trumps |
+| 1NT | 7–11, fewer than three trumps, NF |
 | Two in a lower suit | GF, 12+, five or more except 2♣ may be two |
 | 2M / 3M | 6–10 SP with three or more / preemptive with four or more |
 | 2♠ over 1♥ | 4–8, six spades, to play |
@@ -61,6 +61,8 @@ The table assumes an **unpassed hand and no interference**. After a double or ov
 
 **Passed hand opposite a third- or fourth-seat opening.** After a pass on the right, 2♣ is Drury, 9+ HCP with at least three trumps, F1. Opener returns to 2M with a light opening, bids an artificial 2♦ with normal opening strength (11–14, F1), tries game in a new suit or bids game. With 11, judge playing strength. Over 2♦ return to 2M to stop. **Trial.** Drury takes priority over a simple raise from 9 HCP. A passed hand leaves 2NT unused here. Without support use 1NT with clubs or 3♣ with six, NF. Other natural two-over-one responses by a passed hand are NF. For example, opener may pass after pass–1♠–2♦. Partner’s [overcall](drury.md) has different rules.
 
-After the uncontested 2NT raise by an unpassed hand, return to 3M with a minimum. The stronger responder continues to game. After 1♥–1♠, a natural 2NT rebid shows 16–17 balanced, NF. After opener’s jump raise to 3M, see [shortness asks](slam.md).
+**Trial after an uncontested 1M–2M (6–10 SP).** For a game decision, pass with up to 16 SP, invite with 3M on 17–18 and bid 4M on 19+. Over 3M, pass with 6–7 and accept with 8–10. Count one point per extra trump beyond five for opener and beyond three for responder. Do not count the partnership bonus again. Use the same guidelines at either vulnerability.
+
+After the uncontested 2NT raise by an unpassed hand, return to 3M with a minimum. The stronger responder continues to game. After 1♥–1♠, a natural 2NT rebid shows 16–17 balanced, NF. **Trial.** 1♥–1♠–3♠ shows four spades and 16–19 SP, invitational, NF. After opener’s jump raise to 3M, see [shortness asks](slam.md).
 
 **Trial after 1♥–1♠–2♦–3♣.** Fourth suit forces game. Show three spades with 3♠, otherwise six or more hearts with 3♥, then consider 3NT with a club stopper. With none of these bid 3♦, which need not show a fifth diamond. Over 3♥, 4♦ selects diamonds while direct 4NT asks about hearts. See [slam bidding](slam.md).

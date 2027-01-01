@@ -3,6 +3,14 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.3] - 2027-01-01
+### Changed
+- Updated the [Light](light/quick.md) and [2/1 GF](two-over-one/quick.md) cards and printable guides. Clarified weak openings, invitations and competitive continuations.
+- Both trial guides use 16–18 support points for 1m–1M–3M, subject to the opening requirements.
+- Clarified when a minor bid sets trumps or shows a control in both trial guides. Added examples of void replies and corrected the 1430 example in the full notes.
+- Added a trial adjustment for side Qx and Jx after a simple major raise. Kept flat shape as a judgement call.
+- Both trial guides give support-point guidelines for game invitations after an uncontested simple major raise.
+
 ## [1.7.2] - 2026-12-31
 ### Clarified
 - [Light](light/slam.md) and [2/1 GF](two-over-one/slam.md) distinguish descriptive support, stopper enquiries and control bids. Both trial guides explain how to choose the key suit when no trump suit has been agreed. The full Polish Club agreements are unchanged.

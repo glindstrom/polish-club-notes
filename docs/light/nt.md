@@ -7,6 +7,7 @@
 | Natural NT call | Continuation |
 |---|---|
 | 1NT opening or direct 1NT overcall | Stayman and transfers. Over their major, see the exception below |
+| Direct takeout double followed by 2NT | 3♣ natural NF unless it is their suit. See [doubler’s rebid](defence.md) |
 | Balancing 1NT or natural balancing 2NT | Stayman and transfers, adjusted to the range |
 | 1♣–1♦–1NT or 2NT | Use opening NT methods at that level. Responder may be broke |
 | 1m–1M–1NT or 1♥–1♠–1NT | Two-way Checkback instead |

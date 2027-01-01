@@ -15,7 +15,9 @@
 | (1M)–2M | Other major and an unknown minor, at least 5–5 |
 | (1M)–2NT | Both minors, at least 5–5 |
 
-After takeout, bid cheaply with a minimum, jump to invite, cue-bid to force. Pass only with a real penalty hand. A strong doubler who bids a new suit shows extra strength. **Trial default** after a positive jump response is that a new suit from doubler forces one round.
+After takeout, bid cheaply with a minimum, jump to invite, cue-bid to force. Pass only with a real penalty hand.
+
+**Trial after a direct takeout double of one of a suit.** After a forced cheapest suit reply, doubler’s new suit is strong, NF without a jump and F1 with a jump. After a positive jump reply a new suit is F1. Cue their suit to force. With a stopper, rebid NT naturally, NF (18–20 HCP at the cheapest level, 21–22 with a jump to 2NT). After this direct double followed by 2NT, 3♣ is natural, NF. Cue their suit to ask for major support, F1. If clubs were their suit, 3♣ itself is the cue.
 
 ## Advancing a major overcall
 
@@ -31,4 +33,4 @@ After partner’s 1♥ or 1♠ overcall and a pass, check whether you have alrea
 | 19–21 balanced over a one-level opening | Jump to 2NT |
 | Good six-card suit, 11–15 | Constructive jump |
 
-Stayman and transfers apply over natural balancing NT. Allow for a lighter double when you advance. After they have bid and raised, a balancing 2NT seeks the minors instead. With no safe landing spot, passing is an option.
+Stayman and transfers apply over a direct natural balancing NT. After a balancing double followed by NT, play natural responses, as after a direct double. Allow for a lighter double when you advance. After they have bid and raised, a balancing 2NT seeks the minors instead. With no safe landing spot, passing is an option.

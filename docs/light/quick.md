@@ -11,21 +11,23 @@
 | 1♣ | 12–14 balanced, 15–17 clubs, 18+ any. 1♦ negative 0–6 or 7–11 minors. 1M 7+ four. 2m GF five |
 | 1♦ | 12–17 five, 4441 with four, or 12–15 with four and five clubs. 1M 5+. 2♣ GF. 2♦ 10+ support. 3♦ mixed |
 | Either minor | 1NT 7–10, 2NT 11–12, 2♠ balanced GF. 2♥ weak 5♠ and 4♥, 7–9 over clubs, 5–9 over diamonds |
-| 1M | 12–17 five. 1NT 7–11 without fit. Unpassed 2/1 GF without interference. Passed 2♣ Drury, 9+ HCP, 3+ trumps. Other passed 2/1 NF. 2M 6–10 SP, 2NT invitational raise or 13–15 SP flat. 3M preempt |
+| 1M | 12–17 five. 1NT 7–11 NF without fit. Unpassed 2/1 GF without interference. Passed 2♣ Drury, 9+ HCP, 3+ trumps. Other passed 2/1 NF. 2M 6–10 SP, 2NT invitational raise or 13–15 SP flat. 3M preempt |
 | 1NT / 2NT | 15–17 / 21–22. Stayman, transfers. After negative Stayman show the four-card major at three with five in the other, GF. A jump only over 1NT |
-| 2♣ | 11–14, six clubs or five and four M. 2♦ asks. Show M first. 3♣ minimum, 2NT maximum balanced. Over 3♣, 3M natural and 3♦ probes |
-| 2♦ | Multi 6–10, six in a major. 2M pass or correct. 2NT GF, bid M at three minimum or four maximum |
-| 2M | 6–10, five and a minor, 4+ or 5+ vulnerable. 2NT asks. Bid minor with minimum or 5–4, 3♥ clubs or 3♠ diamonds with maximum 5–5 |
+| 2♣ | 11–14, six clubs or five and four M. 2♦ asks. Show M first, F1. 3♣ minimum, 2NT maximum balanced. Over 3♣, 3M natural and 3♦ probes |
+| 2♦ | Multi 6–10, six in a major. 2M pass or correct. IMP 16+ SP with fit for game, 4♦ asks if both fit. 2NT GF, 3M min / 4M max |
+| 2M | 6–10, five and a minor, 4+ or 5+ vulnerable. With fit NV 3♦ invites 16–17 SP, accept 9+ SP, 4M from 18. Vul 4M from 16. Over 2NT bid minor if min or 5–4, max 5–5 bid 3♥ clubs / 3♠ diamonds |
+
+**1M–2M uncontested** pass through 16 SP, 3M with 17–18, 4M with 19+ for game. Accept 3M with 8–10 SP.
 
 ### Strong club and fit
 
-**Support points** add one per combined trump beyond eight, once per pair. 6–2 adds zero, 6–3 one, 5–5 two.
+**Support points** add one per combined trump beyond eight, once per pair. 6–2 adds zero, 6–3 one, 5–5 two. After 1M–2M, trial: no shortness point for side Qx or Jx.
 
 **1♣–1♦** can face zero. 1M may be three. Cheap escapes NF. 1NT 18–20, 2NT 23–24, systems on. 2♦ GF, 2♥ waits. After positive 1M, 18+ shown commits to game. 1♣–1♠–2♥ promises five hearts.
 
 **Odwrotka** 1♣–1M–2♦, 18+ with three or more, GF. From 2♥, weak then strong with four, five, six, seven. Confirm trumps later.
 
-**1m–1M–3M** invites, four trumps, 16–19 SP. **1♦–1M–2M–2NT** asks. Three trumps and both minors 3♣/3♦ min/max. Three spades and four hearts 3♥/3NT. Four trumps 3M/4M.
+**1m–1M–3M** invites, four trumps, 16–18 SP. 19+ game or splinter. With 18+ HCP after 1♣ use Odwrotka. **1♦–1M–2M–2NT** asks. Three trumps and both minors 3♣/3♦ min/max. Three spades and four hearts 3♥/3NT. Four trumps 3M/4M.
 
 **Checkback** after 1m–1M–1NT, 1♥–1♠–1NT or 1m–1♥–1♠. 2♣ requests 2♦, pass or invite. Direct 2♦ GF. Direct 2♥ after 1m–1♠–1NT weak. After 1♣–1♠–2♣, 2♥ GF.
 
@@ -44,7 +46,8 @@
 | We overcall | Five cards, normally 10+ on 5332. Over ordinary or Polish 1♣, 2♦ both majors |
 | (1 suit)–1M–(pass) | Unpassed 2♣ Drury, 10+ SP, 3+ trumps, F1 even over 1♣. Simple raise 6–9 SP. Passed hand, cue with a maximum and 3+ trumps. Both opponents bid suits, see Drury exceptions |
 | After overcall Drury | 2M minimum, 2♦ artificial intermediate F1, new suit natural game try, 4M accepts |
-| Natural NT | Direct 1NT 15–17. Balance 1NT 11–15, X then NT 16–18, jump 2NT 19–21 over one. Systems on |
+| Natural NT | Direct 1NT 15–17. Balance 1NT 11–15, X then NT 16–18, jump 2NT 19–21 over one. Systems on except after X then NT |
+| Direct X then rebid | New suit strong NF, F1 if either jumped. Over 2NT, 3♣ natural NF unless a cue |
 | Against 1NT | X strong NT shows 5m and 4M, X weak NT 13+ takeout. 2♣ both majors, 2♦ one long major, 2M major and minor, 2NT minors |
 | (Weak 2M)–X–(pass) | 2NT requests 3♣ for weak escapes. Direct three in a new suit 8–11. Cue asks for a stopper without four in other major |
 
@@ -60,8 +63,8 @@
 
 ### Roman Keycard 1430
 
-**GF trumps.** Raise to 3M with eight shown or choose 4m in our shared minor. 3m leaves NT open. Over a natural six-card or longer 3M rebid, an unshown side suit at four shows control and 2+ trumps. Special meanings first.
+**GF trumps.** Raise to 3M with eight shown or choose 4m in our shared minor. GF 3m keeps NT open but sets the minor for RKCB until replaced. Over a natural six-card or longer 3M rebid, an unshown side suit at four shows control and 2+ trumps. Special meanings first.
 
-Direct 4NT over natural NT without agreed trumps invites slam. For RKCB use agreed trumps first. Otherwise use the unique six-card suit shown by a player’s latest natural suit bid, else the last natural suit bid. 5♣ 1/4, 5♦ 0/3, 5♥ two without queen, 5♠ two with queen. Show queen with ten trumps known only to you.
+Without agreed trumps, 4NT over natural NT, simple transfer completion or Stayman major reply is quantitative. For RKCB use agreed trumps first. Otherwise use the unique six-card suit shown by a player’s latest natural suit bid, else the last natural suit bid. 5♣ 1/4, 5♦ 0/3, 5♥ two without queen, 5♠ two with queen. Show queen with ten trumps known only to you.
 
-Useful void with even count usually 5NT except zero. Odd count, six of lower void or six of trumps with higher void. Queen ask skips trumps. Then count all steps, no queen first, then queen with 0–3 side kings. After 5♥ or 5♠ the cheapest non-trump step asks for side kings. Check the highest possible reply before asking.
+Useful void with even count usually 5NT except zero. Odd count, six of lower void or six of trumps with higher void. Queen ask skips trumps. Above 5 of trumps require all five keys. Then count all steps, no queen first, then queen with 0–3 side kings. After 5♥ or 5♠ the cheapest non-trump step asks for side kings. Check the highest possible reply before asking.

@@ -29,6 +29,8 @@ Expect six cards, 6–10 HCP and useful intermediates. Avoid an outside four-car
 | 3NT | To play |
 | Raise to four | To play or obstructive |
 
+**IMP after 2♥ or 2♠, uncontested.** With at least two trumps, count SP opposite six. For a game decision bid 4M from 16 SP, otherwise normally pass. 3M remains obstructive. Use 2NT with support and slam interest. With 17+ HCP, all suits stopped and at most one trump, prefer 3NT to 4M. The 16 SP guideline does not apply to 2♦.
+
 **Trial continuation over 2NT.** Show shortness at three in a new suit. Without shortness, rebid the suit at three with a maximum or four with a minimum. Responder cannot sign off at three.
 
 ## Three-level preempts

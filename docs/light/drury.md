@@ -28,6 +28,6 @@ With six cards in the overcalled major opposite a natural 2NT, allow for two opp
 
 ## When Drury is off
 
-- **You passed earlier.** Use a cue-bid with a maximum and at least three trumps. After pass–(1♦)–1♠–(pass), 2♦ shows support and 2♣ is natural without support. After pass–(1♣)–1♠–(pass), 2♣ itself is the support cue-bid. The Drury reply table is off.
-- **Both opponents bid suits.** With two available cue-bids, the cheaper shows three trumps and the dearer four, invitational or better. After (1♣)–1♥–(1♠), 2♣ is natural and 2♠ shows heart support.
+- **You passed earlier and only opener bid a suit.** A new suit is natural, NF. Use a cue-bid with a maximum and at least three trumps. After pass–(1♦)–1♠–(pass), 2♦ shows support and 2♣ is natural without support. After pass–(1♣)–1♠–(pass), 2♣ itself is the support cue-bid. The Drury reply table is off.
+- **Both opponents bid suits.** A simple raise still shows 6–9 SP. If both bid before our overcall, even after your prior pass, the cheaper cue shows three trumps and the dearer four or more, both invitational or better and F1. If they respond after our overcall, cue responder’s suit for support instead. After (1♣)–1♥–(1♠), 2♣ is natural and 2♠ shows heart support.
 - **They double the overcall.** The pass required for this Drury sequence is missing. Do not apply the table above.

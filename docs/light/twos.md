@@ -14,13 +14,17 @@ With 11–14, show six clubs or five and a four-card major. A direct 2M is natur
 | 3♦ / 3♥ / 3♠ | Maximum with six clubs and shortness in the suit bid |
 | 3NT | Solid clubs, maximum, no singleton |
 
-After a major reply, 3M invites and 4M ends the auction. **Trial default** with slam interest and support is to force first with a new suit, then raise below game if possible. Over 2NT, 3♦ asks about major stoppers. Show one, or bid 3NT with both.
+**Trial after 2♦–2M.** The major reply is F1. Bid 2NT, 3♣ or an invitational 3M to allow a stop. A new suit is GF. 4M ends the auction. **Trial default** with slam interest and support is to force first with a new suit, then raise below game if possible. Over 2NT, 3♦ asks about major stoppers. Show one, or bid 3NT with both.
 
 **After the minimum 3♣**, 3♥ and 3♠ are natural, F1, seeking a fit. Use 3♦ to explore major stoppers. In Light, give stopper information first, showing hearts with both, then bid NT with the remaining stopper. Return to clubs without a suitable stop. A direct pass on 3♣ is allowed.
 
 ## Multi 2♦
 
 Usually 6–10 with a six-card major. Four in the other major argues against opening. 2♥ and 2♠ are pass or correct. Over 2♠ with hearts, correct to 3♥. 3♦ invites with both fits, 3♥ obstructs with both. 4♦ asks opener to name the major at game.
+
+**IMP game decision with support.** Count SP opposite six in each possible major. With 16+ SP in both fits, use 4♦ to let opener name the major. If only one major merits game, bid the other major at two so opener can pass there. Raise a correction to game. With neither, normally bid 2♥ and pass a correction. No routine invitation. With 17+ HCP, all suits stopped and at most one trump, prefer 3NT if the major is known.
+
+**BAM with both fits.** Invite with 3♦ on exactly 16 SP in both majors. Accept with 7+ HCP or a singleton. Bid 4M to accept or 3M to decline.
 
 **Light trial** after 2NT, GF. Show the major at three with a minimum and four with a maximum. When in doubt, upgrade a good suit and outside controls.
 
@@ -29,5 +33,7 @@ Usually 6–10 with a six-card major. Four in the other major argues against ope
 ## Weak 2♥ and 2♠
 
 Usually 6–10 with five in the major and a minor of at least four, five vulnerable. Three in the other major is a warning against opening. 3♣ is pass or correct to diamonds. 3♦ invites in opener’s major. A raise to three obstructs. 2♠ over 2♥ is natural, NF.
+
+**With three or more trumps, use our vulnerability.** Nonvulnerable, invite with 3♦ on 16–17 SP and bid 4M from 18. Opener accepts with 9+ SP, otherwise signs off in 3M. Vulnerable, the minor is at least five cards. Bid 4M from 16 SP without inviting. Below invitation strength pass or extend the preempt.
 
 **2NT asks for strength and the minor.** With a minimum or 5–4, name the minor at three. Responder may pass. With a maximum and 5–5, 3♥ shows clubs and 3♠ diamonds. All other continuations are GF.

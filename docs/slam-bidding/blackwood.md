@@ -37,19 +37,16 @@ Responses show the number of key cards (aces + trump king):
 | 5♠  | 2 key cards, with trump queen |
 
 ### Responses with a Void
-When holding a void, responses to 4NT Keycard Blackwood adjust as follows:
-- **2 key cards + void** (not in partner’s first-bid suit): Jump to **5NT**.
+Show only a useful void. In partner’s long suit or first natural suit use an ordinary response. With zero key cards normally reply 5♦.
+
+- **Even count (normally 2 or 4) + useful void**: Bid **5NT**.
 - **1 or 3 key cards + void**:
   - Jump to **6 of the void suit** if lower-ranking than the trump suit.
   - Jump to **6 of the trump suit** if the void suit is higher-ranking.
 - After a void-showing response, the next step (excluding trump suit or 5NT) asks for the trump queen. New suits, if there’s room, ask for third-round control.
 
 #### Example
-- **Auction**: 1♠–Pass–3♠–Pass–4NT\* (spades agreed).
-- **Hand**: ♠QJxx ♥Kxxx ♦– ♣QJxxx (1 key card, diamond void).
-- **Bid**: 6♠ (shows 1 or 3 key cards, diamond void, as diamonds rank higher than spades).
-
-\*4NT: Keycard Blackwood.
+With spades agreed and ♠KJxx ♥xxxx ♦– ♣QJxxx, the trump king is one key card. Reply **6♦** to 4NT because diamonds rank below spades. With hearts agreed and ♠– ♥KJxx ♦xxxx ♣QJxxx, reply **6♥** because the void ranks above hearts. Both examples assume a useful void.
 
 ## When 5NT is Keycard Blackwood
 
@@ -111,6 +108,10 @@ After a 5♣ (1 or 4) or 5♦ (0 or 3) response, the **next step** (excluding th
 - **6♣**: Trump queen, one king.
 - **6♦**: Trump queen, two kings.
 - **6♥**: Trump queen, three kings.
+
+With hearts agreed after **4NT–5♣–5♦**, 5♥ denies the queen. With the queen, 5♠, 5NT, 6♣ and 6♦ show zero through three side kings respectively. After **4NT–5♦**, 5♥ is to play and 5♠ asks for the queen. Require all five key cards to ask above five of trumps. Allow for a reply above six of trumps before asking about queens or kings.
+
+If you alone know the partnership has at least ten trumps, show the queen even without it. Count only side kings in replies. The trump king was already counted.
 
 ## Kings Ask
 

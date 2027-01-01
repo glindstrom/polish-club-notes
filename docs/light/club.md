@@ -47,7 +47,7 @@ With four trumps check the [jump raise](suits.md) first, including 4441. Otherwi
 | Weak | 2♥ | 2NT | 3♦ | 3♠ |
 | Strong | 2♠ | 3♣ | 3♥ | 3NT |
 
-Opener shows a side suit naturally or confirms the major. Agree trumps before asking for keycards. A step response alone does not set trumps.
+Opener shows a side suit naturally or confirms the major. Agree trumps before asking for keycards. A step response alone does not set trumps. After 1♣–1♠–2♦–2♥, responder has four spades. Opener’s 3♠ confirms four or more and sets spades. A natural 3♣ instead leaves the choice open.
 
 ## Spade rebids after 1♣–1♥
 

@@ -23,7 +23,7 @@ Show a four-card major before supporting a minor. **Trial.** Over 1♣ with less
 |---|---|
 | [Reverse](reverse.md), e.g. 1♦–1♠–2♥ | 17–21 HCP, at least 5–4, F1 |
 | 1♣–1♥–1♠ or 1♦–1M–2♣ | 12–17 HCP, four or more in the second suit, NF |
-| 1♣–1♥–2♠ or 1♦–1M–3♣ | 18–21 HCP, at least 5–4, GF |
+| 1♣–1♥–2♠, 1♦–1♥–2♠ or 1♦–1M–3♣ | 18–21 HCP, at least 5–4, GF |
 | 3m in the opening suit | Six or more, 15–17 HCP, INV, NF |
 | 3NT | Six or more in the opening minor, 18–21 HCP, no major fit, to play |
 

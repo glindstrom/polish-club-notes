@@ -5,7 +5,7 @@
 
     Cue bids are used to explore slam contracts by showing first- or second-round control (ace, king, void, or singleton) in a suit. They are typically made after a trump suit is agreed, aiming to identify sufficient controls for a slam.
 
-    Below game level, after partner makes a cue bid, a cue bid must not be bypassed:
+    Do not cue a small singleton or a void in partner’s long suit. Once control bidding has started, show the cheapest available control. Where possible, rule out two quick losers in each side suit before asking for key cards. Identify a source of twelve tricks, or thirteen for a grand slam.
 
     | We  | They | We  | They |
     | --- | ---- | --- | ---- |
@@ -21,7 +21,7 @@
     | 4♥  | Heart control, no diamond control |
     | 4♠  | No heart or diamond control       |
 
-    - **Note**: A cue bid shows the cheapest control first, bypassing a suit only if no control exists in that suit.
+    - **Note**: A cue bid shows the cheapest control first, bypassing a suit only if no showable control exists in that suit.
 
 ??? note "Cue Bids Above Game Level and After Splinters"
     ### Cue Bids Above Game Level and After Splinters

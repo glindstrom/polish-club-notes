@@ -20,9 +20,13 @@
 | Fourth suit in a natural auction | Artificial, asks for support, shape or a stopper. F1, GF at the three level |
 | No special meaning agreed | Choose the natural call partner can read. A new convention needs agreement before play |
 
+After fourth suit at two, a natural preference, repeat, raise or NT reply may be passed unless already GF.
+
 ## Value the fit once
 
-Use high-card points (HCP) for notrump. With an established major fit use support points (SP). Count a void, singleton or doubleton as 3, 2 or 1. Add one point for each trump beyond eight in the combined fit. Count this once per partnership. A 6–2 fit adds zero, 6–3 adds one and 5–5 adds two. Avoid counting the same trick twice, especially a singleton honour and shortness in that suit.
+Use HCP for NT. With a known major fit, add 3/2/1 for a side void/singleton/doubleton. Add one per combined trump beyond eight, once per pair (6–2 adds zero, 6–3 one, 5–5 two). Downgrade flat 4333 and singleton honours in close decisions.
+
+**Trial after 1M–2M.** Count side Qx or Jx as HCP only. With three trumps opposite five and 7 HCP, pass 3M with Jx as your only short suit. Move the jack to a long suit and accept with 8 SP.
 
 | Target | Working partnership total |
 |---|---|
