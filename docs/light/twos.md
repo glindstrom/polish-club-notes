@@ -6,6 +6,20 @@
 
 With 11–14, show six clubs or five and a four-card major. A direct 2M is natural, five or more, NF. 3♣ invites with support. A jump to three in a new suit invites with six. 3NT is to play. **2♦ asks for shape with at least invitational values.** It promises no diamond length.
 
+### With a five-card major
+
+After an uncontested 2♣, use these trial guidelines with exactly five in one major and at most three in the other.
+
+| HCP | First response |
+|---|---|
+| 8–10 | Normally 2M, especially with a singleton club |
+| 11 | Prefer 2M with a singleton club or two of the top three honours in the major. With 3+ clubs and a weaker major, prefer 2♦ |
+| 12+ | Ask with 2♦ |
+
+With 11 and a doubleton club, either route is close. At matchpoints, lean towards 2M on a borderline hand.
+
+### After the 2♦ enquiry
+
 | Opener rebids | Meaning |
 |---|---|
 | 2♥ / 2♠ | Four in the major, any strength |
