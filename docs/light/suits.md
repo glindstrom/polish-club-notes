@@ -64,6 +64,17 @@ The table assumes an **unpassed hand and no interference**. After a double or ov
 | 3NT | 13–15 SP, four trumps without shortness. Use 2NT with 4333 |
 | Double jump in a side suit | Splinter with four trumps |
 
+### Opener raises the minor
+
+Uncontested, opposite an unpassed hand. Both raises show **15–17 HCP** and force to game.
+
+| Auction | What responder knows |
+|---|---|
+| 1M–2♦–3♦ | Opener has 4+ diamonds opposite 5+. We have at least nine trumps |
+| 1M–2♣–3♣ | Opener has 4+ clubs. With only two or three clubs, responder cannot count on a fit |
+
+With 12–14, opener can rebid 2M even with minor support. This does not promise six. Keep 3NT in play. See [when controls start](slam.md).
+
 ### Passed hand opposite a third- or fourth-seat opening
 
 After a pass on the right, **2♣ Drury** shows 9+ HCP and at least three trumps, F1. It takes priority over a simple raise (trial). Leave 2NT unused.

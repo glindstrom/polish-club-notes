@@ -3,6 +3,11 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.14] - 2027-01-01
+
+### Clarified
+- [Light](light/suits.md#opener-raises-the-minor) specifies 15–17 HCP and four or more cards for 1M–2m–3m. A short 2♣ response may leave clubs unconfirmed.
+
 ## [1.7.13] - 2027-01-01
 
 ### Changed
