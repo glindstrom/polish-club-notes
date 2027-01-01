@@ -22,6 +22,10 @@ After **1♦–(1♥)–X–(pass)–1♠**, responder may pass with four spades
 
 **Over 1m–(1♠)** there are no transfers. X shows 4+ hearts and 6+ HCP. 2♥ shows 5+ hearts and 10+ HCP, F1.
 
+### When they raise spades
+
+**1♦–(1♠)–X–(2♠)–X**. Opener’s double shows **exactly three hearts and 12+ HCP**. A balanced minimum is enough when non-vulnerable. When vulnerable, be cautious with 12–13 HCP, especially with 4333.
+
 ## Raises after a one-level overcall
 
 After 1m, 2NT is natural with a stopper and 11–12 HCP. After 1M it shows support.

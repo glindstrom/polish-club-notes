@@ -63,6 +63,7 @@ Minimum with three is 12 HCP, with four 13–14 SP.
 | 1♦–(1M) | Direct 2M shows diamond support and 10+ HCP |
 | 1♦–(1♥) | 2♠ weak six, 5–9. Otherwise X shows 4+ spades, 7+. 1♠ transfers to NT. After 1NT, 2♥ asks for a heart stopper. With stop 2NT min / 3NT max. Without 3♦ min / 3♥ max F1 |
 | 1♦–(1♠) | X four hearts 7+ HCP or five with 6–9. 2♥ five or more, 10+ HCP, F1 |
+| 1♦–(1♠)–X–(2♠)–X | Exactly three hearts, 12+ HCP |
 | 1M–(X) | Transfer from 1NT through the bid below 2M. After a natural overcall, unpassed non-jump new suit at two 10+ HCP, five cards F1, at three GF |
 | 1NT–(natural 2 suit) | X takeout. Two-level suits NF. 2NT through 3♥ transfers, invitational or better. Transfer to their suit asks for a stop |
 | Simple 2M raise, they bid below 3M at three | 3M competes. X invites with their fit or no free suit. Else X penalty-oriented, cheapest free suit invites |

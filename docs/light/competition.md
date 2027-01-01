@@ -92,6 +92,10 @@ After 1♥–(X)–2♥–(3♣), 3♦ invites and double is penalty-oriented. O
 
 Over 1♥, first separate the weak jump. 2♠ shows 5–9 HCP and six or more spades, NF. Otherwise double shows 7+ HCP and four or more spades. Over 1♠, double shows four hearts with 7+ HCP or five with 6–9. Direct 2♥ over 1♠ shows five or more hearts and 10+ HCP, F1.
 
+### When they raise spades
+
+**1♦–(1♠)–X–(2♠)–X**. Opener’s double shows **exactly three hearts and 12+ HCP**. With 5332 and five diamonds, a minimum is enough. Be cautious when vulnerable at IMPs.
+
 ### After the heart overcall
 
 Direct 1NT shows 7–10 with a heart stopper. **1♠ transfers to 1NT**, 7+, F1. Opener’s 1NT shows 12–14 balanced. Neither call promises or denies a stopper. Now 2♣ and 2♦ are natural and passable. **2♥ asks**, at least invitational, F1.

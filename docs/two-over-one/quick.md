@@ -78,6 +78,8 @@ After 1♣–1♦–2NT, 3♣ asks for majors, GF. After **1m–1M–2NT** (18�
 
 Over 1m–(1♠), X four or more hearts, 2♥ five and 10+ F1.
 
+1♦–(1♠)–X–(2♠)–X shows exactly three hearts, 12+ HCP.
+
 **1M–(natural non-jump suit)** Jump 3M obstructs, cue 10+ SP with three or more, 2NT GF 13+ SP with four or more. X negative. New suit at two without a jump 10+ HCP, five or more, F1.
 
 **1♦–(X)** 1♥, 1♠ or 2♣ good suit, NF. 5–9 HCP or 10+ with diamond support.

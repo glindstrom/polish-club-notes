@@ -51,7 +51,7 @@ with sync_playwright() as pw:
         "defence": [("Weak raises over their 1NT", "Competitive raises"), ("Reopening after a suit opening and two passes", "Reopening and balancing"), ("Balancing after a natural preempt", "A long major after two passes"), ("Balancing after 1M–2M", "When they bid and raise"), ("Balancing after they rebid hearts", "Balancing with spades")],
         "suits": [("1♥ and 1♠ responses", "Major openings"), ("1M–2M · game decision", "After a major raise")],
         "competition": [("After they intervene over 1M", "Doubles and overcalls"),
-                        ("Is double an invitation?", "Competitive invitations and 1♦")],
+                        ("Is double an invitation?", "Competitive invitations and 1♦"), ("When to compete to three", "Competitive decisions")],
     } if folder == "light" else {
         "slam": [("Is 4NT a keycard ask?", "Keycards and follow-ups")],
         "minors": [("After 1♣–1M–2M", "Opener raises our major")],
@@ -72,7 +72,7 @@ with sync_playwright() as pw:
         body = ""
         for i, section in enumerate(sections,1):
             body += f"<article><header><span>{label.upper()}</span><span>TRIAL EDITION 1</span></header><main>{prepare(section)}</main><footer><span>POLISH CLUB NOTES</span><span>{i:02} / {len(sections):02}</span></footer></article>"
-        card_css = "p,ol,ul,table{margin:.33em 0} td,th{padding:.23em .45em} h3{margin:.62em 0 .26em} h1{font-size:1.75em} td:first-child{min-width:0}" if name == card_name else ""
+        card_css = "p,ol,ul,table{margin:.33em 0} td,th{padding:.19em .45em} h3{margin:.62em 0 .26em} h1{font-size:1.75em} td:first-child{min-width:0}" if name == card_name else ""
         page.set_content(f"<meta charset=utf-8><title>{label}</title><style>{css}{card_css}</style>{body}")
         sizes = page.locator("article").evaluate_all("""els=>els.map(el=>{
             const main=el.querySelector("main"),foot=el.querySelector("footer");
