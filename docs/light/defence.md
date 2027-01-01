@@ -92,6 +92,41 @@ Stayman and transfers apply over a direct natural balancing NT. After a balancin
 
 After they have bid and raised, a balancing 2NT seeks the minors instead. With no safe landing spot, passing is an option.
 
+## Balancing after a natural preempt
+
+**They open, partner passes and the next player passes.** With a good six-card or longer major, decide how much help you need for game. These are trial guidelines for (2♦), (2♥), (2♠), (3♣), (3♦) and (3♥). They do not apply to Multi.
+
+### How high to bid
+
+| Playing tricks | IMPs | Matchpoints |
+|---|---|---|
+| Up to 6½ | Prefer the cheapest bid in your major | Same |
+| 7 | Usually bid cheaply. Consider 4♥ over 2♠ when vulnerable | Bid cheaply |
+| 7½ | Favour game when vulnerable. Close when non-vulnerable | Close |
+| 8+ | Normally bid game | Same |
+
+**Count tricks in your own hand.** Start with likely tricks in the long suit, then add side winners. For example, count ♠AKJ1097 as about 5½ tricks. Two side aces bring you to 7½. Allow for entries and exposed honours.
+
+### Is 3M a jump?
+
+| Auction | Meaning |
+|---|---|
+| (2♦)–Pass–(Pass)–3♥ or 3♠ | Strong invitation, excellent six-card or longer suit, NF |
+| (2♥)–Pass–(Pass)–3♠ | Same invitation |
+| (2♠)–Pass–(Pass)–3♥ | Natural, the cheapest heart bid |
+| (3♣)–Pass–(Pass)–3M | Natural, the cheapest bid in that major |
+
+**After the invitational jump**, look for two trumps and about 1½ useful tricks, often a good 7–8 HCP. With a misfit and a stopper, consider 3NT. A direct jump to 4M expects to make game with little help. Exceptional support and controls can still justify a slam try.
+
+Mike Lawrence discusses these jumps in *The Complete Book on Balancing in Contract Bridge*, pp. 308–310 and 373. The table of playing tricks comes from our simulations. The jump tests used a fixed 8 SP acceptance threshold, so the useful-trick guideline remains untested.
+
+### Before doubling
+
+**Plan for partner’s highest likely reply.** With game values and four or fewer losers, consider doubling first to show extra strength. Four keycards alone do not settle the choice.
+
+- After (3♣)–Pass–(Pass), prefer 4♥ with game strength and short spades if partner’s 4♠ would leave you guessing at the five level.
+- If partner replies 3♠ to your double and you bid 4♠, you have raised partner. You have not shown a six-card spade suit of your own.
+
 ## Balancing after 1M–2M
 
 **(1M)–pass–(2M)–pass–(pass)–?** You passed over the opening. Another pass ends the auction. Assume a natural opening with five or more cards and a simple raise showing at least three trumps. A preference after two suits is a different auction.

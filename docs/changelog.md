@@ -3,6 +3,11 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.10] - 2027-01-01
+
+### Added
+- [Light](light/defence.md#balancing-after-a-natural-preempt) and [2/1 GF](two-over-one/defence.md#balancing-after-a-natural-preempt) now cover playing tricks, invitational jumps and the risk of doubling before showing a long major after a natural preempt and two passes.
+
 ## [1.7.9] - 2027-01-01
 
 ### Changed

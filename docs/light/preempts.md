@@ -39,6 +39,8 @@ Double for takeout. A natural 2NT overcall shows a balanced hand with a stopper,
 - Four in the other major. Cue-bid without a stopper or bid 3NT with one.
 - Over a heart opening, delayed 3♠ shows five spades and GF because 2♠ was available directly.
 
+For the fourth seat, see [Balancing after a natural preempt](defence.md#balancing-after-a-natural-preempt).
+
 ## Higher preempts
 
 Double for takeout through 4♥. Over 4♠, double shows defensive values and 4NT asks for a suit. These are Light defaults. Against an artificial two-level opening, first establish what suits are known. With no known suit, use natural overcalls and double for general strength.
