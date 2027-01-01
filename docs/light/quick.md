@@ -14,7 +14,7 @@
 | 1M | 12–17 five. 1NT 7–11 NF without fit. Unpassed 2/1 GF without interference. 2M 6–10 SP, 2NT invitational raise or 13–15 SP flat. 3M preempt 7–9 SP with four and shortness or five with any shape (trial) |
 | 1M, passed hand | 2♣ Drury, 9+ HCP, 3+ trumps. Other 2/1 NF |
 | 1NT / 2NT | 15–17 / 21–22. Stayman, transfers. After negative Stayman show the four-card major at three with five in the other, GF. A jump only over 1NT |
-| 2♣ | 11–14, six clubs or five and four M. With one five-card major, 2M NF on 8–10, 2♦ on 12+. At 11 prefer 2♦ with 3+ clubs and a weak major. Over 2♦ show M first, F1. 3♣ minimum, 2NT maximum balanced. Maximum 3♦/3♥/3♠ shortness, 3NT solid clubs without shortness. Over 3♣, 3M natural and 3♦ probes |
+| 2♣ | 11–14, six clubs or five and four M. Club invite with 4+ in either major via 2♦, otherwise direct 3♣. With one five-card major, 2M NF on 8–10, 2♦ on 12+. At 11 prefer 2♦ with 3+ clubs and a weak major. Over 2♦ show a four-card major first, F1. 3♣ minimum, 2NT maximum balanced. Maximum 3♦/3♥/3♠ shortness, 3NT solid clubs without shortness. Over 3♣, 3M natural and 3♦ probes |
 | 2♦ | Multi 6–10, six in a major. 2M pass or correct. IMP 16+ SP with fit for game, 4♦ asks if both fit. 2NT GF, 3M min / 4M max |
 | 2M | 6–10, five and a minor, 4+ or 5+ vulnerable. With fit NV 3♦ invites 16–17 SP, accept 9+ SP, 4M from 18. Vul 4M from 16. Over 2NT bid minor if min or 5–4, max 5–5 bid 3♥ clubs / 3♠ diamonds |
 

@@ -4,7 +4,19 @@
 
 ## Precision 2♣
 
-With 11–14, show six clubs or five and a four-card major. A direct 2M is natural, five or more, NF. 3♣ invites with support. A jump to three in a new suit invites with six. 3NT is to play. **2♦ asks for shape with at least invitational values.** It promises no diamond length.
+Open 2♣ with 11–14 HCP and six or more clubs, or five clubs and a four-card major.
+
+| Response | Meaning |
+|---|---|
+| 2♦ | Shape enquiry, invitational or stronger. No diamonds promised |
+| 2♥ / 2♠ | Natural, five or more, NF |
+| 3♣ | Club invitation, at most three cards in each major |
+| 3♦ / 3♥ / 3♠ | Natural invitation with six cards |
+| 3NT | To play |
+
+**Inviting with club support?** With four or more cards in either major, ask with 2♦ first to look for a major fit. Only a **direct** 3♣ denies a four-card or longer major.
+
+For example, with four spades, two hearts and club support, bid 2♦. Over 2♠, invite with 3♠. Over 2♥, you can return to 3♣, NF.
 
 ### With a five-card major
 

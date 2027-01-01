@@ -3,6 +3,11 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.13] - 2027-01-01
+
+### Changed
+- [Light](light/twos.md#precision-2) reserves a direct 2♣–3♣ for club invitations with at most three cards in each major. With a four-card or longer major, start a club invitation with 2♦.
+
 ## [1.7.12] - 2027-01-01
 
 ### Added
