@@ -117,3 +117,21 @@ Only 3♥ requires another bid. Natural 4♣ and 4♦ are passable. Count on fiv
 | 1♥–(pass)–2♥–(2♠) | They have shown only one hand. With six hearts, normally bid **3♥**. With five, compete with a singleton or void in spades. With two spades lean towards 3♥ when non-vulnerable. With three or more lean towards pass, especially vulnerable. |
 
 At matchpoints, a close decision with two spades favours competing more often. A vulnerable undertrick costs 100 against their 110 for 2♠, but two down costs 200. With defence in spades and no evidence of a fit for them, defending becomes more attractive.
+
+## Reopening after a weak jump to 3♣ or 3♦
+
+**1M–(3m)–pass–(pass)–?** Responder’s direct double is negative. A pass may conceal a penalty hand.
+
+| Opener’s hand | Usual action |
+|---|---|
+| Singleton in their minor | Reopen with **X**, even with a minimum. With six in your major and at most two in the other major, prefer **3M**. |
+| Doubleton in their minor, 11–13 HCP | Usually pass when vulnerable. Non-vulnerable, consider **X** with four in the other major. |
+| Doubleton in their minor, 14+ HCP | Consider **X** with at least three in the other major, especially four. With six of your own and little support for the other major, prefer **3M**. |
+
+**After opener doubles and the next hand passes**, responder considers these options in order.
+
+1. Pass for penalties with 6+ HCP and four or more of their suit including the ace, king or queen. Four small cards alone are a poor reason to pass.
+2. With four in the other major and a doubleton in opener’s major, normally show the four-card suit. Opener may have only three there.
+3. Without another suitable suit, prefer opener’s major with a doubleton.
+
+**Example.** After 1♥–(3♣)–pass–(pass)–X–(pass), bid **3♠** with four spades and two hearts unless you want to defend. With six hearts and only two spades, opener would normally have rebid 3♥.

@@ -84,6 +84,8 @@ Over 1m–(1♠), X four or more hearts, 2♥ five and 10+ F1.
 
 **1♦–(X)** 1♥, 1♠ or 2♣ good suit, NF. 5–9 HCP or 10+ with diamond support.
 
+**1M–(3m)–pass–(pass)** Normally X with a singleton in their suit. With six in M and 0–2 in the other major, prefer 3M. After X, consider a penalty pass, then show four in the other major before preferring on two.
+
 **1M–(X)** Transfer from 1NT to just below 2M, F1. Transfer to M with 0–6 SP or GF. Direct 2M 7–10 SP, 2NT INV, 3M preemptive. Opposite a third-seat opening pass with values.
 
 Against 1NT, X 15+, 2♣ both majors 5–4 or better, other two-level suits natural. After takeout double, jumps with five or more to two 6–10 SP, to three 11–12 SP.
