@@ -60,6 +60,17 @@ With one keycard and a useful diamond void, reply 6♦ with spades agreed. With 
 
 Before bidding a grand slam, account for the trump queen and all the keycards. A void can cover the ace in that suit only if you know which ace is missing.
 
+## Late keycard ask
+
+With trumps agreed, if control bidding has taken us past 4NT **without a keycard ask**, 5NT is RKCB 1430. Be ready to play at least six.
+
+| Reply to 5NT | Keycards |
+|---|---|
+| 6♣ / 6♦ | 1 or 4 / 0 or 3 |
+| 6♥ / 6♠ | Two without / with the trump queen |
+
+After [(2♥)–2♠–(pass)–4♥–(pass)–5♣](defence.md#after-partner-overcalls-a-weak-2-with-2), 5NT confirms the remaining controls and explores seven. All five keycards and the queen still leave you needing a thirteenth trick.
+
 ## Queen and kings
 
 - After 5♣ or 5♦, the next step excluding trumps asks for the queen. To ask above five of trumps require all five keycards.

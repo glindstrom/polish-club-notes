@@ -3,6 +3,12 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.18] - 2027-01-01
+
+### Added
+
+- Light and 2/1 GF add simulation-based guidelines for direct 2♠ on five or six cards, invitations, game and slam tries after (2♥)–2♠–(pass). The 4♥ raise leaves heart control open. Both guides explain the late 5NT keycard ask, using 1430 in Light and 0314 in 2/1 GF.
+
 ## [1.7.17] - 2027-01-01
 
 ### Added

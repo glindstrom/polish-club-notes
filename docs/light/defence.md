@@ -92,6 +92,61 @@ Stayman and transfers apply over a direct natural balancing NT. After a balancin
 
 After they have bid and raised, a balancing 2NT seeks the minors instead. With no safe landing spot, passing is an option.
 
+## After partner overcalls a weak 2♥ with 2♠
+
+**Direct 2♠ over a natural weak 2♥.** With at most two hearts and at most four cards in each minor, try **7–16 HCP with six spades** or **10–16 with five**. The lighter six-card action applies at both vulnerabilities and both forms of scoring. Do not extend it to balancing or Multi.
+
+### (2♥)–2♠–(pass)–? With three or more spades
+
+Use [support points](support.md). These are trial guidelines assuming no further interference.
+
+| Your strength | Action |
+|---|---|
+| Up to 11 SP | Normally pass |
+| 12–14 SP | 3♠ invites game. Overcaller accepts with 14+ SP, or 13+ when vulnerable at IMPs |
+| 15+ SP | 4♠ to play unless trying for slam |
+| About 17+ SP and 2+ keycards | 4♥ invites slam, agreeing spades. **No heart control promised** |
+
+### With at most two spades
+
+| Hand | Action |
+|---|---|
+| Heart stopper | 2NT invites with 10–12 HCP at IMPs or 11–13 at pairs. Above that range bid 3NT |
+| No stopper, six-card minor, 11–12 HCP | 3♣ or 3♦ natural, NF |
+| No stopper, about 13+ HCP | 3♥ asks for a stopper. Partner bids 3NT with one, 3♠ without. Over 3♠, pass or invite with 4♣ or 4♦ on six cards |
+| Strong six-card minor, no stopper | Direct 4♣ or 4♦ is natural, GF. Consider it from 17 HCP at IMPs. At pairs prefer to explore 3NT first |
+
+**Over 2NT**, accept with 13+ HCP. Otherwise pass with five spades or return to 3♠ with six.
+
+## Slam after a spade overcall
+
+**(2♥)–2♠–(pass)–4♥** sets spades. The following control questions apply only here.
+
+**Your heart holding.** Partner will play spades. The opening lead can come through your king towards the weak two. Count the ace, KQ, a singleton or a void as control. With Kx or Kxx you may still try for slam, but partner must cover hearts.
+
+### Overcaller’s reply to 4♥
+
+With about 14+ SP and a source of tricks, consider going past game. Check side controls first.
+
+| Reply | Meaning |
+|---|---|
+| 4♠ | Decline. Also stop here if no safe positive reply fits |
+| 4NT | RKCB with all three side suits controlled |
+| 5♣ | Club control, at least two keycards. Diamonds and hearts still unknown |
+| 5♦ | Diamond control, no club control, at least two keycards. Hearts still unknown |
+
+### Overcaller shows, partner asks
+
+After 5♣ or 5♦, **5♠ stops**. To continue, look for the trump queen, five spades or a third keycard. After 5♦, stop in 5♠ unless you control clubs. With two suits still in doubt, stop.
+
+| After | Your question | You already control |
+|---|---|---|
+| 5♣ | 5♦ asks about diamonds | Hearts |
+| 5♣ | 5♥ asks about hearts | Diamonds |
+| 5♦ | 5♥ asks about hearts | Clubs |
+
+Overcaller bids **5♠ without the requested control, 6♠ with it**. If all controls are already covered, bid 6♠ yourself. With genuine grand slam interest, [5NT asks for keycards](slam.md#late-keycard-ask) once small slam is secure.
+
 ## Balancing after a natural preempt
 
 **They open, partner passes and the next player passes.** With a good six-card or longer major, decide how much help you need for game. These are trial guidelines for (2♦), (2♥), (2♠), (3♣), (3♦) and (3♥). They do not apply to Multi.

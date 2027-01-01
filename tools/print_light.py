@@ -45,17 +45,17 @@ with sync_playwright() as pw:
     browser = pw.chromium.launch(channel="chrome")
     page = browser.new_page()
     page_breaks = {
-        "slam": [("Which suit counts for 4NT?", "Keycards and follow-ups")],
+        "slam": [("Which suit counts for 4NT?", "Keycards and follow-ups"), ("Late keycard ask", "Five notrump and follow-ups")],
         "twos": [("Multi 2♦", "Weak two-level openings")],
         "club": [("After 1♦, allow for zero", "The negative diamond response"), ("After a positive major", "1♣ and a positive major")],
-        "defence": [("Weak raises over their 1NT", "Competitive raises"), ("Reopening after a suit opening and two passes", "Reopening and balancing"), ("Balancing after a natural preempt", "A long major after two passes"), ("Balancing after 1M–2M", "When they bid and raise"), ("Balancing after they rebid hearts", "Balancing with spades")],
+        "defence": [("Weak raises over their 1NT", "Competitive raises"), ("Reopening after a suit opening and two passes", "Reopening and balancing"), ("After partner overcalls a weak 2♥ with 2♠", "Spades over weak hearts"), ("Slam after a spade overcall", "Control questions"), ("Balancing after a natural preempt", "A long major after two passes"), ("Balancing after 1M–2M", "When they bid and raise"), ("Balancing after they rebid hearts", "Balancing with spades")],
         "suits": [("1♥ and 1♠ responses", "Major openings"), ("1M–2M · game decision", "After a major raise")],
         "competition": [("After they intervene over 1M", "Doubles and overcalls"),
                         ("Is double an invitation?", "Competitive invitations and 1♦"), ("When to compete to three", "Competitive decisions")],
     } if folder == "light" else {
-        "slam": [("Is 4NT a keycard ask?", "Keycards and follow-ups")],
+        "slam": [("Is 4NT a keycard ask?", "Keycards and follow-ups"), ("Late keycard ask", "Five notrump and follow-ups")],
         "minors": [("After 1♣–1M–2M", "Opener raises our major")],
-        "defence": [("Advancing a natural overcall", "Supporting an overcall"), ("Weak raises over their 1NT", "Competitive raises"), ("Strength double", "Takeout and strength doubles"), ("Balancing after a natural preempt", "A long major after two passes"), ("Balancing after 1M–2M", "When they bid and raise"), ("Balancing after they rebid hearts", "Balancing with spades")],
+        "defence": [("Advancing a natural overcall", "Supporting an overcall"), ("Weak raises over their 1NT", "Competitive raises"), ("Strength double", "Takeout and strength doubles"), ("After partner overcalls a weak 2♥ with 2♠", "Spades over weak hearts"), ("Slam after a spade overcall", "Control questions"), ("Balancing after a natural preempt", "A long major after two passes"), ("Balancing after 1M–2M", "When they bid and raise"), ("Balancing after they rebid hearts", "Balancing with spades")],
         "competition": [("Our major followed by a natural overcall", "Competitive responses"),
                         ("They double a suit opening", "Responding after a double")],
     }
@@ -73,6 +73,8 @@ with sync_playwright() as pw:
         for i, section in enumerate(sections,1):
             body += f"<article><header><span>{label.upper()}</span><span>TRIAL EDITION 1</span></header><main>{prepare(section)}</main><footer><span>POLISH CLUB NOTES</span><span>{i:02} / {len(sections):02}</span></footer></article>"
         card_css = "p,ol,ul,table{margin:.33em 0} td,th{padding:.19em .45em} h3{margin:.62em 0 .26em} h1{font-size:1.75em} td:first-child{min-width:0}" if name == card_name else ""
+        if name == card_name:
+            card_css += "article:last-child main{line-height:1.28} article:last-child p{margin:.26em 0}"
         if folder == "light" and name == card_name:
             card_css += "article:last-child td{padding:.10em .45em}"
         page.set_content(f"<meta charset=utf-8><title>{label}</title><style>{css}{card_css}</style>{body}")

@@ -98,6 +98,8 @@ Without agreed trumps, 4NT over natural NT, simple transfer completion or Stayma
 |---|---|---|---|
 | 1/4 | 0/3 | Two without queen | Two with queen |
 
+**(2♥)–2♠–(P)** Six spades from 7 HCP with ≤2 hearts and ≤4 per minor. 3♠ INV 12–14 SP, 4♠ 15+, 4♥ slam try 17+ SP, 2+ keys, hearts unresolved. Past 4NT in controls, 5NT asks for keys one level higher.
+
 Show queen with ten trumps known only to you. **Useful void** with even count usually 5NT except zero. Odd count, six of lower void or six of trumps with higher void.
 
 Queen ask skips trumps. Above 5 of trumps require all five keys. Then count all steps, no queen first, then queen with 0–3 side kings.

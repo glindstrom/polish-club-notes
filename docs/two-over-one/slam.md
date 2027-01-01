@@ -57,12 +57,23 @@ With one keycard and a useful diamond void, reply 6♦ with spades agreed. With 
 
 Before bidding a grand slam, account for the trump queen and all the keycards. A void can cover the ace in that suit only if you know which ace is missing.
 
+## Late keycard ask
+
+With trumps agreed, if control bidding has taken us past 4NT **without a keycard ask**, 5NT is RKCB 0314. Be ready to play at least six.
+
+| Reply to 5NT | Keycards |
+|---|---|
+| 6♣ / 6♦ | 0 or 3 / 1 or 4 |
+| 6♥ / 6♠ | Two without / with the trump queen |
+
+After [(2♥)–2♠–(pass)–4♥–(pass)–5♣](defence.md#after-partner-overcalls-a-weak-2-with-2), 5NT confirms the remaining controls and explores seven. All five keycards and the queen still leave you needing a thirteenth trick.
+
 ## Queen and specific kings
 
 - After 5♣ or 5♦, ask for the queen in the next suit skipping trumps. To ask above five of trumps require all five keycards.
 - The cheapest trump bid denies the queen. With the queen, name the lowest side king available below six of trumps or bid 5NT with no such king. A higher king may be hidden.
 - Check the cost of the highest possible reply before asking.
 
-With all keycards and the queen accounted for, **asker’s 5NT** seeks specific kings. Show the lowest side king below six of trumps. Six of trumps denies a lower king. With hearts agreed, 6♥ can therefore conceal the spade king.
+After a 4NT keycard ask, with all keycards and the queen accounted for, **asker’s 5NT** seeks specific kings. Show the lowest side king below six of trumps. Six of trumps denies a lower king. With hearts agreed, 6♥ can therefore conceal the spade king.
 
 **Edition choice.** Use specific kings throughout. Counting kings in steps is a separate alternative.
