@@ -10,7 +10,7 @@ For an artificial overcall showing two suits, use [the two-suiter defence](two-s
 |---|---|
 | Partner opens, they overcall naturally | Check for transfers first. Otherwise double seeks unbid majors. Direct natural NT promises a stopper |
 | They double a one-level suit opening | Check the opening first. XX normally shows 10+ HCP. See the third-seat exception after 1M |
-| 1♦–(X) | 1M shows a good suit, NF. 5–9 or 10+ with diamond support. Opener may pass. With 10+ use XX if unwilling to risk a pass |
+| 1♦–(X) | **1♥, 1♠ or 2♣** shows a good suit, NF. Show 5–9 HCP, or 10+ HCP with diamond support. With 10+ HCP use XX if unwilling to risk a pass |
 | They overcall our agreed major | Distinguish 2♠ over 2♥ from a three-level intervention |
 | They bid a natural 2M over our 1NT | Transfer to their major asks for a stopper |
 

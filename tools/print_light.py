@@ -55,7 +55,8 @@ with sync_playwright() as pw:
         "slam": [("Is 4NT a keycard ask?", "Keycards and follow-ups")],
         "minors": [("After 1♣–1M–2M", "Opener raises our major")],
         "defence": [("Strength double", "Takeout and strength doubles")],
-        "competition": [("Our major followed by a natural overcall", "Competitive responses")],
+        "competition": [("Our major followed by a natural overcall", "Competitive responses"),
+                        ("They double a suit opening", "Responding after a double")],
     }
     guide = []
     for chapter in chapters:

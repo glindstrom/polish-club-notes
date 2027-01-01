@@ -5,6 +5,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## [1.7.5] - 2027-01-01
+### Changed
+- Aligned 2/1 GF with Light after a double of 1♦ or 1M. After 1♦–(X), 1♥, 1♠ and 2♣ can be passed. After 1M–(X) use transfers and reserve 2NT for an invitational raise.
+- In Light, 2♣ after 1♦–(X) follows the same non-forcing rule as 1♥ and 1♠. The uncontested 2♣ response remains game-forcing.
+
 ## [1.7.4] - 2027-01-01
 ### Changed
 - Added a trial guide to 3♠ over 3♥ after a natural spade overcall and a simple raise.

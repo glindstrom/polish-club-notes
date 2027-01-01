@@ -53,7 +53,11 @@ After 1♥–1♠ or 1M–1NT, opener’s 2♣ is F1 with 4+ clubs up to 16 or a
 
 Over 1m–(1♠), X four or more hearts, 2♥ five and 10+ F1. After 1M and a natural non-jump suit overcall, jump 3M obstructs, cue 10+ SP with three or more, 2NT GF 13+ SP with four or more.
 
-After 1M–(X), 2NT shows 3+ support, 10+ SP, F1. Jump raise obstructive. After 1M–(natural non-jump suit), X negative. Over either, non-jump new suit at two 10+ HCP, five cards, F1.
+After a natural non-jump suit over 1M, X negative. New suit at two without a jump 10+ HCP, five or more, F1.
+
+**1♦–(X)** 1♥, 1♠ or 2♣ good suit, NF. 5–9 HCP or 10+ with diamond support.
+
+**1M–(X)** Transfer from 1NT to just below 2M, F1. Transfer to M with 0–6 SP or GF. Direct 2M 7–10 SP, 2NT INV, 3M preemptive. Opposite a third-seat opening pass with values.
 
 Against 1NT, X 15+, 2♣ both majors 5–4 or better, other two-level suits natural. After takeout double, jumps with five or more to two 6–10 SP, to three 11–12 SP.
 

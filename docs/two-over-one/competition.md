@@ -49,16 +49,26 @@ After 1♥–(1♠) or a natural non-jump two-level suit overcall, **X is negati
 
 ## They double a suit opening
 
-A one-level new suit shows 6+ HCP and four cards. 1NT shows 8–10. A lower-ranking suit at two shows 10+ and five cards, F1. After 1M, redouble shows 10+ HCP without a fit or a suitable natural suit bid. After 1m it shows 10+ HCP without a more descriptive call. **Trial after 1m–(X).** Use the same simple and jump raises as over a one-level overcall. 2NT shows five or more trumps and 10+ HCP, F1. Opener’s 3m is a passable minimum. For example, after 1♠–(X), prefer 2♦ with five good diamonds to a general XX. **Trial.** After XX our subsequent doubles are for penalties. Pass is NF and we may defend undoubled. With game values responder must act.
+**XX** after 1m or 1M normally shows 10+ HCP without a more descriptive call. After XX our subsequent doubles are for penalties. Pass is NF and we may defend undoubled. With game values responder must act.
 
-**Trial after 1M–(X).** A simple raise shows 6–9 SP. A jump to 3M obstructs with four or more trumps and 6–9 SP.
+**After 1♣–(X)** a new suit at one shows four or more cards and 6+ HCP.
 
-| After our 1M | Responder’s 2NT | Opener’s 3M |
-|---|---|---|
-| Natural suit overcall | Four or more trumps, 13+ SP, GF | Cannot end the auction |
-| Double | Three or more trumps, 10+ SP, F1 | Minimum, NF |
+**After 1♦–(X)** respond **1♥, 1♠ or 2♣** with a good suit and 5–9 HCP, or 10+ HCP with diamond support. All three are natural, NF. With 10+ HCP use XX if unwilling to risk a pass.
 
-After the double and 2NT, opener accepts with game or forces game with a new suit. A game-going responder continues over 3M.
+**After either minor is doubled**, 1NT shows 8–10 HCP. Use the same simple and jump raises as over a one-level overcall. 2NT shows five or more trumps and 10+ HCP, F1. Opener’s 3m is a passable minimum.
+
+### Transfers after 1M–(X)
+
+Transfer from 1NT through the bid just below 2M, F1. A side suit shows five or more cards, weak or strong. After 1♥–(X), 1♠ is natural, five or more, 5–10 HCP, NF.
+
+| Opening doubled | 1NT | 2♣ | 2♦ | 2♥ |
+|---|---|---|---|---|
+| 1♥ | Clubs | Diamonds | Heart fit | Simple raise |
+| 1♠ | Clubs | Diamonds | Hearts | Spade fit |
+
+With support, transfer to our major on **0–6 SP or a GF hand**. Pass a simple completion with the weak hand. With game values continue to game. Raise directly to **2M with 7–10 SP**. **2NT** invites with support, F1. Opener declines with 3M, accepts with game or forces game with a new suit. **3M** is preemptive with four or more trumps.
+
+**Third-seat major opening doubled.** Pass with values and show them later. A weak hand may still transfer to a long suit. Drury is off.
 
 ## They disturb 1NT
 

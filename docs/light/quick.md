@@ -25,6 +25,8 @@
 
 ### Strong club and fit
 
+**1♦–(X)** 1♥, 1♠ or 2♣ shows a good suit, NF. 5–9 HCP or 10+ with diamond support.
+
 **1♣–1♦** can face zero. 1M may be three. Cheap escapes NF. 1NT 18–20, 2NT 23–24, systems on. 2♦ GF, 2♥ waits. After positive 1M, 18+ shown commits to game. 1♣–1♠–2♥ promises five hearts.
 
 **Odwrotka** 1♣–1M–2♦, 18+ with three or more, GF. From 2♥, weak then strong with four, five, six, seven. Confirm trumps later.

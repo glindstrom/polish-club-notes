@@ -15,6 +15,8 @@
 | 3♣ | 10–11 with six clubs, invitational |
 | 3♦ | Mixed raise, 5–9 HCP, four or more diamonds, unbalanced without a four-card major |
 
+**After 1♦–(X)**, 2♣ is natural and passable, just like 1♥ and 1♠. See [competitive responses](competition.md).
+
 ## Strong rebids after 1♦–1M
 
 All show 15–17 HCP. The two suit bids are F1. Neither suit rebid guarantees length in the named major.
