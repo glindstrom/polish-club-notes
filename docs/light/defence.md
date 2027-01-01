@@ -64,6 +64,46 @@ Stayman and transfers apply over a direct natural balancing NT. After a balancin
 
 After they have bid and raised, a balancing 2NT seeks the minors instead. With no safe landing spot, passing is an option.
 
+## Balancing after 1M–2M
+
+**(1M)–pass–(2M)–pass–(pass)–?** You passed over the opening. Another pass ends the auction. Assume a natural opening with five or more cards and a simple raise showing at least three trumps. A preference after two suits is a different auction.
+
+**Trial guidelines for light hands.** Read vulnerability from our side. The HCP ranges describe the hands tested, not minimum requirements. X is takeout. Here 2NT shows both minors.
+
+### (1♥)–pass–(2♥)–pass–(pass)–?
+
+Partner can still bid 2♠ over your double.
+
+| Your hand | Non-vulnerable | Vulnerable |
+|---|---|---|
+| Five spades, 5332, 7–9 HCP | Bid **2♠** | Favour **2♠** with a sound suit. Be cautious with a poor suit |
+| Four spades, at least three in each minor, 7–10 HCP | **X** | Prefer **X** with heart shortness. A flat hand is close at IMPs |
+| Three spades, singleton heart, 5–4 in the minors, 7–10 HCP | **X** | If acting, prefer **X** to 2NT |
+| Both minors, fewer than three spades | Consider **2NT** with 5–4 or better | Prefer 5–5 for **2NT** |
+
+With four spades and three small hearts, prefer **X** to 2♠ if you act. Partner may have a better minor. A natural 2♠ promises at least five here. The four-card option after their 1♥–1NT–2♥ does not apply.
+
+### (1♠)–pass–(2♠)–pass–(pass)–?
+
+Partner must go to the three level to play in a suit after your double.
+
+| Your hand | Non-vulnerable | Vulnerable |
+|---|---|---|
+| Five hearts, 5332, 7–9 HCP | Favour **3♥** with a sound suit. Be wary with weak hearts and two spades | Normally **pass**, even with three spades |
+| Four hearts, at least three in each minor, 7–10 HCP | **X** | Consider **X** with a singleton or void in spades. Usually **pass** with two or more at IMPs |
+| Three hearts, singleton spade, 5–4 in the minors, 7–10 HCP | Prefer **2NT** to X | **2NT** if you act. Passing is reasonable with a minimum |
+
+**Close call at matchpoints.** With 5332, 7–9 HCP, five hearts lacking A, K and Q and two spades, neither side vulnerable, lean towards 3♥ at pairs. At IMPs it was close to pass. Vulnerable, do not count on opponents bidding 3♠ to rescue you.
+
+**Over either major**, a direct 3♣ or 3♦ normally needs six cards. With only five, require extra strength and a good suit.
+
+**When partner balances**
+
+- After X, look first for four or more cards in the other major. Over 2♥ you can bid 2♠. Over 2♠ you need 3♥.
+- After 2NT, choose your longer minor. Allow for a light balancing hand before inviting game.
+
+These guidelines use double-dummy simulations with simplified opponents. On 5–4 in the minors with a singleton in their suit, the case for acting is weaker when vulnerable. Their tendency to compete again matters more here than their vulnerability.
+
 ## Balancing after they rebid hearts
 
 **Trial.** (1♥)–pass–(1NT)–pass–(2♥)–pass–(pass)–? Assume six hearts and a 1NT response denying four spades. With at least three cards in each minor, use these approximate HCP minimums for a natural **2♠**.

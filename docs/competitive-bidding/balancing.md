@@ -14,9 +14,53 @@ With 4-4-4-1 and a singleton in opener’s suit, double from about 7 HCP (Lawren
 
 *Simulation note:* (1H)-Pass-Pass-?, 4-1-4-4 with 7–8 HCP, double vs pass (5,000 deals, double dummy): +2.7 IMP/deal non-vulnerable and +2.3 IMP/deal vulnerable; double scores better than pass on about 70% of matchpoint comparisons. 1H makes on 83% of these deals, so passing is expensive.
 
+## Balancing after 1M–2M
+
+**(1M)–pass–(2M)–pass–(pass)–?** You passed over the opening. Another pass ends the auction. Assume a natural opening with five or more cards and a simple raise showing at least three trumps. A preference after two suits is a different auction.
+
+**Trial guidelines for light hands.** Read vulnerability from our side. The HCP ranges describe the hands tested, not minimum requirements. X is takeout. Here 2NT shows both minors.
+
+### (1♥)–pass–(2♥)–pass–(pass)–?
+
+Partner can still bid 2♠ over your double.
+
+| Your hand | Non-vulnerable | Vulnerable |
+|---|---|---|
+| Five spades, 5332, 7–9 HCP | Bid **2♠** | Favour **2♠** with a sound suit. Be cautious with a poor suit |
+| Four spades, at least three in each minor, 7–10 HCP | **X** | Prefer **X** with heart shortness. A flat hand is close at IMPs |
+| Three spades, singleton heart, 5–4 in the minors, 7–10 HCP | **X** | If acting, prefer **X** to 2NT |
+| Both minors, fewer than three spades | Consider **2NT** with 5–4 or better | Prefer 5–5 for **2NT** |
+
+With four spades and three small hearts, prefer **X** to 2♠ if you act. Partner may have a better minor. A natural 2♠ promises at least five here.
+
+### (1♠)–pass–(2♠)–pass–(pass)–?
+
+Partner must go to the three level to play in a suit after your double.
+
+| Your hand | Non-vulnerable | Vulnerable |
+|---|---|---|
+| Five hearts, 5332, 7–9 HCP | Favour **3♥** with a sound suit. Be wary with weak hearts and two spades | Normally **pass**, even with three spades |
+| Four hearts, at least three in each minor, 7–10 HCP | **X** | Consider **X** with a singleton or void in spades. Usually **pass** with two or more at IMPs |
+| Three hearts, singleton spade, 5–4 in the minors, 7–10 HCP | Prefer **2NT** to X | **2NT** if you act. Passing is reasonable with a minimum |
+
+**Close call at matchpoints.** With 5332, 7–9 HCP, five hearts lacking A, K and Q and two spades, neither side vulnerable, lean towards 3♥ at pairs. At IMPs it was close to pass. Vulnerable, do not count on opponents bidding 3♠ to rescue you.
+
+**Over either major**, a direct 3♣ or 3♦ normally needs six cards. With only five, require extra strength and a good suit.
+
+**When partner balances**
+
+- After X, look first for four or more cards in the other major. Over 2♥ you can bid 2♠. Over 2♠ you need 3♥.
+- After 2NT, choose your longer minor. Allow for a light balancing hand before inviting game.
+
+These guidelines use double-dummy simulations with simplified opponents. On 5–4 in the minors with a singleton in their suit, the case for acting is weaker when vulnerable. Their tendency to compete again matters more here than their vulnerability.
+
+Matchpoint estimates compare two scores on the same deal, without a tournament field.
+
 ## Balancing after (1H)-Pass-(2H)-Pass-Pass-?
 
-We have simulated the balancing position after the opponents open 1H and raise to 2H. The main conclusion is that shape and landing place matter more than raw strength. HLD helps, but only when the hand has the right structure. Do not balance just because you have points; balance because your hand can stand the contracts we are likely to reach.
+**Further detail for hearts only.** The point estimates below use HLD (high cards, length and distribution). Do not apply them as HCP cutoffs.
+
+With exactly three spades, one heart and 5–4 in the minors, use the specific trial guidance above in preference to the general three-spade HLD guideline below.
 
 ### Agreements after a takeout double
 
@@ -45,7 +89,7 @@ With 0-1 spades, we should basically not make a takeout double. Choose 2NT, a su
 
 ### Direct bids
 
-2S shows 5+ spades. It can be bid fairly light, especially non-vulnerable. With 6+ spades, the bid is very attractive. With only 4 spades, we should normally not bid 2S; double is better if the hand is suitable.
+2S shows 5+ spades. It can be bid fairly light, especially non-vulnerable. With 6+ spades, the bid is very attractive. With only four spades, double if the hand is suitable or pass.
 
 2NT shows the minors. With 5-5 in the minors, 2NT is very attractive. With 5-4 or 4-5, 2NT is often good non-vulnerable but more selective vulnerable. With only 4-4 in the minors, it requires extras and the right hand type; it is not a routine bid. 4-4 minors with two hearts looks especially doubtful.
 

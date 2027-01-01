@@ -5,6 +5,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## [1.7.7] - 2027-01-01
+### Added
+- All three systems now have separate tables for balancing after a simple raise to 2♥ or 2♠. The tables show how shape, vulnerability and scoring affect close decisions.
+
 ## [1.7.6] - 2027-01-01
 ### Changed
 - Reorganised both trial guides and two-page cards for faster lookup. Tables now separate responses to doubles, fourth-suit priorities, Stayman continuations and keycard replies. No change to partnership agreements.
