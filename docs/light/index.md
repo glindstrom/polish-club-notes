@@ -4,7 +4,7 @@
 
 Play this as a separate system. Start with the opening table, learn the forcing rules, then agree on the competitive calls. An auction you cannot find follows the defaults on the [principles page](principles.md). A special agreement in the full notes does not carry over automatically.
 
-[Download the A4 guide](polish-club-light.pdf) · [Two-page table card](light-card.pdf) · [Quick reference](quick.md)
+[Download the A4 guide](polish-club-light.pdf) · [Two-page table card](light-card.pdf) · [Quick reference](quick.md) · [Support points](support.md)
 
 **Status.** The [comparison](differences.md) lists the shared agreements and the Light changes. Treat the whole edition as a trial. A paragraph marked **Trial** gives a working answer where the earlier card left a gap.
 
@@ -26,7 +26,7 @@ Play this as a separate system. Start with the opening table, learn the forcing 
 
 ## Choosing between openings
 
-Use the specific balanced opening before the strong club. With 4441 and four diamonds choose 1♦. With five clubs and four diamonds, use 1♦ through 15 unless the hand better fits 1NT. With six clubs and a normal 15 count use 1♣. A sound playing hand may open with 11. Discount a flat 4333 and unsupported singleton honours, especially queens and jacks.
+Use the specific balanced opening before the strong club. With 4441 and four diamonds choose 1♦. With five clubs and four diamonds, use 1♦ through 15 unless the hand better fits 1NT. With six clubs and a normal 15 count use 1♣. A sound playing hand may open with 11. Discount unsupported singleton honours, especially queens and jacks.
 
 **Trial choices.** Open 1♦ with 12–14 and 5332 with five diamonds. With 4441 and a singleton diamond, open 1♣ on 12–17 and show a four-card major first.
 

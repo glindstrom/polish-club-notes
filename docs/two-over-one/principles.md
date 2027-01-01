@@ -24,14 +24,4 @@ A minimum rebid cannot cancel the game force. After **1♠–2♦–2♠–3♠*
 
 ## Hand evaluation
 
-Use HCP for NT. For a known major fit, count support points (SP). Add 3, 2 or 1 for a side void, singleton or doubleton. Add one point for each trump beyond eight in the combined fit. Count this once per partnership. A 6–2 fit adds zero, 6–3 adds one and 5–5 adds two. Discount unsupported singleton honours and flat 4333. Count each asset once.
-
-**Close game invitations.** Downgrade flat 4333 and unsupported singleton honours, especially queens and jacks. Avoid an automatic deduction for every flat hand. **Trial after 1M–2M.** For a side Qx or Jx with a ten or lower, count the HCP but omit the doubleton point. With three trumps opposite five, 7 HCP and Jx as your only short suit, pass 3M on 7 SP. Replace Jx with xx and move the jack to a long suit for 8 SP and accept.
-
-| Goal | Working combined values |
-|---|---|
-| 3NT or 4M | 25 HCP or 25 SP |
-| 5m | Roughly 30 SP |
-| Small slam / grand slam | 33 / 37 HCP in NT, 33 / 37 SP in a suit |
-
-Treat these as guides. Look for actual tricks, entries and wasted values opposite shortness before accepting a close invitation.
+See [Support points](support.md) for the calculation and game and slam targets.

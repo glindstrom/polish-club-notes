@@ -10,13 +10,15 @@ These rules are derived from IMP simulations and indicate when opening is profit
 
 ### Balanced Hands (min 11 HCP)
 
+Open all balanced hands with 12+ HCP. The shape and quick-trick tests apply only at 11 HCP.
+
 | Shape | Requirement | Decision |
 | ----- | ----------- | -------- |
 | 4432 with major | QT ≥ 1.5 | Open |
 | 4432 with major | QT < 1.5 | Pass |
 | 5332 with major | QT ≥ 1.5 | Open |
 | 5332 with major | Otherwise | Pass |
-| 4333 | — | Always pass |
+| 4333 with 11 HCP | — | Pass |
 | Any, ≥ 12 HCP | — | Always open |
 
 ### Unbalanced Hands (min 10 HCP)

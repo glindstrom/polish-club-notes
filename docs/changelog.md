@@ -3,6 +3,15 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## Unreleased
+
+## [1.7.4] - 2027-01-01
+### Changed
+- Added a trial guide to 3♠ over 3♥ after a natural spade overcall and a simple raise.
+- Added trial advice to Light and 2/1 GF on competing to 3♥, balancing with 2♠ and raising to 3♠. The new tables distinguish a known opposing fit from a lone overcall.
+- Removed the 4333 deduction. Clarified the 5332 rebids after 1♥–2NT and when to count a doubleton in a major fit.
+- Separate support-point pages and game invitation tables in Light and 2/1 GF. At matchpoints, try accepting opener’s 3M invitation with 9 SP instead of 8. Opener’s thresholds stay the same.
+
 ## [1.7.3] - 2027-01-01
 ### Changed
 - Updated the [Light](light/quick.md) and [2/1 GF](two-over-one/quick.md) cards and printable guides. Clarified weak openings, invitations and competitive continuations.

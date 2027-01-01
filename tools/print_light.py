@@ -7,10 +7,10 @@ from playwright.sync_api import sync_playwright
 
 if sys.argv[1:] == ["two-over-one"]:
     folder, label, guide_name, card_name = "two-over-one", "2/1 GF", "two-over-one", "two-over-one-card"
-    chapters = "index principles minors reverse majors haxan continuations checkback nt twos competition two-suiters defence slam".split()
+    chapters = "index principles support minors reverse majors haxan continuations checkback nt twos competition two-suiters defence slam".split()
 elif not sys.argv[1:]:
     folder, label, guide_name, card_name = "light", "Polish Club Light", "polish-club-light", "light-card"
-    chapters = "index principles club suits nt twos competition two-suiters defence drury preempts slam differences".split()
+    chapters = "index principles support club suits nt twos competition two-suiters defence drury preempts slam differences".split()
 else:
     raise SystemExit("Usage: print_light.py [two-over-one]")
 root = Path(__file__).resolve().parents[1] / "docs" / folder
@@ -47,6 +47,7 @@ with sync_playwright() as pw:
     page_breaks = {
         "slam": [("Which suit counts for 4NT?", "Keycards and follow-ups")],
         "club": [("After a positive major", "1♣ and a positive major")],
+        "defence": [("Reopening after a suit opening and two passes", "Reopening and balancing")],
         "suits": [("1♥ and 1♠ responses", "Major openings")],
         "competition": [("After they intervene over 1M", "Doubles and overcalls"),
                         ("Is double an invitation?", "Competitive invitations and 1♦")],

@@ -17,11 +17,13 @@
 | 2♦ | Multi 6–10, six in a major. 2M pass or correct. IMP 16+ SP with fit for game, 4♦ asks if both fit. 2NT GF, 3M min / 4M max |
 | 2M | 6–10, five and a minor, 4+ or 5+ vulnerable. With fit NV 3♦ invites 16–17 SP, accept 9+ SP, 4M from 18. Vul 4M from 16. Over 2NT bid minor if min or 5–4, max 5–5 bid 3♥ clubs / 3♠ diamonds |
 
-**1M–2M uncontested** pass through 16 SP, 3M with 17–18, 4M with 19+ for game. Accept 3M with 8–10 SP.
+**[Support points](support.md)** HCP + 3/2/1 for side void/singleton/doubleton. Add one per trump beyond eight once per pair. Trial over uncontested 1M with a fit. From responder’s first call, both omit the side Qx/Jx shortness point (x ≤ 10).
+
+**Targets** 25 for 3NT or 4M, 33 for six, 37 for seven. Use HCP for NT and SP with a major fit.
+
+**1M–2M uncontested · either vulnerability** Pass ≤16 SP, invite 3M on 17–18, bid 4M on 19+. Over 3M accept with 8+ SP at IMPs or 9+ at MP (trial). No deduction for 4333.
 
 ### Strong club and fit
-
-**Support points** add one per combined trump beyond eight, once per pair. 6–2 adds zero, 6–3 one, 5–5 two. After 1M–2M, trial: no shortness point for side Qx or Jx.
 
 **1♣–1♦** can face zero. 1M may be three. Cheap escapes NF. 1NT 18–20, 2NT 23–24, systems on. 2♦ GF, 2♥ waits. After positive 1M, 18+ shown commits to game. 1♣–1♠–2♥ promises five hearts.
 

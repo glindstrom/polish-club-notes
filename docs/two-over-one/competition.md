@@ -63,3 +63,14 @@ After the double and 2NT, opener accepts with game or forces game with a new sui
 ## They disturb 1NT
 
 Over a penalty double, pass with 0–6 and no five-card suit, escape naturally with five or redouble with 7+ expecting to make. Over natural 2♦, 2♥ or 2♠, double is takeout with 5+ and interest in the unbid major or majors. A free major at two shows five or more and 5–8, NF in this trial. With five or more and game values use a new suit at three, GF.
+
+## When to compete to three
+
+**Trial for a minimum opening, 12–14 HCP and at most 16 SP.** First check whether both sides have shown a fit. These are competitive decisions with no game invitation in mind.
+
+| Auction | Opener’s decision |
+|---|---|
+| 1♥–(1♠)–2♥–(2♠) | Normally bid **3♥**. Both pairs have shown support. Even five hearts opposite three often suffice, at either vulnerability. |
+| 1♥–(pass)–2♥–(2♠) | They have shown only one hand. With six hearts, normally bid **3♥**. With five, compete with a singleton or void in spades. With two spades lean towards 3♥ when non-vulnerable. With three or more lean towards pass, especially vulnerable. |
+
+At matchpoints, a close decision with two spades favours competing more often. A vulnerable undertrick costs 100 against their 110 for 2♠, but two down costs 200. With defence in spades and no evidence of a fit for them, defending becomes more attractive.

@@ -15,7 +15,11 @@
 | 2♣ | 22+ or equivalent. Always 2♦. Opener’s 2NT 22–24 NF, 3NT 25–27. Suit rebid GF |
 | 2♦/2♥/2♠ | Six cards, 6–10. New suit F1, 2NT GF with support, raise to three obstructive. IMP over 2M with fit, 4M from 16 SP |
 
-**1M–2M uncontested** pass through 16 SP, 3M with 17–18, 4M with 19+ for game. Accept 3M with 8–10 SP.
+**[Support points](support.md)** HCP + 3/2/1 for side void/singleton/doubleton. Add one per trump beyond eight once per pair. Trial over uncontested 1M with a fit. From responder’s first call, both omit the side Qx/Jx shortness point (x ≤ 10).
+
+**Targets** 25 for 3NT or 4M, 33 for six, 37 for seven. Use HCP for NT and SP with a major fit.
+
+**1M–2M uncontested · either vulnerability** Pass ≤16 SP, invite 3M on 17–18, bid 4M on 19+. Over 3M accept with 8+ SP at IMPs or 9+ at MP (trial). No deduction for 4333.
 
 ### First response
 
@@ -26,8 +30,6 @@ One over one 6+ HCP, four cards. 1NT 6–11 NF. Unpassed and uncontested, a lowe
 **1♣–1M–2M–2NT** asks, 3M minimum or 4M maximum. **1♦–1M–2M–2NT** asks, INV+. Minimum / maximum with three trumps and both minors 3♣ / 3♦, three spades and four hearts 3♥ / 3NT, four trumps 3M / 4M. Minimum with three is 12 HCP, with four 13–14 SP. Show four spades over 1♥ before raising with three hearts.
 
 **1m–1M** raise with four on 13–15 SP, jump raise 16–18 INV. Without support balanced 1NT or 2NT may hide four spades. Reverse 17–21 F1, jump shift 18–21 GF (jump past a reverse is a splinter), jump repeat 15–17 INV.
-
-**Fit** add 3/2/1 for side void/singleton/doubleton. Add one per combined trump beyond eight, once per pair. 25 SP for 4M, 33 for six, 37 for seven. Use HCP for NT. After 1M–2M, trial: no shortness point for side Qx or Jx.
 
 ## 2 · Rebids, competition and slam
 

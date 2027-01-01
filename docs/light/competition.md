@@ -87,3 +87,14 @@ Direct 1NT shows 7–10 with a heart stopper. **1♠ transfers to 1NT**, 7+, F1.
 | 14 | 3NT | 3♥, F1 |
 
 Only 3♥ requires another bid. Natural 4♣ and 4♦ are passable. Count on five clubs for 4♣. With three trumps, a doubleton heart and a source of tricks, consider raising. Three small hearts argue for passing.
+
+## When to compete to three
+
+**Trial for a minimum opening, 12–14 HCP and at most 16 SP.** First check whether both sides have shown a fit. These are competitive decisions with no game invitation in mind.
+
+| Auction | Opener’s decision |
+|---|---|
+| 1♥–(1♠)–2♥–(2♠) | Normally bid **3♥**. Both pairs have shown support. Even five hearts opposite three often suffice, at either vulnerability. |
+| 1♥–(pass)–2♥–(2♠) | They have shown only one hand. With six hearts, normally bid **3♥**. With five, compete with a singleton or void in spades. With two spades lean towards 3♥ when non-vulnerable. With three or more lean towards pass, especially vulnerable. |
+
+At matchpoints, a close decision with two spades favours competing more often. A vulnerable undertrick costs 100 against their 110 for 2♠, but two down costs 200. With defence in spades and no evidence of a fit for them, defending becomes more attractive.

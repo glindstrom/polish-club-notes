@@ -4,16 +4,27 @@
 
 Hand evaluation in the Polish Club system uses Honor, Length, Distribution, Fit, and Misfit points, with adjustments for opponents’ suit and balanced hands (based on Patrik Darricades’ Optimal Hand Evaluation).
 
-### Support Points
-With a known major fit, start with HCP and add 3 for a side void, 2 for a singleton or 1 for a doubleton.
+## Support Points
 
-**Trump bonus.** Add one point for each trump beyond eight in the combined fit. Count this once per partnership. A 6–2 fit adds zero, 6–3 adds one and 5–5 adds two. Use your own length and the length partner has shown.
+Use high-card points (HCP) for notrump. Once you know of at least eight trumps in a major, use **support points (SP)** for suit decisions.
 
-**Close game invitations.** Downgrade flat 4333 and unsupported singleton honours, especially queens and jacks. Avoid an automatic deduction for every flat hand. **Trial after 1M–2M.** For a side Qx or Jx with a ten or lower, count the HCP but omit the doubleton point. With three trumps opposite five, 7 HCP and Jx as your only short suit, pass 3M on 7 SP. Replace Jx with xx and move the jack to a long suit for 8 SP and accept.
+| Count | Points |
+|---|---|
+| Start with HCP | A = 4, K = 3, Q = 2, J = 1 |
+| Each side suit | Void +3, singleton +2, doubleton +1 |
+| Extra trumps | +1 per combined trump beyond eight, once per partnership |
+
+**Who counts the extra trump?** Use the lengths promised by the auction. After 1M–2M, opener counts cards beyond five and responder counts cards beyond three. With six opposite four, each adds one. Neither adds a further two. A 6–2 fit adds zero.
+
+**4333.** Count the hand at face value. Do not deduct a point.
+
+**Singleton honours.** Count the normal HCP and singleton points. Treat an unsupported king, queen or jack as a drawback in a close decision. There is no fixed deduction.
+
+**Trial after an uncontested 1M.** With a fit, both players count a side Qx or Jx (x is a ten or lower) for HCP only, starting with responder’s first choice. Omit the doubleton point for these holdings only. KQ and AQ still earn it. With three trumps, 5 HCP and Jx as the only short suit, you have 5 SP, below the 6 SP needed for 2M.
 
 Use this simple SP scale on its own. The detailed valuation below is a separate method.
 
-### Honor Points
+## Honor Points
 - **A**: 4.5 pts  
 
 - **K**: 3 pts  
@@ -58,7 +69,7 @@ Use this simple SP scale on its own. The detailed valuation below is a separate 
 - Singleton: +2 pts  
 - Two doubletons: +1 pt  
 - One doubleton: 0 pts  
-- 4-3-3-3 distribution: -1 pt  
+- 4-3-3-3 distribution: 0 pts (partnership adjustment)
 - Singleton in NT:  
     - As declarer: -2 pts  
     - As dummy: -1 pt  

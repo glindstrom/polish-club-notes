@@ -22,19 +22,9 @@
 
 After fourth suit at two, a natural preference, repeat, raise or NT reply may be passed unless already GF.
 
-## Value the fit once
+## Hand evaluation
 
-Use HCP for NT. With a known major fit, add 3/2/1 for a side void/singleton/doubleton. Add one per combined trump beyond eight, once per pair (6–2 adds zero, 6–3 one, 5–5 two). Downgrade flat 4333 and singleton honours in close decisions.
-
-**Trial after 1M–2M.** Count side Qx or Jx as HCP only. With three trumps opposite five and 7 HCP, pass 3M with Jx as your only short suit. Move the jack to a long suit and accept with 8 SP.
-
-| Target | Working partnership total |
-|---|---|
-| 3NT or four in a major | 25 HCP or 25 SP respectively |
-| Five in a minor | Around 30 SP, a tentative guide |
-| Small slam / grand slam | 33 / 37 HCP in NT, 33 / 37 SP in a suit |
-
-A running suit, entries and useful shortness may justify bidding with less. At a borderline invitation, upgrade working honours and downgrade values opposite shortness.
+See [Support points](support.md) for the calculation and game and slam targets.
 
 ## When a strong rebid still allows a stop
 

@@ -1,6 +1,9 @@
 # 1♥ Opening
 
 ### Description
+
+Use [support points (SP)](../hand-evaluation.md#support-points) where marked. HLDF means honour, length, distribution and fit points, a separate scale. Do not combine the two.
+
 - (11)12–17 HCP, 5+ hearts.
 
 ??? note "Responses to 1♥"
@@ -12,14 +15,14 @@
     | 1NT      | 7-11; denies 3♥                                                      |
     | 2♣       | 12+; 2+♣, game forcing                                               |
     | 2♦       | 12+; 5+♦                                                             |
-    | 2♥       | 6–10 sp; 3+♥ support                                                  |
+    | 2♥       | 6–10 SP; 3+♥ support                                                  |
     | 2♠       | 4-8; 6♠, to play                                                     |
-    | 2NT      | 11-12 sp; invitational raise, 3+♥; or "bad forcing": 13-15 sp, 4-3-3-3  |
+    | 2NT      | 11-12 SP; invitational raise, 3+♥; or "bad forcing": 13-15 SP, 4-3-3-3  |
     | 3♣       | 10-11; invitational, 6+♣                                             |
     | 3♦       | 10-11; invitational, 6+♦                                             |
     | 3♥       | Preemptive; 4+♥ support                                              |
     | 3♠       | 12-14 (~16-18 HLDF); 4+♥, splinter with shortness                    |
-    | 3NT      | 13–15 sp; 4+♥ support, no shortness                                   |
+    | 3NT      | 13–15 SP; 4+♥ support, no shortness                                   |
     | 4♣       | 12-14 (~16-18 HLDF); 4+♥, splinter with shortness                    |
     | 4♥       | 0-8; blocking raise                                                  |
     | 4♠       | Blocking, long ♠, weak honors                                        |
@@ -269,35 +272,37 @@
 ??? note "Response 2♥"
     ### Response 2♥
 
-    - **Meaning**: 6–10 sp; 3+♥ support.
+    - **Meaning**: 6–10 [support points](../hand-evaluation.md#support-points), 3+♥ support.
 
     ??? note "Opener Rebids"
         #### Opener Rebids
 
-        | Opener’s Rebid | Description                               |
-        | -------------- | ----------------------------------------- |
-        | Pass           | 5332; HCP ≤ 15                            |
-        | 2NT            | 5332; HCP 16–17, invitational             |
-        | 3♥             | Not 5332; sp 17 (judgment at sp 16 vul.)  |
-        | 4♥             | sp 18+                                    |
+        **Full Polish Club** uses HCP with 5332 and SP otherwise. Keep the 2NT invitation and the 18 SP game threshold here. Light and 2/1 GF use a separate 19 SP guideline. The trial MP adjustment in those guides does not apply here.
+
+        | Shape | Pass | Invite | Game |
+        |---|---|---|---|
+        | 5332 | Up to 15 HCP | 2NT with 16–17 HCP | — |
+        | Other | Up to 16 SP | 3♥ with 17 SP | 4♥ with 18+ SP |
+
+        Vulnerable, consider inviting with a good 16 SP outside 5332.
 
         ??? note "After 2NT (Invitational)"
             #### After 2NT (Invitational)
 
             | Responder’s Bid | Conditions        |
             | --------------- | ----------------- |
-            | Pass            | 4333; sp ≤ 7      |
-            | 3♥              | Not 4333; sp 6–7  |
-            | 3NT             | 4333; sp 8–10     |
-            | 4♥              | Not 4333; sp 8–10 |
+            | Pass            | 4333; SP ≤ 7      |
+            | 3♥              | Not 4333; SP 6–7  |
+            | 3NT             | 4333; SP 8–10     |
+            | 4♥              | Not 4333; SP 8–10 |
 
         ??? note "After 3♥ (Invitational)"
             #### After 3♥ (Invitational)
 
             | Responder’s Bid | Conditions |
             | --------------- | ---------- |
-            | Pass            | sp 6–7     |
-            | 4♥              | sp 8–10    |
+            | Pass            | SP 6–7     |
+            | 4♥              | SP 8–10    |
 
 
 ??? note "Response 2♠"
@@ -308,16 +313,16 @@
 ??? note "Response 2NT"
     ### Response 2NT
 
-    - **Meaning**: 11-12 sp; invitational raise, 3+♥; or "bad forcing": 13-15 sp, 4-3-3-3 shape.
+    - **Meaning**: 11-12 SP; invitational raise, 3+♥; or "bad forcing": 13-15 SP, 4-3-3-3 shape.
 
     ??? note "Opener Rebids"
         #### Opener Rebids
 
         | Opener’s Rebid | Description      |
         | -------------- | ---------------- |
-        | 3♥             | sp ≤ 13          |
+        | 3♥             | 5332 with up to 12 HCP, other shapes up to 13 SP |
         | 3NT            | 5332; HCP 13+    |
-        | 4♥             | Not 5332; sp 14+ |
+        | 4♥             | Not 5332; SP 14+ |
 
         ??? note "After 3NT"
             #### After 3NT
@@ -350,7 +355,7 @@
 ??? note "Response 3NT"
     ### Response 3NT
 
-    - **Meaning**: 13–15 sp; 4+♥ support, no shortness.
+    - **Meaning**: 13–15 SP; 4+♥ support, no shortness.
 
 ??? note "Response 4♣"
     ### Response 4♣

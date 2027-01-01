@@ -23,6 +23,16 @@ After takeout, bid cheaply with a minimum, jump to invite, cue-bid to force. Pas
 
 After partner’s 1♥ or 1♠ overcall and a pass, check whether you have already passed. **Unpassed, use [2♣ Drury](drury.md) with 10+ SP and three or more trumps**, even over a 1♣ opening. A simple raise shows 6–9 SP. If you have passed or both opponents have bid suits, see [when Drury is off](drury.md#when-drury-is-off).
 
+## Competing over their 3♥
+
+**(1♥)–1♠–(2♥)–2♠–(3♥)–?** You overcalled and partner made a simple raise. With six spades, normally bid **3♠** at any vulnerability. With five, use this trial guide when choosing between pass and 3♠.
+
+| Your hearts | With five spades opposite three |
+|---|---|
+| Void or singleton | Usually bid 3♠. |
+| Two | Bid 3♠ when non-vulnerable. Vulnerable against non-vulnerable, lean towards pass at IMPs with a minimum and towards 3♠ at matchpoints. Pass when both are vulnerable. |
+| Three or more | Usually pass. Consider 3♠ when neither side is vulnerable. |
+
 ## Reopening after a suit opening and two passes
 
 | Hand | Action |
@@ -34,3 +44,18 @@ After partner’s 1♥ or 1♠ overcall and a pass, check whether you have alrea
 | Good six-card suit, 11–15 | Constructive jump |
 
 Stayman and transfers apply over a direct natural balancing NT. After a balancing double followed by NT, play natural responses, as after a direct double. Allow for a lighter double when you advance. After they have bid and raised, a balancing 2NT seeks the minors instead. With no safe landing spot, passing is an option.
+
+## Balancing after they rebid hearts
+
+**Trial.** (1♥)–pass–(1NT)–pass–(2♥)–pass–(pass)–? Assume six hearts and a 1NT response denying four spades. With at least three cards in each minor, use these approximate HCP minimums for a natural **2♠**.
+
+| Spades and hearts | Non-vulnerable | Vulnerable |
+|---|---|---|
+| Five spades, singleton heart | 5 | 7 |
+| Five spades, doubleton heart | 6–7 | 8–9 |
+| Four spades, singleton heart | 7 | Prefer pass at IMPs |
+| Four spades, doubleton heart | 8 | Usually pass |
+
+Good intermediates favour bidding. Use the higher end against frequent penalty doubles. With four spades and a singleton heart, 2♠ is more attractive at matchpoints. If partner balances with a double instead, bid the cheapest available spade contract with four spades and ordinary passed-hand values.
+
+**After our balancing 2♠ and their 3♥**, remember that 2♠ can be light and on four. With three spades normally pass. With four, compete to 3♠ when non-vulnerable. Vulnerable, lean towards pass at IMPs unless partner promises extra playing strength. With five, favour 3♠. This applies to this auction only.

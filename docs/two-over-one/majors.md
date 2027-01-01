@@ -17,9 +17,19 @@ After a prior pass retain the support raises, including Stenberg with 13+ SP. Wi
 
 With no fit, bid 1♠ over 1♥ with four or more spades and 6+ HCP. Otherwise 1NT shows 6–11 HCP and may be passed. With game strength use a [two-over-one response](principles.md) when appropriate.
 
-## Opener after support
+## 1M–2M · game decision
 
-**Trial after an uncontested 1M–2M (6–10 SP).** For a game decision, pass with up to 16 SP, invite with 3M on 17–18 and bid 4M on 19+. Over 3M, pass with 6–7 and accept with 8–10. Count one point per extra trump beyond five for opener and beyond three for responder. Do not count the partnership bonus again. Use the same guidelines at either vulnerability.
+Uncontested, either vulnerability. An unpassed responder has shown 6–10 [support points](support.md).
+
+| Opener’s SP | Bid |
+|---|---|
+| Up to 16 | Pass |
+| 17–18 | 3M, invitational |
+| 19+ | 4M |
+
+**Over 3M**, bid 4M with **8+ SP at IMPs**. Otherwise pass.
+
+**MP trial.** Require **9+ SP** to accept. Opener’s bids stay the same.
 
 Prefer 3M for a general invitation. A cheap new suit remains a natural game try and 2NT a natural invitation. A jump in a side suit shows shortness and slam interest.
 

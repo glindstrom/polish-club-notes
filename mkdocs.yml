@@ -35,6 +35,7 @@ nav:
   - Polish Club Light:
       - Overview: light/index.md
       - General Principles: light/principles.md
+      - Support Points: light/support.md
       - The Three-Way Club: light/club.md
       - Diamonds and Majors: light/suits.md
       - Notrump and Checkback: light/nt.md
@@ -50,6 +51,7 @@ nav:
   - 2/1 GF:
       - Overview: two-over-one/index.md
       - Game Forces and Evaluation: two-over-one/principles.md
+      - Support Points: two-over-one/support.md
       - Minor Openings: two-over-one/minors.md
       - Transfers after a Reverse: two-over-one/reverse.md
       - Major Openings: two-over-one/majors.md
