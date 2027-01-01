@@ -11,7 +11,7 @@
 | 1♣ | 12–14 balanced, 15–17 clubs, 18+ any. 1♦ negative 0–6 or 7–11 minors. 1M 7+ four. 2m GF five |
 | 1♦ | 12–17 five, 4441 with four, or 12–15 with four and five clubs. 1M 5+. 2♣ GF. 2♦ 10+ support. 3♦ mixed |
 | Either minor | 1NT 7–10, 2NT 11–12, 2♠ balanced GF. 2♥ weak 5♠ and 4♥, 7–9 over clubs, 5–9 over diamonds |
-| 1M | 12–17 five. 1NT 7–11 NF without fit. Unpassed 2/1 GF without interference. 2M 6–10 SP, 2NT invitational raise or 13–15 SP flat. 3M preempt |
+| 1M | 12–17 five. 1NT 7–11 NF without fit. Unpassed 2/1 GF without interference. 2M 6–10 SP, 2NT invitational raise or 13–15 SP flat. 3M preempt 7–9 SP with four and shortness or five with any shape (trial) |
 | 1M, passed hand | 2♣ Drury, 9+ HCP, 3+ trumps. Other 2/1 NF |
 | 1NT / 2NT | 15–17 / 21–22. Stayman, transfers. After negative Stayman show the four-card major at three with five in the other, GF. A jump only over 1NT |
 | 2♣ | 11–14, six clubs or five and four M. 2♦ asks. Show M first, F1. 3♣ minimum, 2NT maximum balanced. Maximum 3♦/3♥/3♠ shortness, 3NT solid clubs without shortness. Over 3♣, 3M natural and 3♦ probes |

@@ -40,6 +40,34 @@ After partner’s 1♥ or 1♠ overcall and a pass, check whether you have alrea
 
 A simple raise shows 6–9 SP. If you have passed or both opponents have bid suits, see [when Drury is off](drury.md#when-drury-is-off).
 
+## Weak raises over their 1NT
+
+**(1♣)–pass–(1♥)–1♠–(1NT)–?** They open a natural club and rebid 1NT with 12–14 balanced and a spade stopper. Assume partner has at least five spades.
+
+**Trial with 2–6 HCP and four or five spades.** Use these weak raises even if SP reach the usual invitation threshold. Reserve the invitational cue-bid for hands with more than 6 HCP that meet the normal support requirements. Here 3♠ is preemptive, NF.
+
+| Spades | IMPs | Pairs |
+|---|---|---|
+| Four | Prefer 2♠ through 10 SP, especially vulnerable | Consider 3♠ on 9–10 SP |
+| Five | Prefer 2♠ on 8–9 SP. Consider 3♠ on 10, especially non-vulnerable | Consider 3♠ on 9–10 SP |
+
+- Below these ranges, bid 2♠ if raising. With four spades, normally avoid 4♠.
+- **Five spades and a singleton or void** — consider 4♠ on 11 SP, or 10 when non-vulnerable against vulnerable. Be cautious at unfavourable vulnerability, especially at pairs.
+
+Count HCP plus 3/2/1 for a void/singleton/doubleton and one per spade beyond three.
+
+Double-dummy trials compared raises only. Close decisions depend on how readily they double.
+
+## Natural 4♣ or 4♦ over their jump raise
+
+**(1M)–pass–(3M)–?** Use this trial guide only when their raise is weak with at least four trumps and our 4m is natural.
+
+- **Aim to make ten tricks.** A good six-card suit with two of the top three honours and 10+ HCP is a reason to consider 4m. A seventh card helps.
+- **With a weak six-card suit**, lean towards pass when vulnerable. Non-vulnerable against vulnerable, a cheap sacrifice can pay at pairs.
+- **With only five**, normally pass rather than sacrifice on a weak hand.
+
+The trial compared 4m with pass. Consider double or 3NT separately when appropriate.
+
 ## Competing over their 3♥
 
 **(1♥)–1♠–(2♥)–2♠–(3♥)–?** You overcalled and partner made a simple raise. With six spades, normally bid **3♠** at any vulnerability. With five, use this trial guide when choosing between pass and 3♠.

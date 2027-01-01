@@ -27,9 +27,9 @@ Uncontested, either vulnerability. An unpassed responder has shown 6–10 [suppo
 | 17–18 | 3M, invitational |
 | 19+ | 4M |
 
-**Over 3M**, bid 4M with **8+ SP at IMPs**. Otherwise pass.
+**Over 3M**, accept with **8+ SP at IMPs** or **9+ at MP** (trial). Otherwise pass.
 
-**MP trial.** Require **9+ SP** to accept. Opener’s bids stay the same.
+**On 16 SP**, shortness alone is no reason to invite. It already counts and partner may have only three trumps.
 
 - **Game try.** Prefer 3M for a general invitation. A cheap new suit is a natural game try and 2NT a natural invitation.
 - **Slam try.** Jump in a side suit to show shortness.

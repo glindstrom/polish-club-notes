@@ -3,7 +3,13 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## Unreleased
+## [1.7.8] - 2027-01-01
+
+### Added
+- Light defines the trial preemptive jump raise and opener’s decisions up to 4♠ over 4♥. The direct 3M raise in 2/1 GF remains invitational.
+- Both guides cover natural four-level minor overcalls after a weak jump raise.
+- All three guides compare weak spade raises after (1♣)–pass–(1♥)–1♠–(1NT), with separate advice for IMPs and pairs.
+- Light and 2/1 GF explain why shortness alone does not lower the 1M–2M invitation threshold.
 
 ## [1.7.7] - 2027-01-01
 ### Added

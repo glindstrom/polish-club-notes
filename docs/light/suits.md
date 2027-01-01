@@ -56,7 +56,8 @@ The table assumes an **unpassed hand and no interference**. After a double or ov
 | 1♠ over 1♥ | Four or more, F1 |
 | 1NT | 7–11, fewer than three trumps, NF |
 | Two in a lower suit | GF, 12+, five or more except 2♣ may be two |
-| 2M / 3M | 6–10 SP with three or more / preemptive with four or more |
+| 2M | 6–10 SP with three or more trumps unless the preempt below applies |
+| 3M | Preemptive, NF. Trial 7–9 SP with four trumps and a singleton or void, or five trumps with any shape |
 | 2♠ over 1♥ | 4–8, six spades, to play |
 | 2NT | 11–12 SP with support, or 13–15 SP with support and 4333 |
 | Jump to three in a lower suit | Natural invitation with six |
@@ -85,9 +86,22 @@ Uncontested, either vulnerability. An unpassed responder has shown 6–10 [suppo
 | 17–18 | 3M, invitational |
 | 19+ | 4M |
 
-**Over 3M**, bid 4M with **8+ SP at IMPs**. Otherwise pass.
+**Over 3M**, accept with **8+ SP at IMPs** or **9+ at MP** (trial). Otherwise pass.
 
-**MP trial.** Require **9+ SP** to accept. Opener’s bids stay the same.
+**On 16 SP**, shortness alone is no reason to invite. It already counts and partner may have only three trumps.
+
+## 1M–pass–3M · opener’s decision
+
+**Trial after an unpassed hand’s preemptive raise.** Count only your own trumps beyond five. Responder has already counted the extra support.
+
+| Next hand bids | When to bid 4M |
+|---|---|
+| Pass | 17+ SP at IMPs. At pairs, 17 is close |
+| Double or 3♠ over 3♥ | Normally 16+ SP. Over 3♠ consider 4♥ with 15 when non-vulnerable |
+| Natural 4♣ or 4♦ | Normally 16+ SP. At pairs be cautious with 16 vulnerable against non-vulnerable |
+| 4♥ over 3♠ | Usually bid **4♠ with 15 SP**, especially with six spades or short hearts |
+
+Over 4♥, going down can cost less than defending their game. At pairs, be cautious with five spades and two or more hearts when vulnerable against non-vulnerable. Double only with clear defensive tricks.
 
 ## Other continuations
 

@@ -107,3 +107,21 @@
     - *Simulation note:* penalty vs responsive meaning, hands that would act differently (5,000 deals per vulnerability, double dummy): 1♦ – 2♠ – 3♦ – ? +0.65 IMP/deal non-vulnerable, +1.54 vulnerable; 1♥ – 2♠ – 3♥ – ? −0.15 / +0.57. Penalty doubles with 12+ points gained +3.1/+4.1 IMP/deal vs pass (1♦); with only a trump holding and 8–11 points they broke even or lost.
     - Source: Lawrence, *Tips on Competitive Bidding*, pp. 92–93.
     - *Simulation note:* 1♦ – 1♠ – 2♦ – ? with hearts and clubs, 8–11 points: responsive double vs guessing a suit +1.1 IMP/deal non-vulnerable and +1.4 IMP/deal vulnerable (5,000 deals, double dummy).
+
+## Weak raises over their 1NT
+
+**(1♣)–pass–(1♥)–1♠–(1NT)–?** They open a natural club and rebid 1NT with 12–14 balanced and a spade stopper. Assume partner has at least five spades.
+
+**Trial with 2–6 HCP and four or five spades.** Use these weak raises even if SP reach the usual invitation threshold. Reserve the invitational cue-bid for hands with more than 6 HCP that meet the normal support requirements. Here 3♠ is preemptive, NF.
+
+| Spades | IMPs | Pairs |
+|---|---|---|
+| Four | Prefer 2♠ through 10 SP, especially vulnerable | Consider 3♠ on 9–10 SP |
+| Five | Prefer 2♠ on 8–9 SP. Consider 3♠ on 10, especially non-vulnerable | Consider 3♠ on 9–10 SP |
+
+- Below these ranges, bid 2♠ if raising. With four spades, normally avoid 4♠.
+- **Five spades and a singleton or void** — consider 4♠ on 11 SP, or 10 when non-vulnerable against vulnerable. Be cautious at unfavourable vulnerability, especially at pairs.
+
+Count HCP plus 3/2/1 for a void/singleton/doubleton and one per spade beyond three.
+
+Double-dummy trials compared raises only. Close decisions depend on how readily they double.

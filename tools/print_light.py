@@ -48,14 +48,14 @@ with sync_playwright() as pw:
         "slam": [("Which suit counts for 4NT?", "Keycards and follow-ups")],
         "twos": [("Multi 2♦", "Weak two-level openings")],
         "club": [("After 1♦, allow for zero", "The negative diamond response"), ("After a positive major", "1♣ and a positive major")],
-        "defence": [("Reopening after a suit opening and two passes", "Reopening and balancing"), ("Balancing after 1M–2M", "When they bid and raise"), ("Balancing after they rebid hearts", "Balancing with spades")],
-        "suits": [("1♥ and 1♠ responses", "Major openings")],
+        "defence": [("Weak raises over their 1NT", "Competitive raises"), ("Reopening after a suit opening and two passes", "Reopening and balancing"), ("Balancing after 1M–2M", "When they bid and raise"), ("Balancing after they rebid hearts", "Balancing with spades")],
+        "suits": [("1♥ and 1♠ responses", "Major openings"), ("1M–2M · game decision", "After a major raise")],
         "competition": [("After they intervene over 1M", "Doubles and overcalls"),
                         ("Is double an invitation?", "Competitive invitations and 1♦")],
     } if folder == "light" else {
         "slam": [("Is 4NT a keycard ask?", "Keycards and follow-ups")],
         "minors": [("After 1♣–1M–2M", "Opener raises our major")],
-        "defence": [("Advancing a natural overcall", "Supporting an overcall"), ("Strength double", "Takeout and strength doubles"), ("Balancing after 1M–2M", "When they bid and raise"), ("Balancing after they rebid hearts", "Balancing with spades")],
+        "defence": [("Advancing a natural overcall", "Supporting an overcall"), ("Weak raises over their 1NT", "Competitive raises"), ("Strength double", "Takeout and strength doubles"), ("Balancing after 1M–2M", "When they bid and raise"), ("Balancing after they rebid hearts", "Balancing with spades")],
         "competition": [("Our major followed by a natural overcall", "Competitive responses"),
                         ("They double a suit opening", "Responding after a double")],
     }
