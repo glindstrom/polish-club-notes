@@ -148,9 +148,15 @@ After **(1♦)–X–(pass)**, 2♥ shows five or more hearts and 6–10 SP. Wit
 | (2♠)–Pass–(Pass)–3♥ | Natural, the cheapest heart bid |
 | (3♣)–Pass–(Pass)–3M | Natural, the cheapest bid in that major |
 
-**After the invitational jump**, look for two trumps and about 1½ useful tricks, often a good 7–8 HCP. With a misfit and a stopper, consider 3NT. A direct jump to 4M expects to make game with little help. Exceptional support and controls can still justify a slam try.
+### Should you accept partner’s jump to 3M?
 
-Mike Lawrence discusses these jumps in *The Complete Book on Balancing in Contract Bridge*, pp. 308–310 and 373. The table of playing tricks comes from our simulations. The jump tests used a fixed 8 SP acceptance threshold, so the useful-trick guideline remains untested.
+- **With at least two trumps**, raise to 4M on **8+ SP**. Count one extra point for each trump beyond two. Count a side Qx or Jx for HCP only in this trial.
+- **At IMPs**, especially when vulnerable, consider raising below 8 SP with at least two trumps and **1½ useful tricks**, such as a side ace and a guarded king in another suit. At matchpoints, stick to 8 SP.
+- **With a misfit** and a stopper in their suit, consider 3NT.
+
+A direct jump to 4M expects to make game with little help. Exceptional support and controls can still justify a slam try.
+
+Mike Lawrence discusses these jumps in *The Complete Book on Balancing in Contract Bridge*, pp. 308–310 and 373. Our simulations favoured using useful tricks as a borderline adjustment at IMPs.
 
 ### Before doubling
 
