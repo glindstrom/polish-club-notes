@@ -3,6 +3,11 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.9] - 2027-01-01
+
+### Changed
+- [Polish Club Light](light/twos.md) clarifies when to pass with three cards in the other major and when a ten-high major can suffice with 5–5. The opening ranges and responses are unchanged.
+
 ## [1.7.8] - 2027-01-01
 
 ### Added

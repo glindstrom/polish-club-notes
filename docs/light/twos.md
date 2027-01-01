@@ -39,7 +39,13 @@ Usually 6–10 with a six-card major. Four in the other major argues against ope
 
 ## Weak 2♥ and 2♠
 
-Usually 6–10 with five in the major and a minor of at least four, five vulnerable. Three in the other major is a warning against opening. 3♣ is pass or correct to diamonds. 3♦ invites in opener’s major. A raise to three obstructs. 2♠ over 2♥ is natural, NF.
+**Opening requirements.** Usually 6–10 HCP with five cards in the major. The minor needs at least four cards non-vulnerable and five vulnerable.
+
+**With three cards in the other major**, opening 2M can hide a 5–3 fit. If you also have 5–4 and only 6–7 HCP, lean towards passing, especially against opponents who often play for penalties.
+
+**With 5–5**, even a ten-high major can be enough. With 6–7 HCP and a poor major, be cautious at unfavourable vulnerability, especially at matchpoints.
+
+**Responses.** 3♣ is pass or correct to diamonds. 3♦ invites in opener’s major. A raise to three obstructs. 2♠ over 2♥ is natural, NF.
 
 **With three or more trumps**, use our vulnerability. Below the thresholds, pass or extend the preempt.
 
