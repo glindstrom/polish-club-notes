@@ -14,7 +14,10 @@ An unpassed responder bidding a lower-ranking suit at the two level without inte
 
 **Trial lengths for an unpassed hand.** 2♦ promises four. 2♣ normally shows four but may be three on a balanced hand. In an established game force a non-jump reverse shows shape with no extra strength required. A jump in a new suit shows shortness with four-card support for responder’s suit.
 
-After a prior pass these responses show 10–11 HCP and at least five cards. **Trial agreement.** This is F1. After pass–1♠–2♦, opener may rebid 2♠, 2NT or 3♦ with a minimum. Responder may pass any of these. Here 2♠ may be only five. A new suit is F1. Responder’s simple preference, 2NT or repeat of the response is NF. With game values keep bidding to game. Opener cannot pass 2♦ even after responder’s initial pass. After a double or overcall use the [competitive agreements](competition.md).
+- After a prior pass these responses show 10–11 HCP and at least five cards. **Trial agreement.** This is F1.
+- After pass–1♠–2♦, opener may rebid 2♠, 2NT or 3♦ with a minimum. Responder may pass any of these. Here 2♠ may be only five.
+- A new suit is F1. Responder’s simple preference, 2NT or repeat of the response is NF. With game values keep bidding to game.
+- Opener cannot pass 2♦ even after responder’s initial pass. After a double or overcall use the [competitive agreements](competition.md).
 
 ## Describe shape before strength
 

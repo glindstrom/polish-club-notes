@@ -22,6 +22,21 @@ Compare **1♠–1NT–2♣–2♥**. Here responder has shown a weak hand with 
 
 ## Fourth suit or stopper?
 
-For the four [reverse auctions](reverse.md), use the enquiry in the transfer table. Otherwise, after three suits have been shown naturally, bidding the fourth is artificial and GF. This includes 1♣–1♦–1♥–1♠. The artificial 1♠ promises no spades. Opener can show four with 2♠. **Trial.** From a passed hand fourth suit is F1 unless already GF. After 1♦–1♠–2♣–2♥, first show three spades with 3♠, then consider six diamonds or five clubs, then a doubleton spade with 2♠, then NT with a heart stopper. Otherwise bid 3♦, possibly on five. With 1=3=5=4 and no heart stopper this is the fallback, so responder cannot assume six diamonds. A relay does not count as a natural suit. After 1♥–1♠–2♦–3♣ show three spades first, then six hearts, then 3NT with clubs stopped. Otherwise bid 3♦, possibly on four.
+For the four [reverse auctions](reverse.md), use the enquiry in the transfer table. Otherwise, after three natural suits, the fourth suit is artificial and GF. A relay does not count as a natural suit.
+
+- **1♣–1♦–1♥–1♠** promises no spades. Opener can show four with 2♠.
+- **Passed hand (trial).** Fourth suit is F1 unless already GF.
+
+**Read each column from the top.** Choose the first suitable rebid.
+
+| Priority | 1♦–1♠–2♣–2♥ | 1♥–1♠–2♦–3♣ |
+|---|---|---|
+| 1 | 3♠ with three spades | 3♠ with three spades |
+| 2 | 3♦ with six diamonds or 3♣ with five clubs | 3♥ with six hearts |
+| 3 | 2♠ with two spades | 3NT with clubs stopped |
+| 4 | NT with hearts stopped | 3♦, possibly on four |
+| 5 | 3♦, possibly on five | — |
+
+In the first auction, 1=3=5=4 without a heart stopper leaves only 3♦. Responder cannot assume six diamonds.
 
 In an uncontested game force at the three level, with strain undecided and no reserved meaning, count unresolved suits. **With two, show a stopper. With one, ask.** A, Kx, Qxx and Jxxx are normal stoppers. Check the entries to your source of tricks before committing to 3NT.

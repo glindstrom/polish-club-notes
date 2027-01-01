@@ -31,7 +31,8 @@ Uncontested, either vulnerability. An unpassed responder has shown 6–10 [suppo
 
 **MP trial.** Require **9+ SP** to accept. Opener’s bids stay the same.
 
-Prefer 3M for a general invitation. A cheap new suit remains a natural game try and 2NT a natural invitation. A jump in a side suit shows shortness and slam interest.
+- **Game try.** Prefer 3M for a general invitation. A cheap new suit is a natural game try and 2NT a natural invitation.
+- **Slam try.** Jump in a side suit to show shortness.
 
 After **1M–3M**, a new side suit shows shortness and slam interest. With slam interest and no shortness, bid 3NT. Otherwise pass or bid game. This edition uses no Non-serious 3NT.
 

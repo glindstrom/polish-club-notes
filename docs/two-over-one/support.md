@@ -16,7 +16,9 @@ Use high-card points (HCP) for notrump. Once you know of at least eight trumps i
 
 **Singleton honours.** Count the normal HCP and singleton points. Treat an unsupported king, queen or jack as a drawback in a close decision. There is no fixed deduction.
 
-**Trial after an uncontested 1M.** With a fit, both players count a side Qx or Jx (x is a ten or lower) for HCP only, starting with responder’s first choice. Omit the doubleton point for these holdings only. KQ and AQ still earn it. With three trumps, 5 HCP and Jx as the only short suit, you have 5 SP, below the 6 SP needed for 2M.
+**Trial after an uncontested 1M.** With a fit, both players count a side Qx or Jx (x is a ten or lower) for HCP only, starting with responder’s first choice. Omit the doubleton point for these holdings only. KQ and AQ still earn it.
+
+With three trumps, 5 HCP and Jx as the only short suit, you have 5 SP, below the 6 SP needed for 2M.
 
 ## Opener after 1♠–2♠
 

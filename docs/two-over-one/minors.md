@@ -2,7 +2,11 @@
 
 [2/1 GF](index.md) · Trial edition 1 · [Table card](two-over-one-card.pdf)
 
-Show a four-card major before supporting a minor. **Trial.** Over 1♣ with less than game strength, show the major before diamonds too. A balanced opener may conceal a major. One over one shows at least four cards and 6+ HCP, F1. With no suitable suit at one, 1NT shows 6–11, NF. With no four-card major and five or more cards in opener’s minor, use the following raises. **Trial over 1♣** with exactly 3=3=3=4 and no four-card diamond suit, use 3NT with 13–15 HCP to play. With 12 invite via 3♣. With 16+ start with the GF 2NT raise. These are the only four-card exceptions here. Opener should allow for this before committing to clubs.
+- Show a four-card major before supporting a minor. **Trial.** Over 1♣ with less than game strength, show the major before diamonds too. A balanced opener may conceal a major.
+- One over one shows at least four cards and 6+ HCP, F1. With no suitable suit at one, 1NT shows 6–11, NF.
+- With no four-card major and five or more cards in opener’s minor, use the following raises.
+
+**Trial over 1♣** with exactly 3=3=3=4 and no four-card diamond suit, use 3NT with 13–15 HCP to play. With 12 invite via 3♣. With 16+ start with the GF 2NT raise. These are the only four-card exceptions here. Opener should allow for this before committing to clubs.
 
 | Response | Meaning and plan |
 |---|---|

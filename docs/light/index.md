@@ -26,7 +26,9 @@ Play this as a separate system. Start with the opening table, learn the forcing 
 
 ## Choosing between openings
 
-Use the specific balanced opening before the strong club. With 4441 and four diamonds choose 1♦. With five clubs and four diamonds, use 1♦ through 15 unless the hand better fits 1NT. With six clubs and a normal 15 count use 1♣. A sound playing hand may open with 11. Discount unsupported singleton honours, especially queens and jacks.
+- Use the specific balanced opening before the strong club.
+- With 4441 and four diamonds choose 1♦. With five clubs and four diamonds, use 1♦ through 15 unless the hand better fits 1NT.
+- With six clubs and a normal 15 count use 1♣. A sound playing hand may open with 11. Discount unsupported singleton honours, especially queens and jacks.
 
 **Trial choices.** Open 1♦ with 12–14 and 5332 with five diamonds. With 4441 and a singleton diamond, open 1♣ on 12–17 and show a four-card major first.
 
@@ -36,7 +38,9 @@ Use the specific balanced opening before the strong club. With 4441 and four dia
 
 Over a preempt, a new suit at three is natural, F1. Four of a new major is to play. Over 3m, four of the other minor agrees opener’s suit strongly. Over 3M, 4♣ and 4♦ are controls with support.
 
-Over a first- or second-seat 3NT, pass with outside stops or bid 4♣ or 5♣ to play in opener’s minor. Pass with clubs, correct with diamonds. 4♦ asks for shortness. Show a short major directly, bid 4NT with shortness in the other minor or name the long minor at five without shortness. Direct 4♥ and 4♠ are natural.
+- Over a first- or second-seat 3NT, pass with outside stops or bid 4♣ or 5♣ to play in opener’s minor. Pass with clubs, correct with diamonds.
+- 4♦ asks for shortness. Show a short major directly, bid 4NT with shortness in the other minor or name the long minor at five without shortness.
+- Direct 4♥ and 4♠ are natural.
 
 ## Reading the guide
 

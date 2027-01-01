@@ -28,7 +28,9 @@ See [Support points](support.md) for the calculation and game and slam targets.
 
 ## When a strong rebid still allows a stop
 
-After **1♦–1♥–2♠**, **1♦–1♠–2♥**, **1♦–1M–2NT** or **1♥–1♠–2NT**, distinguish a suit rebid (F1) from natural 2NT (passable by trial agreement). Responder may sign off in the original major at the two level if available, in 3♦ after a diamond opening, or in 3NT. Other bids below game force at least one round.
+After **1♦–1♥–2♠**, **1♦–1♠–2♥**, **1♦–1M–2NT** or **1♥–1♠–2NT**, distinguish a suit rebid (F1) from natural 2NT (passable by trial agreement).
+
+Responder may sign off in the original major at the two level if available, in 3♦ after a diamond opening, or in 3NT. Other bids below game force at least one round.
 
 For example, after 1♦–1♠–2♥, 2♠ can end the auction. Repeating spades at **three** forces. This rule does not apply to a strong 1♣ sequence.
 

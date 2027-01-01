@@ -17,7 +17,20 @@ After **our 1NT opening** and a double or overcall, switch to [competitive respo
 
 ## Over 1NT
 
-2♣ asks for a four-card major. Answer 2♦ without one, 2♥ with hearts or both, 2♠ with spades only. After 2♦, 2♥ is NF with 0–8 and at least four hearts and four spades. 2♠ is NF with 0–8, five or more spades and four hearts. Over the weak 2♥ opener may correct to 2♠ with longer spades. **Trial.** With an invitation and 5–4 bid 2NT after the denial. With 5–4 in the majors and game values after 2♦, jump in the **four-card** major (Smolen). Over 3♥, opener’s 3♠ supports spades and forces. With no fit and suitable stoppers, bid 3NT.
+2♣ asks for a four-card major. Answer 2♦ without one, 2♥ with hearts or both, 2♠ with spades only.
+
+### After 1NT–2♣–2♦
+
+| Responder | Meaning |
+|---|---|
+| 2♥ | 0–8, at least four of each major, NF. Opener may correct to 2♠ with longer spades |
+| 2♠ | 0–8, five or more spades and four hearts, NF |
+| 2NT | Trial invitation with 5–4 in the majors |
+| 3♥ / 3♠ | Smolen. Game values, 5–4 in the majors. Bid the **four-card** major |
+
+Over 3♥, opener’s 3♠ supports spades and forces. With no fit and suitable stoppers, bid 3NT.
+
+### Other direct responses to 1NT
 
 | Response | Meaning |
 |---|---|
@@ -28,7 +41,9 @@ After **our 1NT opening** and a double or overcall, switch to [competitive respo
 | 3♥ / 3♠ | Shortness, at least 5–4 in the minors, GF |
 | 4♦ / 4♥ | Transfer to hearts / spades to play |
 
-After a major transfer, pass to stop. With five, bid 2NT to invite or 3NT to offer game. With six, raise to three to invite or four to play. Over natural 2NT use 3♣ Stayman, 3♦ and 3♥ transfers, 3♠ both minors, 3NT to play. After our direct 1NT overcall of 1M, transferring to their major instead shows a GF three-suiter short in their suit.
+- After a major transfer, pass to stop. With five, bid 2NT to invite or 3NT to offer game. With six, raise to three to invite or four to play.
+- Over natural 2NT use 3♣ Stayman, 3♦ and 3♥ transfers, 3♠ both minors, 3NT to play.
+- After our direct 1NT overcall of 1M, transferring to their major instead shows a GF three-suiter short in their suit.
 
 **2NT–3♣**. With both majors reply 3NT, with one name it, with neither bid 3♦. Over 3♦ show the four-card major with five in the other, GF. Here Smolen takes no jump. For example, 3♥ shows four hearts and five spades.
 

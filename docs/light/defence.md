@@ -17,11 +17,28 @@
 
 After takeout, bid cheaply with a minimum, jump to invite, cue-bid to force. Pass only with a real penalty hand.
 
-**Trial after a direct takeout double of one of a suit.** After a forced cheapest suit reply, doubler’s new suit is strong, NF without a jump and F1 with a jump. After a positive jump reply a new suit is F1. Cue their suit to force. With a stopper, rebid NT naturally, NF (18–20 HCP at the cheapest level, 21–22 with a jump to 2NT). After this direct double followed by 2NT, 3♣ is natural, NF. Cue their suit to ask for major support, F1. If clubs were their suit, 3♣ itself is the cue.
+### Doubler’s rebid
+
+**Trial.** You doubled their one-level suit opening in direct seat. Partner responded and the opponents passed.
+
+| Your rebid | Meaning | Can partner pass? |
+|---|---|---|
+| New suit after partner’s cheapest forced suit bid | Strong | Yes, unless you jump |
+| New suit after partner’s positive jump | F1 | No |
+| Cue-bid of their suit | Forcing | No |
+| Cheapest NT | 18–20 HCP with a stopper | Yes |
+| Jump to 2NT | 21–22 HCP with a stopper | Yes |
+
+**After doubler’s 2NT**
+
+- **Cue their suit** to ask for major support, F1. Over a 1♣ opening, 3♣ is that cue-bid.
+- **3♣ over any other opening** shows clubs, NF.
 
 ## Advancing a major overcall
 
-After partner’s 1♥ or 1♠ overcall and a pass, check whether you have already passed. **Unpassed, use [2♣ Drury](drury.md) with 10+ SP and three or more trumps**, even over a 1♣ opening. A simple raise shows 6–9 SP. If you have passed or both opponents have bid suits, see [when Drury is off](drury.md#when-drury-is-off).
+After partner’s 1♥ or 1♠ overcall and a pass, check whether you have already passed. **Unpassed, use [2♣ Drury](drury.md) with 10+ SP and three or more trumps**, even over a 1♣ opening.
+
+A simple raise shows 6–9 SP. If you have passed or both opponents have bid suits, see [when Drury is off](drury.md#when-drury-is-off).
 
 ## Competing over their 3♥
 
@@ -43,7 +60,9 @@ After partner’s 1♥ or 1♠ overcall and a pass, check whether you have alrea
 | 19–21 balanced over a one-level opening | Jump to 2NT |
 | Good six-card suit, 11–15 | Constructive jump |
 
-Stayman and transfers apply over a direct natural balancing NT. After a balancing double followed by NT, play natural responses, as after a direct double. Allow for a lighter double when you advance. After they have bid and raised, a balancing 2NT seeks the minors instead. With no safe landing spot, passing is an option.
+Stayman and transfers apply over a direct natural balancing NT. After a balancing double followed by NT, play natural responses, as after a direct double. Allow for a lighter double when you advance.
+
+After they have bid and raised, a balancing 2NT seeks the minors instead. With no safe landing spot, passing is an option.
 
 ## Balancing after they rebid hearts
 
@@ -56,6 +75,14 @@ Stayman and transfers apply over a direct natural balancing NT. After a balancin
 | Four spades, singleton heart | 7 | Prefer pass at IMPs |
 | Four spades, doubleton heart | 8 | Usually pass |
 
-Good intermediates favour bidding. Use the higher end against frequent penalty doubles. With four spades and a singleton heart, 2♠ is more attractive at matchpoints. If partner balances with a double instead, bid the cheapest available spade contract with four spades and ordinary passed-hand values.
+Good intermediates favour bidding. Use the higher end against frequent penalty doubles. With four spades and a singleton heart, 2♠ is more attractive at matchpoints.
 
-**After our balancing 2♠ and their 3♥**, remember that 2♠ can be light and on four. With three spades normally pass. With four, compete to 3♠ when non-vulnerable. Vulnerable, lean towards pass at IMPs unless partner promises extra playing strength. With five, favour 3♠. This applies to this auction only.
+**If partner balances with a double instead**, bid the cheapest available spade contract with four spades and ordinary passed-hand values.
+
+**After our balancing 2♠ and their 3♥**, remember that 2♠ can be light and on four. Use this guide only in this auction.
+
+| Your spades | Action |
+|---|---|
+| Three | Normally pass |
+| Four | Bid 3♠ non-vulnerable. Vulnerable at IMPs, prefer pass unless partner promises extra playing strength |
+| Five | Favour 3♠ |

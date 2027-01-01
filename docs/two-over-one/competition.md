@@ -39,7 +39,9 @@ After **1♥–(1♠)–3♥**, responder has made a preemptive raise. Remove th
 
 ## Our major followed by a natural overcall
 
-After 1♥–(1♠) or a natural non-jump two-level suit overcall, **X is negative**, showing interest in the unbid suits. Trial minimums are 6 HCP over one and 8 over two. Normally show four in the other major if unbid, otherwise interest in the minors. With 11–12 balanced and a stopper but no fit or suitable suit, start with X and then bid NT. After a negative double over two, a new suit by responder at the cheapest level shows five or more and 8–9, NF. A direct new suit without a jump at two shows 10+ HCP and five or more cards, F1. A non-jump new suit at three is GF. A direct natural 1NT shows 8–10 with a stopper.
+- After 1♥–(1♠) or a natural non-jump two-level suit overcall, **X is negative**, showing interest in the unbid suits. Trial minimums are 6 HCP over one and 8 over two. Normally show four in the other major if unbid, otherwise interest in the minors.
+- With 11–12 balanced and a stopper but no fit or suitable suit, start with X and then bid NT. After a negative double over two, a new suit by responder at the cheapest level shows five or more and 8–9, NF.
+- A direct new suit without a jump at two shows 10+ HCP and five or more cards, F1. A non-jump new suit at three is GF. A direct natural 1NT shows 8–10 with a stopper.
 
 **1♠–(2♦)–2♥** requires another bid if the next hand passes. A simple 3♥ raise is passable. With enough for game opposite 10 HCP, bid 4♥. Similarly **1♥–(1♠)–2♣** is F1, not a game force.
 
@@ -66,13 +68,18 @@ Transfer from 1NT through the bid just below 2M, F1. A side suit shows five or m
 | 1♥ | Clubs | Diamonds | Heart fit | Simple raise |
 | 1♠ | Clubs | Diamonds | Hearts | Spade fit |
 
-With support, transfer to our major on **0–6 SP or a GF hand**. Pass a simple completion with the weak hand. With game values continue to game. Raise directly to **2M with 7–10 SP**. **2NT** invites with support, F1. Opener declines with 3M, accepts with game or forces game with a new suit. **3M** is preemptive with four or more trumps.
+- With support, transfer to our major on **0–6 SP or a GF hand**. Pass a simple completion with the weak hand. With game values continue to game.
+- Raise directly to **2M with 7–10 SP**.
+- **2NT** invites with support, F1. Opener declines with 3M, accepts with game or forces game with a new suit.
+- **3M** is preemptive with four or more trumps.
 
 **Third-seat major opening doubled.** Pass with values and show them later. A weak hand may still transfer to a long suit. Drury is off.
 
 ## They disturb 1NT
 
-Over a penalty double, pass with 0–6 and no five-card suit, escape naturally with five or redouble with 7+ expecting to make. Over natural 2♦, 2♥ or 2♠, double is takeout with 5+ and interest in the unbid major or majors. A free major at two shows five or more and 5–8, NF in this trial. With five or more and game values use a new suit at three, GF.
+Over a penalty double, pass with 0–6 and no five-card suit, escape naturally with five or redouble with 7+ expecting to make.
+
+Over natural 2♦, 2♥ or 2♠, double is takeout with 5+ and interest in the unbid major or majors. A free major at two shows five or more and 5–8, NF in this trial. With five or more and game values use a new suit at three, GF.
 
 ## When to compete to three
 

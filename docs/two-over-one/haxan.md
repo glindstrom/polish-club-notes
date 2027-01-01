@@ -6,7 +6,9 @@ Use only after **1♥–1♠, 1♥–1NT or 1♠–1NT**, uncontested, including
 
 ## Opener’s 2♣ is F1
 
-Opener has at most 16 HCP with four or more clubs, or any 17+ hand. **After 1♠–1NT only**, include 14–16 with exactly three hearts, even without clubs. With four hearts and at most 16, show hearts directly. Other direct rebids are natural and limited to 16. With 12–14 and 5332 usually pass 1NT, except that 1♠–1NT with 14 and three hearts requires 2♣.
+- Opener has at most 16 HCP with four or more clubs, or any 17+ hand.
+- **After 1♠–1NT only**, include 14–16 with exactly three hearts, even without clubs. With four hearts and at most 16, show hearts directly.
+- Other direct rebids are natural and limited to 16. With 12–14 and 5332 usually pass 1NT, except that 1♠–1NT with 14 and three hearts requires 2♣.
 
 | Responder | Action |
 |---|---|

@@ -15,7 +15,10 @@ After one of a suit, a one-level suit response and a natural 1NT rebid, opener h
 
 After **1♣–1♠–1NT–2♣–2♦**, 2♥ invites with at least five spades and four hearts. 2♠ invites with five or more spades and an unbalanced hand. 2NT invites with five spades and a balanced hand.
 
-After **1m–1♥–1NT–2♦**, show three hearts with 2♥ before showing four spades. Responder’s 2♠ over 2♥ shows four spades, still GF. After **1m–1♥–1NT–2♣–2♦**, 2♥ invites with five or more hearts, 2♠ invites with five or more hearts and four spades.
+**After 1m–1♥–1NT**
+
+- **Direct 2♦, GF.** Show three hearts with 2♥ before showing four spades. Responder’s 2♠ over 2♥ shows four spades, still GF.
+- **Via 2♣–2♦.** 2♥ invites with five or more hearts. 2♠ invites with five or more hearts and four spades.
 
 After **1♣–1♦–1NT–2♦**, show a four-card major, hearts first. With both, raise spades if responder bids them over hearts. The direct 2♦ enquiry cannot be passed.
 

@@ -33,7 +33,11 @@ Double for takeout. A natural 2NT overcall shows a balanced hand with a stopper,
 | 3NT | To play with a stopper |
 | 4m | Natural invitation to five |
 
-After **2NT–3♣**, pass or correct cheaply with a weak hand. Cue-bid with four in the other major and no stopper, bid 3NT with four and a stopper. After a heart opening, delayed 3♠ shows five spades and GF because 2♠ was available directly.
+**After 2NT–3♣**
+
+- Weak hand. Pass or correct cheaply.
+- Four in the other major. Cue-bid without a stopper or bid 3NT with one.
+- Over a heart opening, delayed 3♠ shows five spades and GF because 2♠ was available directly.
 
 ## Higher preempts
 

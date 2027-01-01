@@ -4,7 +4,10 @@
 
 [Download the A4 guide](two-over-one.pdf) · [Quick reference](quick.md) · [Support points](support.md)
 
-Five-card majors, a natural longer minor and a strong notrump. The first question after a response is whether we can stop below game. **1♠–2♣ commits us to game. 1♠–1NT–2♣ asks for one more bid.** These auctions use the same call by different players.
+Five-card majors, a natural longer minor and a strong notrump. The first question after a response is whether we can stop below game.
+
+- **1♠–2♣**. Responder’s 2♣ commits us to game.
+- **1♠–1NT–2♣**. Opener’s 2♣ asks for one more bid.
 
 ## Opening bids
 

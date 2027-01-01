@@ -46,7 +46,8 @@ with sync_playwright() as pw:
     page = browser.new_page()
     page_breaks = {
         "slam": [("Which suit counts for 4NT?", "Keycards and follow-ups")],
-        "club": [("After a positive major", "1♣ and a positive major")],
+        "twos": [("Multi 2♦", "Weak two-level openings")],
+        "club": [("After 1♦, allow for zero", "The negative diamond response"), ("After a positive major", "1♣ and a positive major")],
         "defence": [("Reopening after a suit opening and two passes", "Reopening and balancing")],
         "suits": [("1♥ and 1♠ responses", "Major openings")],
         "competition": [("After they intervene over 1M", "Doubles and overcalls"),
@@ -54,7 +55,7 @@ with sync_playwright() as pw:
     } if folder == "light" else {
         "slam": [("Is 4NT a keycard ask?", "Keycards and follow-ups")],
         "minors": [("After 1♣–1M–2M", "Opener raises our major")],
-        "defence": [("Strength double", "Takeout and strength doubles")],
+        "defence": [("Advancing a natural overcall", "Supporting an overcall"), ("Strength double", "Takeout and strength doubles"), ("Balancing after they rebid hearts", "Balancing with spades")],
         "competition": [("Our major followed by a natural overcall", "Competitive responses"),
                         ("They double a suit opening", "Responding after a double")],
     }
@@ -71,7 +72,8 @@ with sync_playwright() as pw:
         body = ""
         for i, section in enumerate(sections,1):
             body += f"<article><header><span>{label.upper()}</span><span>TRIAL EDITION 1</span></header><main>{prepare(section)}</main><footer><span>POLISH CLUB NOTES</span><span>{i:02} / {len(sections):02}</span></footer></article>"
-        page.set_content(f"<meta charset=utf-8><title>{label}</title><style>{css}</style>{body}")
+        card_css = "p,ol,ul,table{margin:.33em 0} td,th{padding:.23em .45em} h3{margin:.62em 0 .26em} h1{font-size:1.75em} td:first-child{min-width:0}" if name == card_name else ""
+        page.set_content(f"<meta charset=utf-8><title>{label}</title><style>{css}{card_css}</style>{body}")
         sizes = page.locator("article").evaluate_all("""els=>els.map(el=>{
             const main=el.querySelector("main"),foot=el.querySelector("footer");
             for(let s=12;s>=9;s-=.1){

@@ -13,7 +13,9 @@ Only the four uncontested starts below use these transfers. Opener shows 17–21
 | 1♣–1♠–2♥ | To clubs | Ask about diamonds | To hearts | 3♣ |
 | 1♦–1♠–2♥ | Ask about clubs | To diamonds | To hearts | 2NT |
 
-**Think one suit up.** If the target is opener’s suit, the transfer can be weak or strong. If it is the missing suit, ask for information instead, GF. The last column identifies the enquiry, including the two calls already shown in the table. It promises no length. After a heart reverse, direct 3♥ agrees hearts, GF.
+**Think one suit up.** If the target is opener’s suit, the transfer can be weak or strong. If it is the missing suit, ask for information instead, GF. The last column identifies the enquiry, including the two calls already shown in the table.
+
+The enquiry promises no length. After a heart reverse, direct 3♥ agrees hearts, GF.
 
 ## When may we stop?
 

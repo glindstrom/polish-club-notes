@@ -21,13 +21,23 @@ Once trumps are fixed, a side suit below game shows a control, even in a previou
 
 An ace, king, singleton or void can control a suit. Never cue a small singleton or show a void in partner’s long suit.
 
-A skipped suit denies a showable control only if both players knew control bidding had started and the bid was available. When accepting a six-card major with a control, the same denial applies to any cheaper unshown side suit available for that purpose. Cover a denied control before driving past game. Try to exclude two fast losers in every side suit before asking. Check entries, the source of trick twelve and, for a grand slam, trick thirteen. A control bid alone does not locate a king.
+- A skipped suit denies a showable control only if both players knew control bidding had started and the bid was available. When accepting a six-card major with a control, the same denial applies to any cheaper unshown side suit available for that purpose.
+- Cover a denied control before driving past game. Try to exclude two fast losers in every side suit before asking.
+- Check entries, the source of trick twelve and, for a grand slam, trick thirteen. A control bid alone does not locate a king.
 
 ## Is 4NT a keycard ask?
 
-Direct 4NT over partner’s natural NT without agreed trumps is quantitative, even after a natural suit bid. In 1♠–2♦–2NT–4NT opener may pass. An artificial NT call does not trigger this rule. **Trial.** Without a raise, direct 4NT after a simple major transfer completion or a major reply to Stayman is also quantitative. After 1NT–2♦–2♥–4NT, opener may pass. Agree hearts first to ask for keycards.
+Direct 4NT over partner’s natural NT without agreed trumps is quantitative, even after a natural suit bid. In 1♠–2♦–2NT–4NT opener may pass. An artificial NT call does not trigger this rule.
 
-**Only for RKCB**, use agreed trumps first. A genuine GF minor raise counts until another suit is agreed, even while exploring 3NT. Otherwise compare each player’s latest natural suit bid. If exactly one promised six or more, that suit counts. If both or neither did, use the last natural suit bid. Count a transfer by its target, never the relay suit. Ignore artificial enquiries, stopper bids and controls. This fallback does not start control bidding.
+**Trial.** Without a raise, direct 4NT after a simple major transfer completion or a major reply to Stayman is also quantitative. After 1NT–2♦–2♥–4NT, opener may pass. Agree hearts first to ask for keycards.
+
+**For RKCB only**, choose trumps in this order.
+
+1. Use the agreed suit. A GF minor raise sets that minor even while exploring 3NT, until another suit is agreed.
+2. Otherwise check each player’s latest natural suit bid. If exactly one showed six or more, use that suit.
+3. If both or neither did, use the last natural suit bid.
+
+Count a transfer by its target. Ignore artificial enquiries, stopper bids and controls. This fallback does not start control bidding.
 
 ## 4NT · Roman Keycard Blackwood 0314
 
@@ -43,11 +53,15 @@ Count four aces and the trump king. The following replies assume no interference
 
 With a void in partner’s long suit use an ordinary response. Show the queen if only you know of at least ten combined trumps.
 
-With one keycard and a useful diamond void, reply 6♦ with spades agreed. With a useful spade void and one keycard, reply 6♥ with hearts agreed. Before bidding a grand slam, account for the trump queen and all the keycards. A void can cover the ace in that suit only if you know which ace is missing.
+With one keycard and a useful diamond void, reply 6♦ with spades agreed. With a useful spade void and one keycard, reply 6♥ with hearts agreed.
+
+Before bidding a grand slam, account for the trump queen and all the keycards. A void can cover the ace in that suit only if you know which ace is missing.
 
 ## Queen and specific kings
 
-After 5♣ or 5♦, ask for the queen in the next suit skipping trumps. To ask above five of trumps require all five keycards. The cheapest trump bid denies the queen. With the queen, name the lowest side king available below six of trumps or bid 5NT with no such king. A higher king may be hidden. Check the cost of the highest possible reply before asking.
+- After 5♣ or 5♦, ask for the queen in the next suit skipping trumps. To ask above five of trumps require all five keycards.
+- The cheapest trump bid denies the queen. With the queen, name the lowest side king available below six of trumps or bid 5NT with no such king. A higher king may be hidden.
+- Check the cost of the highest possible reply before asking.
 
 With all keycards and the queen accounted for, **asker’s 5NT** seeks specific kings. Show the lowest side king below six of trumps. Six of trumps denies a lower king. With hearts agreed, 6♥ can therefore conceal the spade king.
 

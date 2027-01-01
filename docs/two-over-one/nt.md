@@ -17,7 +17,9 @@
 
 After a major transfer, complete cheaply on two or three trumps. With four, show minimum with 2NT or maximum with 3M. After a normal completion, invite with 2NT on five or 3M on six. With game values choose 3NT on five, offering a choice, or 4M on six.
 
-**Trial after a major transfer.** Over a normal completion a new minor at three shows four or more, GF. With 5–5 majors transfer to hearts then bid 2♠ to invite (NF), or transfer to spades then bid 3♥ to force game. After opener’s 2NT showing four trumps, 3M stops. After opener’s 3M, pass stops. A new suit by responder after either strong fit message forces game.
+**Trial after a major transfer.** Over a normal completion a new minor at three shows four or more, GF. With 5–5 majors transfer to hearts then bid 2♠ to invite (NF), or transfer to spades then bid 3♥ to force game.
+
+After opener’s 2NT showing four trumps, 3M stops. After opener’s 3M, pass stops. A new suit by responder after either strong fit message forces game.
 
 After **1NT–2♣–2♦** with 5–4 in the majors, bid the **longer** suit at two to invite. Bid the **shorter** at three to force game (Smolen). With five spades and four hearts, 2♠ invites and 3♥ forces. When opener shows both majors over Stayman, transfer with 3♦ to hearts or 3♥ to spades.
 
