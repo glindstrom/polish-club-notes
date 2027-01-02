@@ -96,6 +96,12 @@ Against 1NT, X 15+, 2♣ both majors 5–4 or better, other two-level suits natu
 
 Double then new suit shows a strong five or more, NF after a forced minimum, F1 if either jumped. After doubler’s 2NT, 3♣ natural NF unless a cue.
 
+**Over weak 2♥** ≤2♥, ≤4 per minor. Jumps need two of ♠AKQ. 3♠ NF with six (14–18 HCP) or seven (12–16). 4♠ with seven (17–18).
+
+**(2♥)–3♠–(P)** 2+ support, raise on 9 SP (8 vul IMPs). Singleton, consider game from 9 HCP at IMPs, 10 at pairs. 4♥ slam try 15+ SP, 2+ keys.
+
+**(2♥)–2♠–(P)** Six from 7 HCP unless jumping. 3+ support, 3♠ INV 12–14 SP, 4♠ 15+, 4♥ slam try 17+ SP, 2+ keys, hearts unresolved.
+
 **Their two-suiter** X 9+ penalty interest. Over unusual 2NT match lower to lower, higher to higher. Direct bids compete. Over Michaels showing the other major and a minor, cue their major with invitational or better support.
 
 ### RKCB 0314 · specific kings
@@ -108,7 +114,7 @@ Without agreed trumps, 4NT over natural NT, simple transfer completion or Stayma
 |---|---|---|---|
 | 0/3 | 1/4 | Two without queen | Two with queen |
 
-**(2♥)–2♠–(P)** Six spades from 7 HCP with ≤2 hearts and ≤4 per minor. 3♠ INV 12–14 SP, 4♠ 15+, 4♥ slam try 17+ SP, 2+ keys, hearts unresolved. Past 4NT in controls, 5NT asks for keys one level higher.
+Past 4NT in controls, 5NT asks for keys one level higher.
 
 Show queen with ten trumps known only to you. **Useful void**, 5NT even usually excluding zero, six in lower void or six of trumps with higher void for odd.
 

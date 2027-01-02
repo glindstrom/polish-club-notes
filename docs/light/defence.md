@@ -92,9 +92,31 @@ Stayman and transfers apply over a direct natural balancing NT. After a balancin
 
 After they have bid and raised, a balancing 2NT seeks the minors instead. With no safe landing spot, passing is an option.
 
-## After partner overcalls a weak 2♥ with 2♠
+## Direct spade overcalls over a weak 2♥
 
-**Direct 2♠ over a natural weak 2♥.** With at most two hearts and at most four cards in each minor, try **7–16 HCP with six spades** or **10–16 with five**. The lighter six-card action applies at both vulnerabilities and both forms of scoring. Do not extend it to balancing or Multi.
+**Trial guidelines** against a natural weak 2♥, with at most two hearts and at most four cards in each minor. Count HCP. These ranges do not apply after two passes or against Multi.
+
+| Spades | 2♠ | 3♠ | 4♠ |
+|---|---|---|---|
+| Five | 10–16 | — | — |
+| Six | 7–13 | 14–18 | — |
+| Seven | — | 12–16 | 17–18 |
+
+**Both jumps require at least two of ♠A, K and Q.** With six spades and 14–16 HCP missing that quality, stay at 2♠. The table covers typical hands up to 18 HCP. The jumps show playing strength. **3♠ is constructive and nonforcing**, 4♠ is to play.
+
+### (2♥)–3♠–(pass)–?
+
+| Your spades | Game decision |
+|---|---|
+| Two or more | Raise to 4♠ from **9 [SP](support.md)**. At vulnerable IMPs, consider **8 SP**. Count one extra point per spade beyond two |
+| Singleton | Count **HCP**. Consider game from **9 at IMPs** or **10 at pairs**. With 9 and a heart stopper, passing is reasonable at non-vulnerable IMPs |
+| Void | Do not apply the singleton rule. Consider 3NT with a heart stopper and 11+ HCP |
+
+**With a singleton**, prefer 4♠ without a heart stopper. With a stopper, compare 3NT and 4♠. At pairs favour 3NT with 12+ HCP. With 10–11, a stopper alone does not settle the choice.
+
+**Slam interest with a fit.** With about 15+ SP and at least two keycards, bid 4♥ to agree spades and invite slam. Heart control is still unresolved.
+
+## After partner overcalls a weak 2♥ with 2♠
 
 ### (2♥)–2♠–(pass)–? With three or more spades
 

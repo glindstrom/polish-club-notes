@@ -22,7 +22,7 @@ With equal majors after the 2♦ inquiry, bid hearts first. For a constructive a
 
 ## After a natural weak two in a major
 
-If partner bids 2♠ over 2♥, see [responses and slam tries](defence.md#after-partner-overcalls-a-weak-2-with-2).
+For direct [2♠, 3♠ and 4♠ over weak 2♥](defence.md#direct-spade-overcalls-over-a-weak-2) see the overcall table. After 2♠ see [responses and slam tries](defence.md#after-partner-overcalls-a-weak-2-with-2).
 
 Double for takeout. A natural 2NT overcall shows a balanced hand with a stopper, about 16–18 in this trial. Stayman and transfers apply. After **(2M)–X–(pass)**, separate a forced escape from a positive bid.
 
