@@ -38,6 +38,34 @@ After takeout, bid cheaply with a minimum, jump to invite, cue-bid to force. Pas
     - **Cue their suit** to ask for major support, F1. Over a 1♣ opening, 3♣ is that cue-bid.
     - **3♣ over any other opening** shows clubs, NF.
 
+## Sandwich 1NT
+
+**(1x)–pass–(1y)–?** Both opponents have bid different natural suits at the one level. Partner has passed. Here **1NT shows both unbid suits**. A direct 1NT overcall remains natural.
+
+| Your hand | Action |
+|---|---|
+| 12+ HCP, at least four in each unbid suit | Double |
+| 6–11 HCP, at least 5–5 in the unbid suits | 1NT at either vulnerability |
+| 5–4 in the unbid suits | Prefer a playable five-card major at the one level. Otherwise bid 1NT with 6–11 HCP non-vulnerable or 8–11 vulnerable |
+
+With 5–4, hold at most three cards in either of their suits. With only 6–7 HCP and a poor five-card major, consider **pass** vulnerable. Non-vulnerable, **1NT** can be better than overcalling a suit headed by the jack or lower.
+
+### Choosing a suit after partner’s 1NT
+
+After a pass, normally bid your longer unbid suit at the cheapest level. With equal length, normally prefer a major.
+
+**Exception after (1m)–pass–(1♥)–1NT–(pass).** Partner could have bid 1♠ with five good spades. Partner is more likely to have five cards in the other minor than five spades.
+
+| Your spades and the other minor | Simple preference |
+|---|---|
+| 2–2 or 3–3 | Bid the other minor at two |
+| 4–4 | Bid 2♠. You already know of eight trumps |
+| Unequal lengths | Bid the longer suit |
+
+**Example.** After (1♣)–pass–(1♥)–1NT–(pass), bid **2♦** with three spades and three diamonds. With four spades and three diamonds, bid **2♠**.
+
+After their **1♠** response, partner could not have shown hearts at the one level. The exception does not apply.
+
 ## Advancing a major overcall
 
 After partner’s 1♥ or 1♠ overcall and a pass, check whether you have already passed. **Unpassed, use [2♣ Drury](drury.md) with 10+ SP and three or more trumps**, even over a 1♣ opening.

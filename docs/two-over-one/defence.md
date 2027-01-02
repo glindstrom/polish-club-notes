@@ -24,6 +24,34 @@ After our direct 1NT overcall and a pass, as in **(1♥)–1NT–(pass)**, use o
 
 Against **their natural 1NT**, double shows 15+ HCP, usually balanced. 2♣ shows both majors, at least 5–4 and 10+ HCP. With both majors prefer 2♣. Partner chooses a major. 2♦, 2♥ and 2♠ are natural, 10–16 HCP with six cards or five and another four-card suit.
 
+## Sandwich 1NT
+
+**(1x)–pass–(1y)–?** Both opponents have bid different natural suits at the one level. Partner has passed. Here **1NT shows both unbid suits**. A direct 1NT overcall remains natural.
+
+| Your hand | Action |
+|---|---|
+| 12+ HCP, at least four in each unbid suit | Double |
+| 6–11 HCP, at least 5–5 in the unbid suits | 1NT at either vulnerability |
+| 5–4 in the unbid suits | Prefer a playable five-card major at the one level. Otherwise bid 1NT with 6–11 HCP non-vulnerable or 8–11 vulnerable |
+
+With 5–4, hold at most three cards in either of their suits. With only 6–7 HCP and a poor five-card major, consider **pass** vulnerable. Non-vulnerable, **1NT** can be better than overcalling a suit headed by the jack or lower.
+
+### Choosing a suit after partner’s 1NT
+
+After a pass, normally bid your longer unbid suit at the cheapest level. With equal length, normally prefer a major.
+
+**Exception after (1m)–pass–(1♥)–1NT–(pass).** Partner could have bid 1♠ with five good spades. Partner is more likely to have five cards in the other minor than five spades.
+
+| Your spades and the other minor | Simple preference |
+|---|---|
+| 2–2 or 3–3 | Bid the other minor at two |
+| 4–4 | Bid 2♠. You already know of eight trumps |
+| Unequal lengths | Bid the longer suit |
+
+**Example.** After (1♣)–pass–(1♥)–1NT–(pass), bid **2♦** with three spades and three diamonds. With four spades and three diamonds, bid **2♠**.
+
+After their **1♠** response, partner could not have shown hearts at the one level. The exception does not apply.
+
 ## Advancing a natural overcall
 
 **Trial when both opponents have bid suits before our 1M overcall.** With 11+ SP the cheaper cue shows three trumps and the dearer four or more, F1. With 6–10 SP raise simply, subject to [weak raises over their 1NT](#weak-raises-over-their-1nt). If they respond in a new suit after our overcall, cue responder’s suit for support instead.

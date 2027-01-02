@@ -96,6 +96,8 @@ Against 1NT, X 15+, 2♣ both majors 5–4 or better, other two-level suits natu
 
 **Partner overcalls 1M and they pass.** 2M 6–10 SP, cue 11+ with three or more F1, 2NT 13+ with four GF.
 
+**[Sandwich 1NT](defence.md#sandwich-1nt).** (1x)–P–(1y) natural. 5–4 unbid 6–11 HCP (V 8–11), 5–5 always 6–11. Prefer sound 1M. After (1m)–P–(1♥)–1NT–(P), 2–2/3–3 pick other minor, 4–4 pick ♠.
+
 **Our overcalls.** 10–16, direct 1NT 15–18 with a stopper. Cue a minor for both majors, a major for the other major and a minor. Jump 2NT lowest two.
 
 Double then new suit shows a strong five or more, NF after a forced minimum, F1 if either jumped. After doubler’s 2NT, 3♣ natural NF unless a cue.

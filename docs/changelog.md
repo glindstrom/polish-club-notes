@@ -3,6 +3,12 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.25] - 2027-01-02
+
+### Added
+
+- [Light](light/defence.md#sandwich-1nt) and [2/1 GF](two-over-one/defence.md#sandwich-1nt) now cover Sandwich 1NT, when to prefer a natural major overcall and how to choose between spades and the other minor after their 1♥ response.
+
 ## [1.7.24] - 2027-01-02
 
 ### Changed
