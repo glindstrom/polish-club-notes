@@ -2,6 +2,8 @@
 
 [2/1 GF](index.md) · Trial edition 1 · [Table card](two-over-one-card.pdf)
 
+[Defence against preempts](against-preempts.md)
+
 ## Direct seat over one of a suit
 
 | Call | Meaning |
@@ -122,7 +124,7 @@ After **(1♦)–X–(pass)**, 2♥ shows five or more hearts and 6–10 SP. Wit
 
 ### Over a natural weak two
 
-2NT is 15–18 with a stopper. A jump in a new suit shows strength. A simple two-level overcall normally needs 10 HCP. See the six-card spade exception below.
+Direct 2NT is 15–18 with a stopper. After partner doubles a natural weak 2M and the next hand passes, [2NT is Lebensohl](against-preempts.md#doubles-and-lebensohl). A jump in a new suit shows strength. A simple two-level overcall normally needs 10 HCP. See the six-card spade exception below.
 
 ## Direct spade overcalls over a weak 2♥
 

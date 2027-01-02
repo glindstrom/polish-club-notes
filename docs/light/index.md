@@ -44,4 +44,4 @@ Over a preempt, a new suit at three is natural, F1. Four of a new major is to pl
 
 ## Reading the guide
 
-[Principles](principles.md) · [1♣](club.md) · [1♦ and majors](suits.md) · [Notrump](nt.md) · [Two-level openings](twos.md) · [Interference](competition.md) · [Defence](defence.md) · [Drury](drury.md) · [Preempts](preempts.md) · [Slam](slam.md) · [Differences](differences.md)
+[Principles](principles.md) · [1♣](club.md) · [1♦ and majors](suits.md) · [Notrump](nt.md) · [Two-level openings](twos.md) · [Interference](competition.md) · [Defence](defence.md) · [Defence against preempts](against-preempts.md) · [Drury](drury.md) · [1NT and Lebensohl](preempts.md) · [Slam](slam.md) · [Differences](differences.md)

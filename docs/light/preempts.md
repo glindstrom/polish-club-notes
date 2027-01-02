@@ -4,6 +4,8 @@
 
 **Trial module.** Agree on these methods before playing. This section fills gaps in the first Light test. Confirm what their opening actually shows.
 
+[Defence against preempts](against-preempts.md)
+
 ## One defence to two NT ranges
 
 Use the same suit bids against strong and weak 1NT. Change the double. Against 14–16 or 15–17 play the strong defence. Against 13–15 or weaker play the weak defence.

@@ -2,6 +2,8 @@
 
 [Polish Club Light](index.md) · Trial edition 1 · [Table card](light-card.pdf)
 
+[Defence against preempts](against-preempts.md)
+
 ## Over a natural one-level opening
 
 | Action | Light meaning |

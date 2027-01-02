@@ -96,6 +96,10 @@ Against 1NT, X 15+, 2♣ both majors 5–4 or better, other two-level suits natu
 
 Double then new suit shows a strong five or more, NF after a forced minimum, F1 if either jumped. After doubler’s 2NT, 3♣ natural NF unless a cue.
 
+**(Weak 2M)–X–(P)** Lebensohl 2NT asks for 3♣. Direct new suit at three invites, 8–11 HCP.
+
+**(4♠)–X** Defensive values. **(1M)–P–(4M)–X–(P)** May pass rather than bid a four-card suit at five.
+
 **Over weak 2♥** ≤2♥, ≤4 per minor. Jumps need two of ♠AKQ. 3♠ NF with six (14–18 HCP) or seven (12–16). 4♠ with seven (17–18).
 
 **(2♥)–3♠–(P)** 2+ support, raise on 9 SP (8 vul IMPs). Singleton, consider game from 9 HCP at IMPs, 10 at pairs. 4♥ slam try 15+ SP, 2+ keys.

@@ -29,4 +29,4 @@ M means major and m minor. Parentheses mark opponents’ calls. Omitted opponent
 
 This is a standalone trial edition. The examples assume an unpassed responder and no interference unless stated. A named agreement takes priority over a general principle. Agree any additional methods before playing.
 
-[Game forces](principles.md) · [Minors](minors.md) · [Reverses](reverse.md) · [Majors](majors.md) · [Häxan](haxan.md) · [Choosing the contract](continuations.md) · [Checkback](checkback.md) · [Notrump](nt.md) · [Two bids](twos.md) · [Competition](competition.md) · [Defence](defence.md) · [Slam](slam.md)
+[Game forces](principles.md) · [Minors](minors.md) · [Reverses](reverse.md) · [Majors](majors.md) · [Häxan](haxan.md) · [Choosing the contract](continuations.md) · [Checkback](checkback.md) · [Notrump](nt.md) · [Two bids](twos.md) · [Competition](competition.md) · [Defence](defence.md) · [Defence against preempts](against-preempts.md) · [Slam](slam.md)

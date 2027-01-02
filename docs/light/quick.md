@@ -74,7 +74,9 @@ Minimum with three is 12 HCP, with four 13–14 SP.
 | Natural NT | Direct 1NT 15–17. Balance 1NT 11–15, X then NT 16–18, jump 2NT 19–21 over one. Systems on except after X then NT |
 | Direct X then rebid | New suit strong NF, F1 if either jumped. Over 2NT, 3♣ natural NF unless a cue |
 | Against 1NT | X strong NT shows 5m and 4M, X weak NT 13+ takeout. 2♣ both majors, 2♦ one long major, 2M major and minor, 2NT minors |
-| (Weak 2M)–X–(pass) | 2NT requests 3♣ for weak escapes. Direct three in a new suit 8–11. Cue asks for a stopper without four in other major |
+| (Weak 2M)–X–(pass) | Lebensohl 2NT asks for 3♣. Direct three in a new suit 8–11. Cue asks for a stopper without four in other major |
+
+**(4♠)–X** Defensive values. **(1M)–P–(4M)–X–(P)** May pass rather than bid a four-card suit at five.
 
 **Over weak 2♥** ≤2♥, ≤4 per minor. Jumps need two of ♠AKQ. 3♠ NF with six (14–18 HCP) or seven (12–16). 4♠ with seven (17–18).
 

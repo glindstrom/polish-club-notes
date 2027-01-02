@@ -7,10 +7,10 @@ from playwright.sync_api import sync_playwright
 
 if sys.argv[1:] == ["two-over-one"]:
     folder, label, guide_name, card_name = "two-over-one", "2/1 GF", "two-over-one", "two-over-one-card"
-    chapters = "index principles support minors reverse majors haxan continuations checkback nt twos competition two-suiters defence slam".split()
+    chapters = "index principles support minors reverse majors haxan continuations checkback nt twos competition two-suiters against-preempts defence slam".split()
 elif not sys.argv[1:]:
     folder, label, guide_name, card_name = "light", "Polish Club Light", "polish-club-light", "light-card"
-    chapters = "index principles support club suits nt twos competition two-suiters defence drury preempts slam differences".split()
+    chapters = "index principles support club suits nt twos competition two-suiters against-preempts defence drury preempts slam differences".split()
 else:
     raise SystemExit("Usage: print_light.py [two-over-one]")
 root = Path(__file__).resolve().parents[1] / "docs" / folder
@@ -59,9 +59,15 @@ with sync_playwright() as pw:
         "competition": [("Our major followed by a natural overcall", "Competitive responses"),
                         ("They double a suit opening", "Responding after a double")],
     }
+    page_breaks["against-preempts"] = [("Doubles and Lebensohl", "Over a natural weak two"), ("Three- and four-level openings", "Higher preempts")]
     guide = []
     for chapter in chapters:
         section = (root / (chapter + ".md")).read_text()
+        if chapter == "against-preempts":
+            # Expand web disclosures in the printed guide.
+            section = re.sub(r'^\?\?\? note "(.+)"$', r'### \1', section, flags=re.M)
+            section = re.sub(r"^    ", "", section, flags=re.M)
+        section = section.replace("[Defence against preempts](against-preempts.md)\n\n", "")
         for heading, title in page_breaks.get(chapter, []):
             before, after = section.split("## " + heading + "\n")
             guide.append(before)
@@ -74,9 +80,8 @@ with sync_playwright() as pw:
             body += f"<article><header><span>{label.upper()}</span><span>TRIAL EDITION 1</span></header><main>{prepare(section)}</main><footer><span>POLISH CLUB NOTES</span><span>{i:02} / {len(sections):02}</span></footer></article>"
         card_css = "p,ol,ul,table{margin:.33em 0} td,th{padding:.19em .45em} h3{margin:.62em 0 .26em} h1{font-size:1.75em} td:first-child{min-width:0}" if name == card_name else ""
         if name == card_name:
-            card_css += "article:last-child{padding:11mm 12mm} article:last-child footer{left:12mm;right:12mm} article:last-child main{line-height:1.26} article:last-child p{margin:.26em 0}"
-        if folder == "light" and name == card_name:
-            card_css += "article:last-child main{line-height:1.22} article:last-child td{padding:.08em .40em}"
+            card_css += "article:last-child{padding:11mm 12mm} article:last-child footer{left:12mm;right:12mm} article:last-child main{line-height:1.22} article:last-child p{margin:.26em 0}"
+            card_css += "article:last-child td{padding:.08em .40em}"
         page.set_content(f"<meta charset=utf-8><title>{label}</title><style>{css}{card_css}</style>{body}")
         sizes = page.locator("article").evaluate_all("""els=>els.map(el=>{
             const main=el.querySelector("main"),foot=el.querySelector("footer");

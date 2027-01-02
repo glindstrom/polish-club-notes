@@ -3,6 +3,13 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.20] - 2027-01-02
+
+### Added
+
+- Light and 2/1 GF now have a defence against preempts by opening bid, with expandable sections online and all sections visible in print.
+- Both play Lebensohl after partner doubles a natural weak 2♥ or 2♠. A direct double of 4♠ shows defensive values. After (1M)–pass–(4M)–X–(pass), partner may defend instead of bidding a four-card suit at five.
+
 ## [1.7.19] - 2027-01-02
 
 ### Changed
