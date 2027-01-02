@@ -19,6 +19,7 @@
 | Odwrotka | Keep the length and strength steps. Continue naturally with a side suit or explicit support instead of memorising separate follow-up trees |
 | [Drury](drury.md) | After a 1M overcall and a pass, an unpassed hand always promises support with 2♣, even over 1♣. The intermediate reply is always 2♦ |
 | Major raises | Use one invitation principle after their three-level competition. The full pair agreement after a direct double is the starting point |
+| Precision 2♣ | After 2♦, the light 4–4 major search may stop in 2M. After a shortness reply, 4♣ is to play rather than a forcing raise |
 | Multi | After 2NT–3♣–3♦, 3♥ shows spades and 3♠ shows all maximum heart hands without a shortness enquiry |
 | Slam | Use 4NT with agreed trumps and step replies. No separate Kickback, Exclusion, grand slam force or alternative king-ask schedules in this edition |
 | Unlisted sequences | Apply the Light defaults. Neither partner should import a convention from another card during the auction |

@@ -124,7 +124,7 @@ Uncontested, either vulnerability. An unpassed responder has shown 6–10 [suppo
 
 ## Other continuations
 
-After the uncontested 2NT raise by an unpassed hand, return to 3M with a minimum. The stronger responder continues to game.
+**1M–2NT, uncontested and responder unpassed.** For the game decision, decline with 3M through 13 SP and accept with 4M from 14 SP. Over 3M the 11–12 SP hand passes. The 13–15 SP hand with 4333 bids game.
 
 ??? note "1♥–1♠ · notrump, jump raises and fourth suit"
 

@@ -30,7 +30,7 @@ After takeout, bid cheaply with a minimum, jump to invite, cue-bid to force. Pas
     | New suit after partner’s cheapest forced suit bid | Strong | Yes, unless you jump |
     | New suit after partner’s positive jump | F1 | No |
     | Cue-bid of their suit | Forcing | No |
-    | Cheapest NT | 18–20 HCP with a stopper | Yes |
+    | Cheapest NT, even 2NT after a forced two-level reply | 18–20 HCP with a stopper | Yes |
     | Jump to 2NT | 21–22 HCP with a stopper | Yes |
 
     **After doubler’s 2NT**

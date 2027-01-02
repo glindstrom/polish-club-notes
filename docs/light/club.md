@@ -2,7 +2,7 @@
 
 [Polish Club Light](index.md) · Trial edition 1 · [Table card](light-card.pdf)
 
-The weak hand is 12–14 balanced, including 4441 with four clubs when 1♦ does not apply. With 15–17 and a singleton diamond in 4441, use the [trial exception](index.md). The club hand is unbalanced with 15–17 and five or more clubs. The strong hand has 18+ or exceptional playing strength.
+The weak hand is 12–14 balanced, including 4441 with four clubs when 1♦ does not apply. With 15–17 and a singleton diamond in 4441, open 1♣ and show a four-card major first as in the [opening guide](index.md). The club hand is unbalanced with 15–17 and five or more clubs. The strong hand has 18+ or exceptional playing strength.
 
 ## First response
 
@@ -24,13 +24,19 @@ The weak hand is 12–14 balanced, including 4441 with four clubs when 1♦ does
 
 | Opener’s rebid | Meaning |
 |---|---|
-| 1M | May be three on a weak balanced hand, a natural suit with clubs or a strong hand up to 21. Give preference cheaply when weak |
+| 1M | May be three on a weak balanced hand, four on 4=4=1=4 with 15–17, a natural suit with clubs or a strong hand up to 21. Give preference cheaply when weak |
 | 1NT / 2NT | 18–20 / 23–24. Use [NT methods](nt.md) |
 | 2♣ | Five or more clubs, 15+, NF. If pass is unsafe, force with 2♦ |
-| 2M | Five, 21–22 HCP |
+| 2M | Five, 21–22 HCP, NF. Continue if possible, especially with support |
 | 3m | Six or more, 18–22 |
 
 **Trial continuation.** Artificial 2♦ establishes GF. Responder waits with 2♥ unless able to show a good five-card spade suit or a six-card minor. Opener describes the hand naturally. A waiting 2♥ promises no hearts.
+
+### After 1♣–1♦–2M
+
+**Pass or force to game.** No invitations. With three or more trumps, pass through 3 SP, bid 4M on 4–10 SP or raise to 3M with slam interest on 11+ SP.
+
+Without a fit, pass through 3 HCP. From 4 HCP show a good five-card or longer suit, otherwise bid 2NT with 4–8 or 11+ HCP and 3NT with 9–10.
 
 ### After 1♣–1♦–1M
 

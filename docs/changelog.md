@@ -3,6 +3,13 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.23] - 2027-01-02
+
+### Changed
+
+- Polish Club Light adds a [Precision 2♣ trial with exactly four cards in each major](light/twos.md#with-exactly-four-hearts-and-four-spades). Responder may ask with 2♦ from 8 HCP and pass a major reply with 8–10 HCP. At IMPs with three or more clubs, start at 9 HCP.
+- Light clarifies the pass-or-game decision after 1♣–1♦–2M, acceptance from 14 SP after an uncontested 1M–2NT raise and the takeout doubler’s cheapest notrump rebid. The direct 1NT overcall remains 15–17 HCP.
+
 ## [1.7.22] - 2027-01-02
 
 ### Changed

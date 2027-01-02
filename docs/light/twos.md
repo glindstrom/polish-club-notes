@@ -8,7 +8,7 @@ Open 2♣ with 11–14 HCP and six or more clubs, or five clubs and a four-card 
 
 | Response | Meaning |
 |---|---|
-| 2♦ | Shape enquiry, invitational or stronger. No diamonds promised |
+| 2♦ | Shape enquiry, normally invitational or stronger. Also the lighter 4–4 major search below. No diamonds promised |
 | 2♥ / 2♠ | Natural, five or more, NF |
 | 3♣ | Club invitation, at most three cards in each major |
 | 3♦ / 3♥ / 3♠ | Natural invitation with six cards |
@@ -17,6 +17,20 @@ Open 2♣ with 11–14 HCP and six or more clubs, or five clubs and a four-card 
 **Inviting with club support?** With four or more cards in either major, ask with 2♦ first to look for a major fit. Only a **direct** 3♣ denies a four-card or longer major.
 
 For example, with four spades, two hearts and club support, bid 2♦. Over 2♠, invite with 3♠. Over 2♥, you can return to 3♣, NF.
+
+### With exactly four hearts and four spades
+
+**Trial after an uncontested 2♣.** Count HCP before you find a fit.
+
+| HCP | First action |
+|---|---|
+| 7 or fewer | Normally pass |
+| 8 | Ask with 2♦. At IMPs, pass instead with three or more clubs |
+| 9+ | Ask with 2♦ |
+
+**After 2♦–2M with 8–10 HCP**, count support points for the 4–4 fit. Pass through 10 SP. With 11 SP, pass except at vulnerable IMPs, where 3M invites. With 12 SP invite with 3M. With 13+ SP bid 4M. Opener accepts the invitation with 15+ SP.
+
+**No major fit with 8–10 HCP?** Pass 3♣ or 3NT. Over 2NT, bid 3NT with 10. With 8–9, return to 3♣ with three or more clubs, otherwise pass. Over a shortness reply, consider 3NT with a stopper or poor club support. Both the return to 3♣ over 2NT and 4♣ over shortness are to play.
 
 ### With a five-card major
 
@@ -32,7 +46,7 @@ For example, with four spades, two hearts and club support, bid 2♦. Over 2♠,
 
     With 11 and a doubleton club, either route is close. At matchpoints, lean towards 2M on a borderline hand.
 
-### After the 2♦ enquiry
+## After the 2♦ enquiry
 
 ??? note "2♣–2♦ · rebids and follow-ups"
 
@@ -44,7 +58,7 @@ For example, with four spades, two hearts and club support, bid 2♦. Over 2♠,
     | 3♦ / 3♥ / 3♠ | Maximum with six clubs and shortness in the suit bid |
     | 3NT | Solid clubs, maximum, no singleton |
 
-    - **Trial after 2♦–2M.** The major reply is F1. Bid 2NT, 3♣ or an invitational 3M to allow a stop. A new suit is GF. 4M ends the auction.
+    - **Trial after 2♦–2M.** Only the 8–10 HCP hand with both four-card majors may pass 2M. Otherwise 2M is F1. Bid 2NT, 3♣ or an invitational 3M to allow a stop. A new suit is GF. 4M ends the auction.
     - **Trial default** with slam interest and support is to force first with a new suit, then raise below game if possible.
     - Over 2NT, 3♦ asks about major stoppers. Show one, or bid 3NT with both.
 
