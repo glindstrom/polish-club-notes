@@ -3,6 +3,13 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.22] - 2027-01-02
+
+### Changed
+
+- Polish Club Light now lets responder choose declarer after Multi 2♦. Bid 4♣ to play the major from responder’s hand or 4♦ to let opener play.
+- The [game-forcing 2NT enquiry](light/twos.md#multi-22nt-game-force) keeps 3NT available even opposite a maximum. The guide covers slam tries, control bids with hearts after 3♠ and the direct 4NT keycard ask.
+
 ## [1.7.21] - 2027-01-02
 
 ### Changed

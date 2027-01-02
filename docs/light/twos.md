@@ -52,18 +52,51 @@ For example, with four spades, two hearts and club support, bid 2♦. Over 2♠,
 
 ## Multi 2♦
 
-Usually 6–10 with a six-card major. Four in the other major argues against opening. 2♥ and 2♠ are pass or correct. Over 2♠ with hearts, correct to 3♥. 3♦ invites with both fits, 3♥ obstructs with both. 4♦ asks opener to name the major at game.
+Usually 6–10 with a six-card major. Four in the other major argues against opening. 2♥ and 2♠ are pass or correct. Over 2♠ with hearts, correct to 3♥. 3♦ invites with both fits, 3♥ obstructs with both.
+
+**Game in either major after an uncontested 2♦**
+
+| Response | Opener bids | Declarer |
+|---|---|---|
+| 4♣ asks for a transfer | 4♦ with hearts, 4♥ with spades. Responder completes to 4♥ or 4♠ | Responder |
+| 4♦ asks for the major | 4♥ with hearts, 4♠ with spades | Opener |
+
+Prefer **4♣** to protect side honours such as Kx or AQ on the opening lead. Use **4♦** when you want opener to play.
 
 ??? note "Multi · game decisions at IMPs and board-a-match"
 
-    - **IMP game decision with support.** Count SP opposite six in each possible major. With 16+ SP in both fits, use 4♦ to let opener name the major.
+    - **IMP game decision with support.** Count SP opposite six in each possible major. With 16+ SP in both fits, choose 4♣ or 4♦ as above.
     - If only one major merits game, bid the other major at two so opener can pass there. Raise a correction to game.
     - With neither, normally bid 2♥ and pass a correction. No routine invitation.
     - With 17+ HCP, all suits stopped and at most one trump, prefer 3NT if the major is known.
 
     **BAM with both fits.** Invite with 3♦ on exactly 16 SP in both majors. Accept with 7+ HCP or a singleton. Bid 4M to accept or 3M to decline.
 
-**Light trial** after 2NT, GF. Show the major at three with a minimum and four with a maximum. When in doubt, upgrade a good suit and outside controls.
+## Multi 2♦–2NT · game force
+
+Use 2NT to explore 3NT or slam. With a minimum, transfer immediately. With a maximum, start with 3♣. Responder relays with 3♦.
+
+| Opener’s major | Minimum (6–8 HCP) | Maximum (9–10 HCP) |
+|---|---|---|
+| Hearts | 3♦ | 3♣–3♦–3♠ |
+| Spades | 3♥ | 3♣–3♦–3♥ |
+
+Once opener shows the major, responder’s **3NT or 4M ends the auction**. Direct **4NT asks for keycards** in that major. Check side controls first.
+
+??? note "Slam tries · agree the major and show controls"
+
+    **Bid 3M if available.** This fixes trumps and forces opener to show the cheapest [control](slam.md) or sign off in 4M. Do not use 3NT after agreeing trumps.
+
+    **Maximum with hearts.** After 2♦–2NT–3♣–3♦–3♠, 3♥ is no longer available. Both minor bids agree hearts.
+
+    | Responder | Opener |
+    |---|---|
+    | 4♣ shows a club control | 4♦ with a diamond control, otherwise 4♥ |
+    | 4♦ shows a diamond control and denies a club control | 4♠ with both black suits controlled and willing to play at least 5♥. Otherwise 4♥ |
+
+    With neither minor controlled, stop in 4♥. After 4♣–4♦, return to 4♥ with unresolved spades. After 4♦–4♠, 4NT asks for heart keycards. Opener declares if first to name hearts, for example after 4♣–4♥.
+
+## Multi under interference
 
 ??? note "Multi · they double or bid a major"
 
