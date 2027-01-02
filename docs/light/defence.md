@@ -21,20 +21,22 @@ After takeout, bid cheaply with a minimum, jump to invite, cue-bid to force. Pas
 
 ### Doubler’s rebid
 
-**Trial.** You doubled their one-level suit opening in direct seat. Partner responded and the opponents passed.
+??? note "After a direct takeout double · which rebids force?"
 
-| Your rebid | Meaning | Can partner pass? |
-|---|---|---|
-| New suit after partner’s cheapest forced suit bid | Strong | Yes, unless you jump |
-| New suit after partner’s positive jump | F1 | No |
-| Cue-bid of their suit | Forcing | No |
-| Cheapest NT | 18–20 HCP with a stopper | Yes |
-| Jump to 2NT | 21–22 HCP with a stopper | Yes |
+    **Trial.** You doubled their one-level suit opening in direct seat. Partner responded and the opponents passed.
 
-**After doubler’s 2NT**
+    | Your rebid | Meaning | Can partner pass? |
+    |---|---|---|
+    | New suit after partner’s cheapest forced suit bid | Strong | Yes, unless you jump |
+    | New suit after partner’s positive jump | F1 | No |
+    | Cue-bid of their suit | Forcing | No |
+    | Cheapest NT | 18–20 HCP with a stopper | Yes |
+    | Jump to 2NT | 21–22 HCP with a stopper | Yes |
 
-- **Cue their suit** to ask for major support, F1. Over a 1♣ opening, 3♣ is that cue-bid.
-- **3♣ over any other opening** shows clubs, NF.
+    **After doubler’s 2NT**
+
+    - **Cue their suit** to ask for major support, F1. Over a 1♣ opening, 3♣ is that cue-bid.
+    - **3♣ over any other opening** shows clubs, NF.
 
 ## Advancing a major overcall
 
@@ -48,37 +50,43 @@ A simple raise shows 6–9 SP. If you have passed or both opponents have bid sui
 
 **Trial with 2–6 HCP and four or five spades.** Use these weak raises even if SP reach the usual invitation threshold. Reserve the invitational cue-bid for hands with more than 6 HCP that meet the normal support requirements. Here 3♠ is preemptive, NF.
 
-| Spades | IMPs | Pairs |
-|---|---|---|
-| Four | Prefer 2♠ through 10 SP, especially vulnerable | Consider 3♠ on 9–10 SP |
-| Five | Prefer 2♠ on 8–9 SP. Consider 3♠ on 10, especially non-vulnerable | Consider 3♠ on 9–10 SP |
+??? note "Four or five spades · how high should we raise?"
 
-- Below these ranges, bid 2♠ if raising. With four spades, normally avoid 4♠.
-- **Five spades and a singleton or void** — consider 4♠ on 11 SP, or 10 when non-vulnerable against vulnerable. Be cautious at unfavourable vulnerability, especially at pairs.
+    | Spades | IMPs | Pairs |
+    |---|---|---|
+    | Four | Prefer 2♠ through 10 SP, especially vulnerable | Consider 3♠ on 9–10 SP |
+    | Five | Prefer 2♠ on 8–9 SP. Consider 3♠ on 10, especially non-vulnerable | Consider 3♠ on 9–10 SP |
 
-Count HCP plus 3/2/1 for a void/singleton/doubleton and one per spade beyond three.
+    - Below these ranges, bid 2♠ if raising. With four spades, normally avoid 4♠.
+    - **Five spades and a singleton or void** — consider 4♠ on 11 SP, or 10 when non-vulnerable against vulnerable. Be cautious at unfavourable vulnerability, especially at pairs.
 
-Double-dummy trials compared raises only. Close decisions depend on how readily they double.
+    Count HCP plus 3/2/1 for a void/singleton/doubleton and one per spade beyond three.
+
+    Double-dummy trials compared raises only. Close decisions depend on how readily they double.
 
 ## Natural 4♣ or 4♦ over their jump raise
 
 **(1M)–pass–(3M)–?** Use this trial guide only when their raise is weak with at least four trumps and our 4m is natural.
 
-- **Aim to make ten tricks.** A good six-card suit with two of the top three honours and 10+ HCP is a reason to consider 4m. A seventh card helps.
-- **With a weak six-card suit**, lean towards pass when vulnerable. Non-vulnerable against vulnerable, a cheap sacrifice can pay at pairs.
-- **With only five**, normally pass rather than sacrifice on a weak hand.
+??? note "4♣ or 4♦ · how much playing strength do we need?"
 
-The trial compared 4m with pass. Consider double or 3NT separately when appropriate.
+    - **Aim to make ten tricks.** A good six-card suit with two of the top three honours and 10+ HCP is a reason to consider 4m. A seventh card helps.
+    - **With a weak six-card suit**, lean towards pass when vulnerable. Non-vulnerable against vulnerable, a cheap sacrifice can pay at pairs.
+    - **With only five**, normally pass rather than sacrifice on a weak hand.
+
+    The trial compared 4m with pass. Consider double or 3NT separately when appropriate.
 
 ## Competing over their 3♥
 
 **(1♥)–1♠–(2♥)–2♠–(3♥)–?** You overcalled and partner made a simple raise. With six spades, normally bid **3♠** at any vulnerability. With five, use this trial guide when choosing between pass and 3♠.
 
-| Your hearts | With five spades opposite three |
-|---|---|
-| Void or singleton | Usually bid 3♠. |
-| Two | Bid 3♠ when non-vulnerable. Vulnerable against non-vulnerable, lean towards pass at IMPs with a minimum and towards 3♠ at matchpoints. Pass when both are vulnerable. |
-| Three or more | Usually pass. Consider 3♠ when neither side is vulnerable. |
+??? note "Five spades · pass or compete to 3♠?"
+
+    | Your hearts | With five spades opposite three |
+    |---|---|
+    | Void or singleton | Usually bid 3♠. |
+    | Two | Bid 3♠ when non-vulnerable. Vulnerable against non-vulnerable, lean towards pass at IMPs with a minimum and towards 3♠ at matchpoints. Pass when both are vulnerable. |
+    | Three or more | Usually pass. Consider 3♠ when neither side is vulnerable. |
 
 ## Reopening after a suit opening and two passes
 
@@ -108,39 +116,45 @@ After they have bid and raised, a balancing 2NT seeks the minors instead. With n
 
 ### (2♥)–3♠–(pass)–?
 
-| Your spades | Game decision |
-|---|---|
-| Two or more | Raise to 4♠ from **9 [SP](support.md)**. At vulnerable IMPs, consider **8 SP**. Count one extra point per spade beyond two |
-| Singleton | Count **HCP**. Consider game from **9 at IMPs** or **10 at pairs**. With 9 and a heart stopper, passing is reasonable at non-vulnerable IMPs |
-| Void | Do not apply the singleton rule. Consider 3NT with a heart stopper and 11+ HCP |
+??? note "Raise, try 3NT or explore slam?"
 
-**With a singleton**, prefer 4♠ without a heart stopper. With a stopper, compare 3NT and 4♠. At pairs favour 3NT with 12+ HCP. With 10–11, a stopper alone does not settle the choice.
+    | Your spades | Game decision |
+    |---|---|
+    | Two or more | Raise to 4♠ from **9 [SP](support.md)**. At vulnerable IMPs, consider **8 SP**. Count one extra point per spade beyond two |
+    | Singleton | Count **HCP**. Consider game from **9 at IMPs** or **10 at pairs**. With 9 and a heart stopper, passing is reasonable at non-vulnerable IMPs |
+    | Void | Do not apply the singleton rule. Consider 3NT with a heart stopper and 11+ HCP |
 
-**Slam interest with a fit.** With about 15+ SP and at least two keycards, bid 4♥ to agree spades and invite slam. Heart control is still unresolved.
+    **With a singleton**, prefer 4♠ without a heart stopper. With a stopper, compare 3NT and 4♠. At pairs favour 3NT with 12+ HCP. With 10–11, a stopper alone does not settle the choice.
+
+    **Slam interest with a fit.** With about 15+ SP and at least two keycards, bid 4♥ to agree spades and invite slam. Heart control is still unresolved.
 
 ## After partner overcalls a weak 2♥ with 2♠
 
 ### (2♥)–2♠–(pass)–? With three or more spades
 
-Use [support points](support.md). These are trial guidelines assuming no further interference.
+??? note "With a fit · invite, bid game or try for slam?"
 
-| Your strength | Action |
-|---|---|
-| Up to 11 SP | Normally pass |
-| 12–14 SP | 3♠ invites game. Overcaller accepts with 14+ SP, or 13+ when vulnerable at IMPs |
-| 15+ SP | 4♠ to play unless trying for slam |
-| About 17+ SP and 2+ keycards | 4♥ invites slam, agreeing spades. **No heart control promised** |
+    Use [support points](support.md). These are trial guidelines assuming no further interference.
+
+    | Your strength | Action |
+    |---|---|
+    | Up to 11 SP | Normally pass |
+    | 12–14 SP | 3♠ invites game. Overcaller accepts with 14+ SP, or 13+ when vulnerable at IMPs |
+    | 15+ SP | 4♠ to play unless trying for slam |
+    | About 17+ SP and 2+ keycards | 4♥ invites slam, agreeing spades. **No heart control promised** |
 
 ### With at most two spades
 
-| Hand | Action |
-|---|---|
-| Heart stopper | 2NT invites with 10–12 HCP at IMPs or 11–13 at pairs. Above that range bid 3NT |
-| No stopper, six-card minor, 11–12 HCP | 3♣ or 3♦ natural, NF |
-| No stopper, about 13+ HCP | 3♥ asks for a stopper. Partner bids 3NT with one, 3♠ without. Over 3♠, pass or invite with 4♣ or 4♦ on six cards |
-| Strong six-card minor, no stopper | Direct 4♣ or 4♦ is natural, GF. Consider it from 17 HCP at IMPs. At pairs prefer to explore 3NT first |
+??? note "No known fit · show a minor or check for a stopper?"
 
-**Over 2NT**, accept with 13+ HCP. Otherwise pass with five spades or return to 3♠ with six.
+    | Hand | Action |
+    |---|---|
+    | Heart stopper | 2NT invites with 10–12 HCP at IMPs or 11–13 at pairs. Above that range bid 3NT |
+    | No stopper, six-card minor, 11–12 HCP | 3♣ or 3♦ natural, NF |
+    | No stopper, about 13+ HCP | 3♥ asks for a stopper. Partner bids 3NT with one, 3♠ without. Over 3♠, pass or invite with 4♣ or 4♦ on six cards |
+    | Strong six-card minor, no stopper | Direct 4♣ or 4♦ is natural, GF. Consider it from 17 HCP at IMPs. At pairs prefer to explore 3NT first |
+
+    **Over 2NT**, accept with 13+ HCP. Otherwise pass with five spades or return to 3♠ with six.
 
 ## Slam after a spade overcall
 
@@ -150,26 +164,30 @@ Use [support points](support.md). These are trial guidelines assuming no further
 
 ### Overcaller’s reply to 4♥
 
-With about 14+ SP and a source of tricks, consider going past game. Check side controls first.
+??? note "After the slam try · sign off, show a control or ask for keys?"
 
-| Reply | Meaning |
-|---|---|
-| 4♠ | Decline. Also stop here if no safe positive reply fits |
-| 4NT | RKCB with all three side suits controlled |
-| 5♣ | Club control, at least two keycards. Diamonds and hearts still unknown |
-| 5♦ | Diamond control, no club control, at least two keycards. Hearts still unknown |
+    With about 14+ SP and a source of tricks, consider going past game. Check side controls first.
+
+    | Reply | Meaning |
+    |---|---|
+    | 4♠ | Decline. Also stop here if no safe positive reply fits |
+    | 4NT | RKCB with all three side suits controlled |
+    | 5♣ | Club control, at least two keycards. Diamonds and hearts still unknown |
+    | 5♦ | Diamond control, no club control, at least two keycards. Hearts still unknown |
 
 ### Overcaller shows, partner asks
 
-After 5♣ or 5♦, **5♠ stops**. To continue, look for the trump queen, five spades or a third keycard. After 5♦, stop in 5♠ unless you control clubs. With two suits still in doubt, stop.
+??? note "After 5♣ or 5♦ · which control is missing?"
 
-| After | Your question | You already control |
-|---|---|---|
-| 5♣ | 5♦ asks about diamonds | Hearts |
-| 5♣ | 5♥ asks about hearts | Diamonds |
-| 5♦ | 5♥ asks about hearts | Clubs |
+    After 5♣ or 5♦, **5♠ stops**. To continue, look for the trump queen, five spades or a third keycard. After 5♦, stop in 5♠ unless you control clubs. With two suits still in doubt, stop.
 
-Overcaller bids **5♠ without the requested control, 6♠ with it**. If all controls are already covered, bid 6♠ yourself. With genuine grand slam interest, [5NT asks for keycards](slam.md#late-keycard-ask) once small slam is secure.
+    | After | Your question | You already control |
+    |---|---|---|
+    | 5♣ | 5♦ asks about diamonds | Hearts |
+    | 5♣ | 5♥ asks about hearts | Diamonds |
+    | 5♦ | 5♥ asks about hearts | Clubs |
+
+    Overcaller bids **5♠ without the requested control, 6♠ with it**. If all controls are already covered, bid 6♠ yourself. With genuine grand slam interest, [5NT asks for keycards](slam.md#late-keycard-ask) once small slam is secure.
 
 ## Balancing after a natural preempt
 
@@ -177,40 +195,48 @@ Overcaller bids **5♠ without the requested control, 6♠ with it**. If all con
 
 ### How high to bid
 
-| Playing tricks | IMPs | Matchpoints |
-|---|---|---|
-| Up to 6½ | Prefer the cheapest bid in your major | Same |
-| 7 | Usually bid cheaply. Consider 4♥ over 2♠ when vulnerable | Bid cheaply |
-| 7½ | Favour game when vulnerable. Close when non-vulnerable | Close |
-| 8+ | Normally bid game | Same |
+??? note "Count playing tricks · partscore or game?"
 
-**Count tricks in your own hand.** Start with likely tricks in the long suit, then add side winners. For example, count ♠AKJ1097 as about 5½ tricks. Two side aces bring you to 7½. Allow for entries and exposed honours.
+    | Playing tricks | IMPs | Matchpoints |
+    |---|---|---|
+    | Up to 6½ | Prefer the cheapest bid in your major | Same |
+    | 7 | Usually bid cheaply. Consider 4♥ over 2♠ when vulnerable | Bid cheaply |
+    | 7½ | Favour game when vulnerable. Close when non-vulnerable | Close |
+    | 8+ | Normally bid game | Same |
+
+    **Count tricks in your own hand.** Start with likely tricks in the long suit, then add side winners. For example, count ♠AKJ1097 as about 5½ tricks. Two side aces bring you to 7½. Allow for entries and exposed honours.
 
 ### Is 3M a jump?
 
-| Auction | Meaning |
-|---|---|
-| (2♦)–Pass–(Pass)–3♥ or 3♠ | Strong invitation, excellent six-card or longer suit, NF |
-| (2♥)–Pass–(Pass)–3♠ | Same invitation |
-| (2♠)–Pass–(Pass)–3♥ | Natural, the cheapest heart bid |
-| (3♣)–Pass–(Pass)–3M | Natural, the cheapest bid in that major |
+??? note "Compare 3M over diamonds, hearts, spades and clubs"
+
+    | Auction | Meaning |
+    |---|---|
+    | (2♦)–Pass–(Pass)–3♥ or 3♠ | Strong invitation, excellent six-card or longer suit, NF |
+    | (2♥)–Pass–(Pass)–3♠ | Same invitation |
+    | (2♠)–Pass–(Pass)–3♥ | Natural, the cheapest heart bid |
+    | (3♣)–Pass–(Pass)–3M | Natural, the cheapest bid in that major |
 
 ### Should you accept partner’s jump to 3M?
 
-- **With at least two trumps**, raise to 4M on **8+ SP**. Count one extra point for each trump beyond two. Count a side Qx or Jx for HCP only in this trial.
-- **At IMPs**, especially when vulnerable, consider raising below 8 SP with at least two trumps and **1½ useful tricks**, such as a side ace and a guarded king in another suit. At matchpoints, stick to 8 SP.
-- **With a misfit** and a stopper in their suit, consider 3NT.
+??? note "Two or more trumps, useful tricks and misfits"
 
-A direct jump to 4M expects to make game with little help. Exceptional support and controls can still justify a slam try.
+    - **With at least two trumps**, raise to 4M on **8+ SP**. Count one extra point for each trump beyond two. Count a side Qx or Jx for HCP only in this trial.
+    - **At IMPs**, especially when vulnerable, consider raising below 8 SP with at least two trumps and **1½ useful tricks**, such as a side ace and a guarded king in another suit. At matchpoints, stick to 8 SP.
+    - **With a misfit** and a stopper in their suit, consider 3NT.
 
-Mike Lawrence discusses these jumps in *The Complete Book on Balancing in Contract Bridge*, pp. 308–310 and 373. Our simulations favoured using useful tricks as a borderline adjustment at IMPs.
+    A direct jump to 4M expects to make game with little help. Exceptional support and controls can still justify a slam try.
+
+    Mike Lawrence discusses these jumps in *The Complete Book on Balancing in Contract Bridge*, pp. 308–310 and 373. Our simulations favoured using useful tricks as a borderline adjustment at IMPs.
 
 ### Before doubling
 
-**Plan for partner’s highest likely reply.** With game values and four or fewer losers, consider doubling first to show extra strength. Four keycards alone do not settle the choice.
+??? note "Can you handle partner’s highest reply?"
 
-- After (3♣)–Pass–(Pass), prefer 4♥ with game strength and short spades if partner’s 4♠ would leave you guessing at the five level.
-- If partner replies 3♠ to your double and you bid 4♠, you have raised partner. You have not shown a six-card spade suit of your own.
+    **Plan for partner’s highest likely reply.** With game values and four or fewer losers, consider doubling first to show extra strength. Four keycards alone do not settle the choice.
+
+    - After (3♣)–Pass–(Pass), prefer 4♥ with game strength and short spades if partner’s 4♠ would leave you guessing at the five level.
+    - If partner replies 3♠ to your double and you bid 4♠, you have raised partner. You have not shown a six-card spade suit of your own.
 
 ## Balancing after 1M–2M
 
@@ -220,35 +246,41 @@ Mike Lawrence discusses these jumps in *The Complete Book on Balancing in Contra
 
 ### (1♥)–pass–(2♥)–pass–(pass)–?
 
-Partner can still bid 2♠ over your double.
+??? note "Balance over 2♥ · 2♠, double or 2NT?"
 
-| Your hand | Non-vulnerable | Vulnerable |
-|---|---|---|
-| Five spades, 5332, 7–9 HCP | Bid **2♠** | Favour **2♠** with a sound suit. Be cautious with a poor suit |
-| Four spades, at least three in each minor, 7–10 HCP | **X** | Prefer **X** with heart shortness. A flat hand is close at IMPs |
-| Three spades, singleton heart, 5–4 in the minors, 7–10 HCP | **X** | If acting, prefer **X** to 2NT |
-| Both minors, fewer than three spades | Consider **2NT** with 5–4 or better | Prefer 5–5 for **2NT** |
+    Partner can still bid 2♠ over your double.
 
-With four spades and three small hearts, prefer **X** to 2♠ if you act. Partner may have a better minor. A natural 2♠ promises at least five here. The four-card option after their 1♥–1NT–2♥ does not apply.
+    | Your hand | Non-vulnerable | Vulnerable |
+    |---|---|---|
+    | Five spades, 5332, 7–9 HCP | Bid **2♠** | Favour **2♠** with a sound suit. Be cautious with a poor suit |
+    | Four spades, at least three in each minor, 7–10 HCP | **X** | Prefer **X** with heart shortness. A flat hand is close at IMPs |
+    | Three spades, singleton heart, 5–4 in the minors, 7–10 HCP | **X** | If acting, prefer **X** to 2NT |
+    | Both minors, fewer than three spades | Consider **2NT** with 5–4 or better | Prefer 5–5 for **2NT** |
+
+    With four spades and three small hearts, prefer **X** to 2♠ if you act. Partner may have a better minor. A natural 2♠ promises at least five here. The four-card option after their 1♥–1NT–2♥ does not apply.
 
 ### (1♠)–pass–(2♠)–pass–(pass)–?
 
-Partner must go to the three level to play in a suit after your double.
+??? note "Balance over 2♠ · 3♥, double or 2NT?"
 
-| Your hand | Non-vulnerable | Vulnerable |
-|---|---|---|
-| Five hearts, 5332, 7–9 HCP | Favour **3♥** with a sound suit. Be wary with weak hearts and two spades | Normally **pass**, even with three spades |
-| Four hearts, at least three in each minor, 7–10 HCP | **X** | Consider **X** with a singleton or void in spades. Usually **pass** with two or more at IMPs |
-| Three hearts, singleton spade, 5–4 in the minors, 7–10 HCP | Prefer **2NT** to X | **2NT** if you act. Passing is reasonable with a minimum |
+    Partner must go to the three level to play in a suit after your double.
 
-**Close call at matchpoints.** With 5332, 7–9 HCP, five hearts lacking A, K and Q and two spades, neither side vulnerable, lean towards 3♥ at pairs. At IMPs it was close to pass. Vulnerable, do not count on opponents bidding 3♠ to rescue you.
+    | Your hand | Non-vulnerable | Vulnerable |
+    |---|---|---|
+    | Five hearts, 5332, 7–9 HCP | Favour **3♥** with a sound suit. Be wary with weak hearts and two spades | Normally **pass**, even with three spades |
+    | Four hearts, at least three in each minor, 7–10 HCP | **X** | Consider **X** with a singleton or void in spades. Usually **pass** with two or more at IMPs |
+    | Three hearts, singleton spade, 5–4 in the minors, 7–10 HCP | Prefer **2NT** to X | **2NT** if you act. Passing is reasonable with a minimum |
+
+    **Close call at matchpoints.** With 5332, 7–9 HCP, five hearts lacking A, K and Q and two spades, neither side vulnerable, lean towards 3♥ at pairs. At IMPs it was close to pass. Vulnerable, do not count on opponents bidding 3♠ to rescue you.
 
 **Over either major**, a direct 3♣ or 3♦ normally needs six cards. With only five, require extra strength and a good suit.
 
-**When partner balances**
+??? note "How do we respond to a balancing double or 2NT?"
 
-- After X, look first for four or more cards in the other major. Over 2♥ you can bid 2♠. Over 2♠ you need 3♥.
-- After 2NT, choose your longer minor. Allow for a light balancing hand before inviting game.
+    **When partner balances**
+
+    - After X, look first for four or more cards in the other major. Over 2♥ you can bid 2♠. Over 2♠ you need 3♥.
+    - After 2NT, choose your longer minor. Allow for a light balancing hand before inviting game.
 
 These guidelines use double-dummy simulations with simplified opponents. On 5–4 in the minors with a singleton in their suit, the case for acting is weaker when vulnerable. Their tendency to compete again matters more here than their vulnerability.
 
@@ -256,21 +288,25 @@ These guidelines use double-dummy simulations with simplified opponents. On 5–
 
 **Trial.** (1♥)–pass–(1NT)–pass–(2♥)–pass–(pass)–? Assume six hearts and a 1NT response denying four spades. With at least three cards in each minor, use these approximate HCP minimums for a natural **2♠**.
 
-| Spades and hearts | Non-vulnerable | Vulnerable |
-|---|---|---|
-| Five spades, singleton heart | 5 | 7 |
-| Five spades, doubleton heart | 6–7 | 8–9 |
-| Four spades, singleton heart | 7 | Prefer pass at IMPs |
-| Four spades, doubleton heart | 8 | Usually pass |
+??? note "How strong must spades be for a balancing 2♠?"
 
-Good intermediates favour bidding. Use the higher end against frequent penalty doubles. With four spades and a singleton heart, 2♠ is more attractive at matchpoints.
+    | Spades and hearts | Non-vulnerable | Vulnerable |
+    |---|---|---|
+    | Five spades, singleton heart | 5 | 7 |
+    | Five spades, doubleton heart | 6–7 | 8–9 |
+    | Four spades, singleton heart | 7 | Prefer pass at IMPs |
+    | Four spades, doubleton heart | 8 | Usually pass |
 
-**If partner balances with a double instead**, bid the cheapest available spade contract with four spades and ordinary passed-hand values.
+    Good intermediates favour bidding. Use the higher end against frequent penalty doubles. With four spades and a singleton heart, 2♠ is more attractive at matchpoints.
 
-**After our balancing 2♠ and their 3♥**, remember that 2♠ can be light and on four. Use this guide only in this auction.
+    **If partner balances with a double instead**, bid the cheapest available spade contract with four spades and ordinary passed-hand values.
 
-| Your spades | Action |
-|---|---|
-| Three | Normally pass |
-| Four | Bid 3♠ non-vulnerable. Vulnerable at IMPs, prefer pass unless partner promises extra playing strength |
-| Five | Favour 3♠ |
+??? note "They compete to 3♥ · should we bid 3♠?"
+
+    **After our balancing 2♠ and their 3♥**, remember that 2♠ can be light and on four. Use this guide only in this auction.
+
+    | Your spades | Action |
+    |---|---|
+    | Three | Normally pass |
+    | Four | Bid 3♠ non-vulnerable. Vulnerable at IMPs, prefer pass unless partner promises extra playing strength |
+    | Five | Favour 3♠ |

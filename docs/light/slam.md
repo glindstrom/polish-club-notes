@@ -64,22 +64,28 @@ Before bidding a grand slam, account for the trump queen and all the keycards. A
 
 With trumps agreed, if control bidding has taken us past 4NT **without a keycard ask**, 5NT is RKCB 1430. Be ready to play at least six.
 
-| Reply to 5NT | Keycards |
-|---|---|
-| 6♣ / 6♦ | 1 or 4 / 0 or 3 |
-| 6♥ / 6♠ | Two without / with the trump queen |
+??? note "5NT · replies and an example with spades agreed"
 
-After [(2♥)–2♠–(pass)–4♥–(pass)–5♣](defence.md#after-partner-overcalls-a-weak-2-with-2), 5NT confirms the remaining controls and explores seven. All five keycards and the queen still leave you needing a thirteenth trick.
+    | Reply to 5NT | Keycards |
+    |---|---|
+    | 6♣ / 6♦ | 1 or 4 / 0 or 3 |
+    | 6♥ / 6♠ | Two without / with the trump queen |
+
+    After [(2♥)–2♠–(pass)–4♥–(pass)–5♣](defence.md#after-partner-overcalls-a-weak-2-with-2), 5NT confirms the remaining controls and explores seven. All five keycards and the queen still leave you needing a thirteenth trick.
 
 ## Queen and kings
 
-- After 5♣ or 5♦, the next step excluding trumps asks for the queen. To ask above five of trumps require all five keycards.
-- Count every step **from the question**, including NT and trumps. Step one denies the queen. Steps two through five show it with zero through three side kings.
-- With hearts agreed, 4NT–5♣–5♦–5NT shows the queen and one side king.
+??? note "After 5♣ or 5♦ · asking for the trump queen"
+
+    - After 5♣ or 5♦, the next step excluding trumps asks for the queen. To ask above five of trumps require all five keycards.
+    - Count every step **from the question**, including NT and trumps. Step one denies the queen. Steps two through five show it with zero through three side kings.
+    - With hearts agreed, 4NT–5♣–5♦–5NT shows the queen and one side king.
 
 ### Asking for kings
 
-- After 5♣ or 5♦, ask directly for kings one step beyond the queen ask, skipping trumps.
-- **Trial after 5♥ or 5♠** when the queen is already answered, ask with the cheapest step outside trumps. Over 5♥ this is 5♠ unless spades are trumps, then 5NT. Over 5♠ always use 5NT.
-- Count every step from the king ask, including NT and trumps, for zero through three side kings. After a 5NT ask, three kings cost 6♠.
-- Before either ask allow for a reply above six of trumps. Bid seven only with a credible thirteenth trick.
+??? note "Which step asks and how do we count kings?"
+
+    - After 5♣ or 5♦, ask directly for kings one step beyond the queen ask, skipping trumps.
+    - **Trial after 5♥ or 5♠** when the queen is already answered, ask with the cheapest step outside trumps. Over 5♥ this is 5♠ unless spades are trumps, then 5NT. Over 5♠ always use 5NT.
+    - Count every step from the king ask, including NT and trumps, for zero through three side kings. After a 5NT ask, three kings cost 6♠.
+    - Before either ask allow for a reply above six of trumps. Bid seven only with a credible thirteenth trick.

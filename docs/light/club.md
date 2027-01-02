@@ -34,26 +34,30 @@ The weak hand is 12–14 balanced, including 4441 with four clubs when 1♦ does
 
 ### After 1♣–1♦–1M
 
-**Trial.** Opener’s 1M and responder’s cheap escapes are passable, including 1♠ and 2♣.
+??? note "Weak responses and continuations after 1M"
 
-| Responder’s hand | Action |
-|---|---|
-| 0–3 | Usually pass |
-| 4–6 | Raise on four, show four spades over 1♥ with 1♠, or bid 1NT without a fit or an unbid four-card major |
-| 4–8, long minor | Bid a five-card or longer minor at two. |
-| 9–11, both minors | Over 1♥ bid 2♠ (artificial, F1). Over 1♠ invite with 2NT, NF |
-| Poor six-card minor | A direct jump to 3m invites |
+    **Trial.** Opener’s 1M and responder’s cheap escapes are passable, including 1♠ and 2♣.
 
-Over the artificial 2♠, opener’s 2NT, 3♣ and 3♦ are NF. Other replies are GF.
+    | Responder’s hand | Action |
+    |---|---|
+    | 0–3 | Usually pass |
+    | 4–6 | Raise on four, show four spades over 1♥ with 1♠, or bid 1NT without a fit or an unbid four-card major |
+    | 4–8, long minor | Bid a five-card or longer minor at two. |
+    | 9–11, both minors | Over 1♥ bid 2♠ (artificial, F1). Over 1♠ invite with 2NT, NF |
+    | Poor six-card minor | A direct jump to 3m invites |
+
+    Over the artificial 2♠, opener’s 2NT, 3♣ and 3♦ are NF. Other replies are GF.
 
 ## After a notrump response
 
-- **Trial.** Over 1NT, pass with the weak hand. With 15–17 and clubs, bid 2♣ to play or 2NT to invite. Both are NF.
-- With 23–24 balanced invite slam with a direct quantitative 4NT (accept with 10, evaluate 9 opposite a possible 24).
-- With other 18+ hands, bid game or force with 2M on five, 3♣ on five clubs or 2♦ as a GF shape enquiry.
-- Over 2♦ show a five-card minor at three, bid 2NT with 4333, or show the three-card major with 4–4 minors.
+??? note "1♣–1NT or 2NT · when should opener continue?"
 
-**Trial.** Over 2NT, pass with 12 or a poor 13. Bid 3NT with a good 13, 14 or 18–20 balanced. With 23–24 balanced bid 6NT. A balanced 21–22 opens 2NT. A new suit at three is GF, five or more cards, 15+ for clubs and 18+ otherwise.
+    - **Trial.** Over 1NT, pass with the weak hand. With 15–17 and clubs, bid 2♣ to play or 2NT to invite. Both are NF.
+    - With 23–24 balanced invite slam with a direct quantitative 4NT (accept with 10, evaluate 9 opposite a possible 24).
+    - With other 18+ hands, bid game or force with 2M on five, 3♣ on five clubs or 2♦ as a GF shape enquiry.
+    - Over 2♦ show a five-card minor at three, bid 2NT with 4333, or show the three-card major with 4–4 minors.
+
+    **Trial.** Over 2NT, pass with 12 or a poor 13. Bid 3NT with a good 13, 14 or 18–20 balanced. With 23–24 balanced bid 6NT. A balanced 21–22 opens 2NT. A new suit at three is GF, five or more cards, 15+ for clubs and 18+ otherwise.
 
 ## After a positive major
 
@@ -81,8 +85,10 @@ Opener shows a side suit naturally or confirms the major. Agree trumps before as
 
 With 7–8, repeating M, bidding 2NT or raising clubs is NF. Artificial 2♦ forces one round. Opener bids the other major artificially with 18+, GF. Other replies are natural, 15–17.
 
-- **Trial after a heart response.** Over 2♦, opener’s 2♥ shows three hearts, 15–17, NF. Responder may pass with five hearts or invite with 3♥.
-- With game values, 2♠ asks for more information, GF, with no promise of spade length.
-- Over 2♠, opener shows four diamonds with 3♦. Otherwise bid 2NT with a spade stopper or 3♣ without one. Responder’s 3♥ now shows five or more and sets hearts. Over 3♦, 4♦ sets diamonds.
+??? note "How does the first major response change the rebids?"
 
-**After a spade response**, 2♦ denies four hearts. Instead 2♥ shows 10+, five spades and four hearts, GF. Raise hearts with four, otherwise show three spades with 2♠. Without a fit, bid 2NT with a diamond stopper. Without one, rebid six clubs or ask with 3♦ on five clubs.
+    - **Trial after a heart response.** Over 2♦, opener’s 2♥ shows three hearts, 15–17, NF. Responder may pass with five hearts or invite with 3♥.
+    - With game values, 2♠ asks for more information, GF, with no promise of spade length.
+    - Over 2♠, opener shows four diamonds with 3♦. Otherwise bid 2NT with a spade stopper or 3♣ without one. Responder’s 3♥ now shows five or more and sets hearts. Over 3♦, 4♦ sets diamonds.
+
+    **After a spade response**, 2♦ denies four hearts. Instead 2♥ shows 10+, five spades and four hearts, GF. Raise hearts with four, otherwise show three spades with 2♠. Without a fit, bid 2NT with a diamond stopper. Without one, rebid six clubs or ask with 3♦ on five clubs.

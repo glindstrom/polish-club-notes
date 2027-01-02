@@ -14,11 +14,13 @@ Use transfers after these three natural overcalls only. Showing a major requires
 | 1♣–(1♥) | Spades | Unavailable | Transfer to NT |
 | 1♦–(1♥) | Spades | Unavailable | Transfer to NT |
 
-**After a major transfer and a pass**, bid the major at one with exactly three cards or at two with four or more. Neither action promises extras. With support and a game force, cue their suit instead. Without three, describe the hand naturally, preferring 1NT with a stopper.
+??? note "Opener’s rebid after a major or notrump transfer"
 
-After **1♦–(1♥)–X–(pass)–1♠**, responder may pass with four spades. With five facing three, show the fit according to playing strength.
+    **After a major transfer and a pass**, bid the major at one with exactly three cards or at two with four or more. Neither action promises extras. With support and a game force, cue their suit instead. Without three, describe the hand naturally, preferring 1NT with a stopper.
 
-**After 1♠ and a pass**, opener normally bids 1NT even without a stopper. Responder takes responsibility for the stopper and may pass, invite or bid game. With unsuitable shape opener can bid naturally instead. A direct 1NT by responder shows a stopper and usually 8–10 HCP.
+    After **1♦–(1♥)–X–(pass)–1♠**, responder may pass with four spades. With five facing three, show the fit according to playing strength.
+
+    **After 1♠ and a pass**, opener normally bids 1NT even without a stopper. Responder takes responsibility for the stopper and may pass, invite or bid game. With unsuitable shape opener can bid naturally instead. A direct 1NT by responder shows a stopper and usually 8–10 HCP.
 
 **Over 1m–(1♠)** there are no transfers. X shows 4+ hearts and 6+ HCP. 2♥ shows 5+ hearts and 10+ HCP, F1.
 
@@ -49,27 +51,33 @@ After **1♥–(1♠)–3♥**, responder has made a preemptive raise. Remove th
 
 **1♠–(2♦)–2♥** requires another bid if the next hand passes. A simple 3♥ raise is passable. With enough for game opposite 10 HCP, bid 4♥. Similarly **1♥–(1♠)–2♣** is F1, not a game force.
 
-**Trial after a two-level overcall.** Keep the major support meanings above where space permits. A jump to 3M is obstructive with four or more trumps and 6–9 SP. With invitational support cue their suit below 3M. With four trumps and game values prefer 2NT.
+??? note "Two-level overcalls · special case 1♥–(2♠), negative X and natural 2NT"
 
-**Trial after the jump 1♥–(2♠).** Double is negative, 8+. With a stopper and 10–12 HCP, 2NT is natural and invitational. 3♥ competes, 3♠ agrees hearts and forces game. A new suit at three is GF.
+    **Trial after a two-level overcall.** Keep the major support meanings above where space permits. A jump to 3M is obstructive with four or more trumps and 6–9 SP. With invitational support cue their suit below 3M. With four trumps and game values prefer 2NT.
+
+    **Trial after the jump 1♥–(2♠).** Double is negative, 8+. With a stopper and 10–12 HCP, 2NT is natural and invitational. 3♥ competes, 3♠ agrees hearts and forces game. A new suit at three is GF.
 
 ## Reopening after a weak jump to 3♣ or 3♦
 
 **1M–(3m)–pass–(pass)–?** Responder’s direct double is negative. A pass may conceal a penalty hand.
 
-| Opener’s hand | Usual action |
-|---|---|
-| Singleton in their minor | Reopen with **X**, even with a minimum. With six in your major and at most two in the other major, prefer **3M**. |
-| Doubleton in their minor, 11–13 HCP | Usually pass when vulnerable. Non-vulnerable, consider **X** with four in the other major. |
-| Doubleton in their minor, 14+ HCP | Consider **X** with at least three in the other major, especially four. With six of your own and little support for the other major, prefer **3M**. |
+??? note "1M–(3m)–pass–(pass) · reopen or defend?"
 
-**After opener doubles and the next hand passes**, responder considers these options in order.
+    | Opener’s hand | Usual action |
+    |---|---|
+    | Singleton in their minor | Reopen with **X**, even with a minimum. With six in your major and at most two in the other major, prefer **3M**. |
+    | Doubleton in their minor, 11–13 HCP | Usually pass when vulnerable. Non-vulnerable, consider **X** with four in the other major. |
+    | Doubleton in their minor, 14+ HCP | Consider **X** with at least three in the other major, especially four. With six of your own and little support for the other major, prefer **3M**. |
 
-1. Pass for penalties with 6+ HCP and four or more of their suit including the ace, king or queen. Four small cards alone are a poor reason to pass.
-2. With four in the other major and a doubleton in opener’s major, normally show the four-card suit. Opener may have only three there.
-3. Without another suitable suit, prefer opener’s major with a doubleton.
+??? note "After the reopening double · pass, bid or give preference?"
 
-**Example.** After 1♥–(3♣)–pass–(pass)–X–(pass), bid **3♠** with four spades and two hearts unless you want to defend. With six hearts and only two spades, opener would normally have rebid 3♥.
+    **After opener doubles and the next hand passes**, responder considers these options in order.
+
+    1. Pass for penalties with 6+ HCP and four or more of their suit including the ace, king or queen. Four small cards alone are a poor reason to pass.
+    2. With four in the other major and a doubleton in opener’s major, normally show the four-card suit. Opener may have only three there.
+    3. Without another suitable suit, prefer opener’s major with a doubleton.
+
+    **Example.** After 1♥–(3♣)–pass–(pass)–X–(pass), bid **3♠** with four spades and two hearts unless you want to defend. With six hearts and only two spades, opener would normally have rebid 3♥.
 
 ## They double a suit opening
 
@@ -107,9 +115,11 @@ Over natural 2♦, 2♥ or 2♠, double is takeout with 5+ and interest in the u
 
 **Trial for a minimum opening, 12–14 HCP and at most 16 SP.** First check whether both sides have shown a fit. These are competitive decisions with no game invitation in mind.
 
-| Auction | Opener’s decision |
-|---|---|
-| 1♥–(1♠)–2♥–(2♠) | Normally bid **3♥**. Both pairs have shown support. Even five hearts opposite three often suffice, at either vulnerability. |
-| 1♥–(pass)–2♥–(2♠) | They have shown only one hand. With six hearts, normally bid **3♥**. With five, compete with a singleton or void in spades. With two spades lean towards 3♥ when non-vulnerable. With three or more lean towards pass, especially vulnerable. |
+??? note "1♥–2♥ · pass or compete over 2♠?"
 
-At matchpoints, a close decision with two spades favours competing more often. A vulnerable undertrick costs 100 against their 110 for 2♠, but two down costs 200. With defence in spades and no evidence of a fit for them, defending becomes more attractive.
+    | Auction | Opener’s decision |
+    |---|---|
+    | 1♥–(1♠)–2♥–(2♠) | Normally bid **3♥**. Both pairs have shown support. Even five hearts opposite three often suffice, at either vulnerability. |
+    | 1♥–(pass)–2♥–(2♠) | They have shown only one hand. With six hearts, normally bid **3♥**. With five, compete with a singleton or void in spades. With two spades lean towards 3♥ when non-vulnerable. With three or more lean towards pass, especially vulnerable. |
+
+    At matchpoints, a close decision with two spades favours competing more often. A vulnerable undertrick costs 100 against their 110 for 2♠, but two down costs 200. With defence in spades and no evidence of a fit for them, defending becomes more attractive.

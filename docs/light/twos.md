@@ -20,48 +20,56 @@ For example, with four spades, two hearts and club support, bid 2♦. Over 2♠,
 
 ### With a five-card major
 
-After an uncontested 2♣, use these trial guidelines with exactly five in one major and at most three in the other.
+??? note "Precision 2♣ · show the major or enquire?"
 
-| HCP | First response |
-|---|---|
-| 8–10 | Normally 2M, especially with a singleton club |
-| 11 | Prefer 2M with a singleton club or two of the top three honours in the major. With 3+ clubs and a weaker major, prefer 2♦ |
-| 12+ | Ask with 2♦ |
+    After an uncontested 2♣, use these trial guidelines with exactly five in one major and at most three in the other.
 
-With 11 and a doubleton club, either route is close. At matchpoints, lean towards 2M on a borderline hand.
+    | HCP | First response |
+    |---|---|
+    | 8–10 | Normally 2M, especially with a singleton club |
+    | 11 | Prefer 2M with a singleton club or two of the top three honours in the major. With 3+ clubs and a weaker major, prefer 2♦ |
+    | 12+ | Ask with 2♦ |
+
+    With 11 and a doubleton club, either route is close. At matchpoints, lean towards 2M on a borderline hand.
 
 ### After the 2♦ enquiry
 
-| Opener rebids | Meaning |
-|---|---|
-| 2♥ / 2♠ | Four in the major, any strength |
-| 2NT | Maximum with six clubs and no singleton |
-| 3♣ | Minimum with six clubs |
-| 3♦ / 3♥ / 3♠ | Maximum with six clubs and shortness in the suit bid |
-| 3NT | Solid clubs, maximum, no singleton |
+??? note "2♣–2♦ · rebids and follow-ups"
 
-- **Trial after 2♦–2M.** The major reply is F1. Bid 2NT, 3♣ or an invitational 3M to allow a stop. A new suit is GF. 4M ends the auction.
-- **Trial default** with slam interest and support is to force first with a new suit, then raise below game if possible.
-- Over 2NT, 3♦ asks about major stoppers. Show one, or bid 3NT with both.
+    | Opener rebids | Meaning |
+    |---|---|
+    | 2♥ / 2♠ | Four in the major, any strength |
+    | 2NT | Maximum with six clubs and no singleton |
+    | 3♣ | Minimum with six clubs |
+    | 3♦ / 3♥ / 3♠ | Maximum with six clubs and shortness in the suit bid |
+    | 3NT | Solid clubs, maximum, no singleton |
 
-**After the minimum 3♣**, 3♥ and 3♠ are natural, F1, seeking a fit. Use 3♦ to explore major stoppers. In Light, give stopper information first, showing hearts with both, then bid NT with the remaining stopper. Return to clubs without a suitable stop. A direct pass on 3♣ is allowed.
+    - **Trial after 2♦–2M.** The major reply is F1. Bid 2NT, 3♣ or an invitational 3M to allow a stop. A new suit is GF. 4M ends the auction.
+    - **Trial default** with slam interest and support is to force first with a new suit, then raise below game if possible.
+    - Over 2NT, 3♦ asks about major stoppers. Show one, or bid 3NT with both.
+
+    **After the minimum 3♣**, 3♥ and 3♠ are natural, F1, seeking a fit. Use 3♦ to explore major stoppers. In Light, give stopper information first, showing hearts with both, then bid NT with the remaining stopper. Return to clubs without a suitable stop. A direct pass on 3♣ is allowed.
 
 ## Multi 2♦
 
 Usually 6–10 with a six-card major. Four in the other major argues against opening. 2♥ and 2♠ are pass or correct. Over 2♠ with hearts, correct to 3♥. 3♦ invites with both fits, 3♥ obstructs with both. 4♦ asks opener to name the major at game.
 
-- **IMP game decision with support.** Count SP opposite six in each possible major. With 16+ SP in both fits, use 4♦ to let opener name the major.
-- If only one major merits game, bid the other major at two so opener can pass there. Raise a correction to game.
-- With neither, normally bid 2♥ and pass a correction. No routine invitation.
-- With 17+ HCP, all suits stopped and at most one trump, prefer 3NT if the major is known.
+??? note "Multi · game decisions at IMPs and board-a-match"
 
-**BAM with both fits.** Invite with 3♦ on exactly 16 SP in both majors. Accept with 7+ HCP or a singleton. Bid 4M to accept or 3M to decline.
+    - **IMP game decision with support.** Count SP opposite six in each possible major. With 16+ SP in both fits, use 4♦ to let opener name the major.
+    - If only one major merits game, bid the other major at two so opener can pass there. Raise a correction to game.
+    - With neither, normally bid 2♥ and pass a correction. No routine invitation.
+    - With 17+ HCP, all suits stopped and at most one trump, prefer 3NT if the major is known.
+
+    **BAM with both fits.** Invite with 3♦ on exactly 16 SP in both majors. Accept with 7+ HCP or a singleton. Bid 4M to accept or 3M to decline.
 
 **Light trial** after 2NT, GF. Show the major at three with a minimum and four with a maximum. When in doubt, upgrade a good suit and outside controls.
 
-- **If they double**, pass to play diamonds. Ordinary responses stay on. **Trial.** XX requests 2♥, then responder places the contract.
-- Over a natural 2♥ or 2♠, double is penalty and 2NT remains the GF enquiry.
-- After 2♦–(2♥)–2♠ pass with spades or bid 2NT with hearts. After 2♦–(2♠)–3♥ pass with hearts or correct to 3♠ with spades.
+??? note "Multi · they double or bid a major"
+
+    - **If they double**, pass to play diamonds. Ordinary responses stay on. **Trial.** XX requests 2♥, then responder places the contract.
+    - Over a natural 2♥ or 2♠, double is penalty and 2NT remains the GF enquiry.
+    - After 2♦–(2♥)–2♠ pass with spades or bid 2NT with hearts. After 2♦–(2♠)–3♥ pass with hearts or correct to 3♠ with spades.
 
 ## Weak 2♥ and 2♠
 

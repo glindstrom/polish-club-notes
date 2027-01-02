@@ -224,3 +224,27 @@
         display: none;
     }
 }
+.guide-sections {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin: -1rem 0 1rem;
+}
+
+.guide-sections button {
+    border: 1px solid var(--md-default-fg-color--lighter);
+    border-radius: .25rem;
+    padding: .5rem .75rem;
+    color: var(--md-typeset-a-color);
+    font-size: .75rem;
+    cursor: pointer;
+}
+
+.guide-sections button:is(:hover, :focus-visible) {
+    border-color: currentColor;
+    color: var(--md-accent-fg-color);
+}
+
+@media print {
+    .guide-sections { display: none; }
+}

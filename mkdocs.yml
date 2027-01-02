@@ -133,3 +133,5 @@ nav:
   - Changelog: changelog.md
 extra_css:
   - css/custom.css
+extra_javascript:
+  - javascripts/guide-sections.js

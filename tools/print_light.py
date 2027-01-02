@@ -34,6 +34,25 @@ tr:nth-child(even) {background:#eef5f5}
 td:first-child {font-weight:bold;min-width:30mm}
 .red {color:#b3303f} th .red {color:#ffcbcb}
 """
+def expand_details(text, keep_titles):
+    lines = []
+    inside = False
+    for line in text.splitlines(keepends=True):
+        title = re.fullmatch(r'\?\?\? note "(.+)"', line.rstrip("\n"))
+        if title:
+            inside = True
+            if keep_titles:
+                lines.append(f"### {title[1]}\n")
+            continue
+        if inside and line.strip():
+            if line.startswith("    "):
+                line = line[4:]
+            else:
+                inside = False
+        lines.append(line)
+    return "".join(lines)
+
+
 def prepare(text):
     text = text.replace("# Light · ", "# ", 1).replace("# 2/1 GF · ", "# ", 1)
     text = re.sub(r"^\[(?:Polish Club Light|2/1 GF)\].*|^\[Download the A4.*", "", text, flags=re.M)
@@ -63,10 +82,8 @@ with sync_playwright() as pw:
     guide = []
     for chapter in chapters:
         section = (root / (chapter + ".md")).read_text()
-        if chapter == "against-preempts":
-            # Expand web disclosures in the printed guide.
-            section = re.sub(r'^\?\?\? note "(.+)"$', r'### \1', section, flags=re.M)
-            section = re.sub(r"^    ", "", section, flags=re.M)
+        # Only the preempt chapter uses disclosure labels as print headings.
+        section = expand_details(section, chapter == "against-preempts")
         section = section.replace("[Defence against preempts](against-preempts.md)\n\n", "")
         for heading, title in page_breaks.get(chapter, []):
             before, after = section.split("## " + heading + "\n")
