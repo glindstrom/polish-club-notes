@@ -11,7 +11,8 @@
 | Simple overcall | Five or more, usually 10–16 HCP. A good suit can justify 8–9 at one. With 5332 require 10 unless exceptional, e.g. AKQxx |
 | Two-level non-jump | Sound suit, preferably six, 10–16 |
 | 1NT | 15–18 balanced with a stopper |
-| Jump in a new suit | Preemptive |
+| (Natural 1m)–2M | [Five in M and four or five in the other minor](#two-suited-jumps-over-a-natural-minor) |
+| Other jump overcalls in a suit | Preemptive |
 | Cue a minor | Both majors, at least 5–5 |
 | Cue a major | Other major and an unknown minor, at least 5–5 |
 | Jump to 2NT | Lowest two unbid suits, at least 5–5 |
@@ -23,6 +24,46 @@ After **(1♠)–2♠–(pass)**, 3♥ gives preference. 3♣ asks partner to pa
 After our direct 1NT overcall and a pass, as in **(1♥)–1NT–(pass)**, use our [1NT responses](nt.md), including 2♣ Stayman and 2♥ transferring to spades.
 
 Against **their natural 1NT**, double shows 15+ HCP, usually balanced. 2♣ shows both majors, at least 5–4 and 10+ HCP. With both majors prefer 2♣. Partner chooses a major. 2♦, 2♥ and 2♠ are natural, 10–16 HCP with six cards or five and another four-card suit.
+
+## Two-suited jumps over a natural minor
+
+**Direct seat only.** Jump to 2♥ or 2♠ with exactly five in that major, four or five in the other minor and at most three in the other major. Count **7–11 HCP non-vulnerable** or **10–14 vulnerable**.
+
+| They open | Our 2♥ | Our 2♠ |
+|---|---|---|
+| Natural 1♣ | Hearts and diamonds | Spades and diamonds |
+| Natural 1♦ | Hearts and clubs | Spades and clubs |
+
+With five hearts and five in the other minor, prefer **2♥** when you meet these conditions. Otherwise the normal 2NT agreement still applies.
+
+### After the next hand passes
+
+| Partner’s call | Meaning |
+|---|---|
+| Pass | Play in the major |
+| 2♠ over 2♥ | Natural, NF |
+| Cue their minor | Game invitation with 3+ cards in our major. Bid 3M with a minimum, 4M with a maximum |
+| 3 of our minor | Preference, NF |
+| 3M | Preemptive |
+| 2NT | Invitational or stronger. Asks for strength and minor length |
+| 3NT or 4M | To play |
+
+??? note "2NT replies and slam tries"
+
+    **After 2NT**, the first two steps show a minimum and the last two a maximum. In each pair, the first reply shows four cards in the minor and the second shows five.
+
+    | Reply | Major–minor | Non-vulnerable | Vulnerable |
+    |---|---|---|---|
+    | 3♣ | 5–4 | 7–9 | 10–12 |
+    | 3♦ | 5–5 | 7–9 | 10–12 |
+    | 3♥ | 5–4 | 10–11 | 13–14 |
+    | 3♠ | 5–5 | 10–11 | 13–14 |
+
+    - **Minimum.** Sign off in 3M or three of our minor if available. Pass if the reply names the minor you want to play.
+    - **Maximum.** Game forcing. Even 3♥ after a 2♥ jump shows a maximum.
+    - **Minor slam try.** Four of our minor sets trumps. Start [control bidding](slam.md) or return to five of the minor to decline.
+
+    **Plan before asking.** After (1♦)–2♠–(pass)–2NT, a 3♦ reply shows five spades and five clubs but takes you past 3♣. With a weak club preference, bid 3♣ directly.
 
 ## Sandwich 1NT
 

@@ -3,6 +3,12 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.26] - 2027-01-02
+
+### Changed
+
+- [Light](light/defence.md#two-suited-jumps-over-a-natural-minor) and [2/1 GF](two-over-one/defence.md#two-suited-jumps-over-a-natural-minor) now use direct 2♥ and 2♠ jumps over a natural minor to show the major and the other minor. Cue their minor to invite in the major. Ask with 2NT for strength and minor length.
+
 ## [1.7.25] - 2027-01-02
 
 ### Added

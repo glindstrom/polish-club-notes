@@ -81,6 +81,7 @@ with sync_playwright() as pw:
                         ("They double a suit opening", "Responding after a double")],
     }
     page_breaks["against-preempts"] = [("Doubles and Lebensohl", "Over a natural weak two"), ("Three- and four-level openings", "Higher preempts")]
+    page_breaks["defence"].insert(0, ("Two-suited jumps over a natural minor", "Major and minor overcalls"))
     guide = []
     for chapter in chapters:
         section = (root / (chapter + ".md")).read_text()
@@ -100,7 +101,7 @@ with sync_playwright() as pw:
         card_css = "p,ol,ul,table{margin:.33em 0} td,th{padding:.19em .45em} h3{margin:.62em 0 .26em} h1{font-size:1.75em} td:first-child{min-width:0}" if name == card_name else ""
         if name == card_name:
             card_css += "article:last-child{padding:10mm 10mm} article:last-child footer{left:12mm;right:12mm} article:last-child main{line-height:1.19} article:last-child p{margin:.26em 0}"
-            card_css += "article:last-child td{padding:.08em .40em}"
+            card_css += "article:last-child td{padding:.04em .35em}"
         page.set_content(f"<meta charset=utf-8><title>{label}</title><style>{css}{card_css}</style>{body}")
         sizes = page.locator("article").evaluate_all("""els=>els.map(el=>{
             const main=el.querySelector("main"),foot=el.querySelector("footer");

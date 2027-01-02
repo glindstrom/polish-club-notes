@@ -75,6 +75,7 @@ Minimum with three is 12 HCP, with four 13–14 SP.
 | 1M–(X) | Transfer from 1NT through the bid below 2M. After a natural overcall, unpassed non-jump new suit at two 10+ HCP, five cards F1, at three GF |
 | 1NT–(natural 2 suit) | X takeout. Two-level suits NF. 2NT through 3♥ transfers, invitational or better. Transfer to their suit asks for a stop |
 | Simple 2M raise, they bid below 3M at three | 3M competes. X invites with their fit or no free suit. Else X penalty-oriented, cheapest free suit invites |
+| [(Natural 1m)–2M](defence.md#two-suited-jumps-over-a-natural-minor) | 5M + 4–5 other minor, 7–11 HCP (V 10–14). Cue INV in M. 2NT asks. 3♣/♦ min, 3♥/♠ max, 5–4 then 5–5 in each pair. |
 | [Sandwich 1NT](defence.md#sandwich-1nt) | (1x)–P–(1y) natural. 5–4 unbid 6–11 HCP (V 8–11), 5–5 always 6–11. Prefer sound 1M. After (1m)–P–(1♥)–1NT–(P), 2–2/3–3 pick other minor, 4–4 pick ♠. |
 | We overcall | Five cards, normally 10+ on 5332. Over ordinary or Polish 1♣, 2♦ both majors |
 | (1 suit)–1M–(pass) | Unpassed 2♣ Drury, 10+ SP, 3+ trumps, F1 even over 1♣. Simple raise 6–9 SP. Passed hand, cue with a maximum and 3+ trumps. Both opponents bid suits, see Drury exceptions |
