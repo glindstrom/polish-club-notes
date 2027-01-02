@@ -65,7 +65,9 @@ with sync_playwright() as pw:
     page = browser.new_page()
     page_breaks = {
         "slam": [("Which suit counts for 4NT?", "Keycards and follow-ups"), ("Late keycard ask", "Five notrump and follow-ups")],
-        "twos": [("After the 2♦ enquiry", "Precision 2♣ continuations"), ("Multi 2♦", "Multi and game decisions"), ("Weak 2♥ and 2♠", "Weak major openings")],
+        "index": [("Choosing between openings", "Opening decisions")],
+        "nt": [("When responder offers 3NT after a transfer", "Notrump continuations")],
+        "twos": [("With five in one major and four in the other", "Precision 2♣ continuations"), ("Multi 2♦", "Multi and game decisions"), ("Weak 2♥ and 2♠", "Weak major openings")],
         "club": [("After 1♦, allow for zero", "The negative diamond response"), ("After a positive major", "1♣ and a positive major")],
         "defence": [("Weak raises over their 1NT", "Competitive raises"), ("Reopening after a suit opening and two passes", "Reopening and balancing"), ("Direct spade overcalls over a weak 2♥", "Spades over weak hearts"), ("After partner overcalls a weak 2♥ with 2♠", "After the simple overcall"), ("Slam after a spade overcall", "Control questions"), ("Balancing after a natural preempt", "A long major after two passes"), ("Balancing after 1M–2M", "When they bid and raise"), ("Balancing after they rebid hearts", "Balancing with spades")],
         "suits": [("1♥ and 1♠ responses", "Major openings"), ("1M–2M · game decision", "After a major raise")],

@@ -17,6 +17,16 @@
 
 After a major transfer, complete cheaply on two or three trumps. With four, show minimum with 2NT or maximum with 3M. After a normal completion, invite with 2NT on five or 3M on six. With game values choose 3NT on five, offering a choice, or 4M on six.
 
+**When responder offers 3NT after a transfer.** After an uncontested 1NT opening, transfer and normal completion, responder’s 3NT shows exactly five in the major.
+
+| Opener’s support | Action over 3NT |
+|---|---|
+| Two | Pass |
+| Three with 4333 | Normally pass |
+| Three with a doubleton | Prefer 4M at IMPs. At matchpoints, consider 3NT with well-protected side suits |
+
+For example, after 1NT–2♥–2♠–3NT with three spades, pass with 3=4=3=3. With 3=4=4=2, prefer 4♠ at IMPs.
+
 **Trial after a major transfer.** Over a normal completion a new minor at three shows four or more, GF. With 5–5 majors transfer to hearts then bid 2♠ to invite (NF), or transfer to spades then bid 3♥ to force game.
 
 After opener’s 2NT showing four trumps, 3M stops. After opener’s 3M, pass stops. A new suit by responder after either strong fit message forces game.

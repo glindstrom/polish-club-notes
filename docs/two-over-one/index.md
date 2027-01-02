@@ -23,6 +23,12 @@ Five-card majors, a natural longer minor and a strong notrump. The first questio
 
 One of a suit covers 12–21 HCP, occasionally a playing 11. Choose the appropriate balanced opening first. Open one of a suit with 12–14 or 18–19 balanced. With an unbalanced hand start with the longest suit.
 
+### Opening on 11 HCP · trial
+
+- With a five-card major and another four or five cards in a second suit, normally open 1M.
+- With 5332, lean towards passing in first seat, especially vulnerable or at matchpoints. In second or third seat, be more willing to open a sound five-card major.
+- With 4333 or 4432, normally wait for 12 HCP.
+
 ## Read the auction
 
 M means major and m minor. Parentheses mark opponents’ calls. Omitted opponents pass. **NF** allows a pass, **INV** invites, **F1** requires one round, **GF** requires game. X and XX mean double and redouble.

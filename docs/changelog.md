@@ -3,6 +3,13 @@ All notable changes to the Polish Club Notes will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.24] - 2027-01-02
+
+### Changed
+
+- Light and 2/1 GF clarify when to open on 11 HCP and how to choose between 3NT and 4M after a major transfer over a 1NT opening.
+- [Light Precision 2♣](light/twos.md#with-five-in-one-major-and-four-in-the-other) distinguishes 5–4 from 4–4 in the majors. Only the lighter 4–4 enquiry allows responder to pass opener’s major reply.
+
 ## [1.7.23] - 2027-01-02
 
 ### Changed
@@ -72,7 +79,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.7.12] - 2027-01-01
 
 ### Added
-- [Light](light/twos.md#with-a-five-card-major) and its table card now cover the choice between a direct 2M and the 2♦ enquiry after Precision 2♣.
+- [Light](light/twos.md#with-five-in-one-major-and-at-most-three-in-the-other) and its table card now cover the choice between a direct 2M and the 2♦ enquiry after Precision 2♣.
 
 ## [1.7.11] - 2027-01-01
 

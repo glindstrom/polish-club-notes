@@ -45,6 +45,18 @@ Over 3♥, opener’s 3♠ supports spades and forces. With no fit and suitable 
 - Over natural 2NT use 3♣ Stayman, 3♦ and 3♥ transfers, 3♠ both minors, 3NT to play.
 - After our direct 1NT overcall of 1M, transferring to their major instead shows a GF three-suiter short in their suit.
 
+## When responder offers 3NT after a transfer
+
+After an uncontested 1NT opening, transfer and normal completion, responder’s 3NT shows exactly five in the major.
+
+| Opener’s support | Action over 3NT |
+|---|---|
+| Two | Pass |
+| Three with 4333 | Normally pass |
+| Three with a doubleton | Prefer 4M at IMPs. At matchpoints, consider 3NT with well-protected side suits |
+
+For example, after 1NT–2♥–2♠–3NT with three spades, pass with 3=4=3=3. With 3=4=4=2, prefer 4♠ at IMPs.
+
 **2NT–3♣**. With both majors reply 3NT, with one name it, with neither bid 3♦. Over 3♦ show the four-card major with five in the other, GF. Here Smolen takes no jump. For example, 3♥ shows four hearts and five spades.
 
 ## Two-way Checkback

@@ -6,6 +6,10 @@
 
 ## 1 · Our side opens
 
+**11 HCP** Usually open 1M with 5–4 or 5–5. With 5332 lean towards pass in first seat. Normally pass with 4333 or 4432.
+
+**1NT–transfer–2M–3NT** With three trumps, pass on 4333. With a doubleton prefer 4M at IMPs.
+
 | Opening | Remember |
 |---|---|
 | 1♣ | 12–14 balanced, 15–17 clubs, 18+ any. 1♦ negative 0–6 or 7–11 minors. 1M 7+ four. 2m GF five |
@@ -14,7 +18,10 @@
 | 1M | 12–17 five. 1NT 7–11 NF without fit. Unpassed 2/1 GF without interference. 1M–2m–3m shows 15–17 HCP, 4+ in m. 2♦ promises 5+ diamonds. 2♣ may be two. 2M 6–10 SP, 2NT 11–12 SP or 13–15 SP flat, accept from 14 SP. 3M preempt 7–9 SP with four and shortness or five with any shape (trial) |
 | 1M, passed hand | 2♣ Drury, 9+ HCP, 3+ trumps. Other 2/1 NF |
 | 1NT / 2NT | 15–17 / 21–22. Stayman, transfers. After negative Stayman show the four-card major at three with five in the other, GF. A jump only over 1NT |
-| 2♣ | 11–14, six clubs or five and four M. Club invite with 4+ in either major via 2♦, otherwise direct 3♣. With one five-card major, 2M NF on 8–10, 2♦ on 12+. At 11 prefer 2♦ with 3+ clubs and a weak major. With 4–4 majors ask from 8 HCP (9 at IMPs with 3+ clubs). Over 2♦ show a four-card major first, F1 except 4–4 with 8–10. Then invite on 12 SP (11–12 vulnerable IMPs), accept on 15+. Over shortness 4♣ NF. 3♣ minimum, 2NT maximum balanced. Maximum 3♦/3♥/3♠ shortness, 3NT solid clubs without shortness. Over 3♣, 3M natural and 3♦ probes |
+| 2♣ | 11–14, 6+♣ or 5♣ and 4M. Club invite via 2♦ with 4+ M, else 3♣ |
+| 2♣, five in M | With 5–4 majors, 2M on 8–9, either on 10, 2♦ on 11+. Otherwise 2M on 8–10, 2♦ on 12+. At 11 prefer 2♦ with 3+ clubs and a weak major |
+| 2♣, 4–4 majors | Ask from 8 (9 at IMPs with 3+ clubs). Over 2M invite on 12 SP (11–12 vulnerable IMPs), accept on 15+ |
+| 2♣–2♦ | Show 4M first, F1 except 4–4 with 8–10. 3♣ min, then 3M natural or 3♦ probe. Max 2NT balanced, 3NT solid clubs, 3♦/3♥/3♠ shortness (4♣ NF) |
 | 2♦ | Multi 6–10, six in a major. 2M pass or correct. IMP 16+ SP with fit for game. Both fits: 4♣ responder plays, 4♦ opener plays. 2NT GF. Min 3♦/3♥ = ♥/♠. Max 3♣–3♦–3♥/3♠ = ♠/♥ |
 | 2M | 6–10, five and a minor, 4+ or 5+ vulnerable. With fit NV 3♦ invites 16–17 SP, accept 9+ SP, 4M from 18. Vul 4M from 16. Over 2NT bid minor if min or 5–4, max 5–5 bid 3♥ clubs / 3♠ diamonds |
 

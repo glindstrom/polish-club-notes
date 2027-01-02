@@ -6,6 +6,10 @@
 
 ## 1 · Opening and responding
 
+**11 HCP** Usually open 1M with 5–4 or 5–5. With 5332 lean towards pass in first seat. Normally pass with 4333 or 4432.
+
+**1NT–transfer–2M–3NT** With three trumps, pass on 4333. With a doubleton prefer 4M at IMPs.
+
 | Opening | Key calls |
 |---|---|
 | 1m | Longer minor, 3+ cards. 3–3 clubs, 4–4 diamonds. Show a major first. With 5+ support (see 3=3=3=4 exception), 2m 6–10 HCP, 3m 11–12, 2NT GF without shortness, three in a new suit GF with shortness |

@@ -32,7 +32,20 @@ For example, with four spades, two hearts and club support, bid 2♦. Over 2♠,
 
 **No major fit with 8–10 HCP?** Pass 3♣ or 3NT. Over 2NT, bid 3NT with 10. With 8–9, return to 3♣ with three or more clubs, otherwise pass. Over a shortness reply, consider 3NT with a stopper or poor club support. Both the return to 3♣ over 2NT and 4♣ over shortness are to play.
 
-### With a five-card major
+## With five in one major and four in the other
+
+**Trial after an uncontested 2♣.** Count HCP until you find a fit.
+
+| HCP | First response |
+|---|---|
+| 7 or fewer | Consider passing with club tolerance |
+| 8–9 | Bid the five-card major directly, NF |
+| 10 | Either route. Lean towards 2♦ at vulnerable IMPs |
+| 11+ | Ask with 2♦ to find either major |
+
+After 2♦, opener shows hearts first with both majors. **You may not pass 2M with 5–4.** Raise to 3M to invite or 4M to play. Over a minimum 3♣, pass or show your five-card major, F1. Over a maximum 2NT, 3M shows five and forces to game.
+
+## With five in one major and at most three in the other
 
 ??? note "Precision 2♣ · show the major or enquire?"
 

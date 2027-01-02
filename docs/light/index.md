@@ -24,11 +24,17 @@ Play this as a separate system. Start with the opening table, learn the forcing 
 | 3NT | Solid long minor. Natural in third or fourth seat |
 | 4 in a suit | Natural preempt |
 
+### Opening on 11 HCP · trial
+
+- With a five-card major and another four or five cards in a second suit, normally open 1M.
+- With 5332, lean towards passing in first seat, especially vulnerable or at matchpoints. In second or third seat, be more willing to open a sound five-card major.
+- With 4333 or 4432, normally wait for 12 HCP.
+
 ## Choosing between openings
 
 - Use the specific balanced opening before the strong club.
 - With 4441 and four diamonds choose 1♦. With five clubs and four diamonds, use 1♦ through 15 unless the hand better fits 1NT.
-- With six clubs and a normal 15 count use 1♣. A sound playing hand may open with 11. Discount unsupported singleton honours, especially queens and jacks.
+- With six clubs and a normal 15 count use 1♣. Discount unsupported singleton honours, especially queens and jacks.
 
 **Trial choices.** Open 1♦ with 12–14 and 5332 with five diamonds. With 4441 and a singleton diamond, open 1♣ on 12–17 and show a four-card major first.
 
